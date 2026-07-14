@@ -38,8 +38,7 @@ try {
     }
 
     'Keep this instruction.' | Set-Content -LiteralPath (Join-Path $workspace 'AGENTS.md') -Encoding UTF8
-    $game = 'C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid'
-    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $workbench 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $workbench -WorkspaceRoot $workspace -GameRoot $game -CodexHome $codex -SkipIndex
+    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $workbench 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $workbench -WorkspaceRoot $workspace -CodexHome $codex -SkipIndex
     if ($LASTEXITCODE -ne 0) { throw 'Agent-assisted configuration smoke failed.' }
 
     $agents = Get-Content -LiteralPath (Join-Path $workspace 'AGENTS.md') -Raw

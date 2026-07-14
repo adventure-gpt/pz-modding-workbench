@@ -38,10 +38,9 @@ try {
     New-Item -ItemType Directory -Force -Path $smoke, $smokeWorkspace, $smokeCodex | Out-Null
     'Existing author instructions must survive.' | Set-Content -LiteralPath (Join-Path $smokeWorkspace 'AGENTS.md') -Encoding UTF8
     Copy-Item -LiteralPath $payload -Destination $smokeApp -Recurse -Force
-    $game = 'C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid'
-    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $smokeApp 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $smokeApp -WorkspaceRoot $smokeWorkspace -GameRoot $game -CodexHome $smokeCodex -SkipIndex
+    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $smokeApp 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $smokeApp -WorkspaceRoot $smokeWorkspace -CodexHome $smokeCodex -SkipIndex
     if ($LASTEXITCODE -ne 0) { throw 'Disposable configuration smoke failed.' }
-    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $smokeApp 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $smokeApp -WorkspaceRoot $smokeWorkspace -GameRoot $game -CodexHome $smokeCodex -SkipIndex
+    & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $smokeApp 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $smokeApp -WorkspaceRoot $smokeWorkspace -CodexHome $smokeCodex -SkipIndex
     if ($LASTEXITCODE -ne 0) { throw 'Idempotent configuration smoke failed.' }
     $agents = Get-Content -LiteralPath (Join-Path $smokeWorkspace 'AGENTS.md') -Raw
     if ($agents -notmatch 'Existing author instructions must survive') { throw 'Configuration replaced existing AGENTS.md content.' }
