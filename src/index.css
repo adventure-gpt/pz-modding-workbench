@@ -108,11 +108,20 @@ h1 { max-width: 690px; margin-bottom: 18px; font-family: var(--display); font-si
 .eyebrow { display: block; margin-bottom: 12px; font: 700 12px var(--mono); text-transform: uppercase; color: var(--red); }
 h2 { margin-bottom: 18px; font: 700 42px/1.08 var(--display); letter-spacing: 0; color: var(--ink); }
 .section-heading p, .docs-copy > p, .final-layout p { color: var(--muted); font-size: 17px; line-height: 1.65; }
+.prompt-panel { margin-top: 28px; border: 1px solid #bcc4c7; background: #f0f3f3; }
+.prompt-header { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 7px 8px 7px 14px; border-bottom: 1px solid #bcc4c7; background: #e2e7e8; }
+.prompt-header strong { font: 700 12px var(--mono); text-transform: uppercase; }
+.prompt-panel > p { margin: 0; padding: 16px; font: 12px/1.6 var(--mono); color: #343a3c; overflow-wrap: anywhere; }
+.copy-button { min-width: 84px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid #7d8688; border-radius: 4px; background: #fff; color: var(--ink); font-size: 12px; font-weight: 700; cursor: pointer; }
+.copy-button:hover { background: #f7f7f4; border-color: #535b5d; }
+.copy-button:focus-visible { outline: 3px solid rgba(31,130,149,.3); outline-offset: 2px; }
+.copy-button svg { width: 15px; height: 15px; }
 .install-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
 .install-list li { display: grid; grid-template-columns: 54px 1fr; gap: 18px; padding: 23px 0; border-bottom: 1px solid var(--line); }
 .install-list li > span { font: 700 14px var(--mono); color: var(--cyan); }
 .install-list strong { display: block; margin-bottom: 6px; font-size: 17px; }
 .install-list p { margin: 0; color: var(--muted); line-height: 1.5; }
+.install-list code { font: 12px var(--mono); }
 
 .capabilities-band { padding: 94px 0 100px; background: #e9edef; border-top: 1px solid #cdd2d4; border-bottom: 1px solid #cdd2d4; }
 .capability-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #bcc4c7; border-bottom: 1px solid #bcc4c7; }
@@ -186,6 +195,7 @@ footer { padding: 24px 0; background: #141718; color: #aeb4b5; font-size: 12px; 
   .installed-band, .capabilities-band, .documentation-band { padding: 68px 0; }
   h2 { font-size: 34px; }
   .install-list li { grid-template-columns: 42px 1fr; }
+  .prompt-panel > p { font-size: 11px; }
   .capability-grid, .trust-grid { grid-template-columns: 1fr; }
   .capability, .capability:first-child, .capability:nth-child(3) { border-left: 1px solid #bcc4c7; border-right: 1px solid #bcc4c7; border-top: 1px solid #bcc4c7; }
   .capability:first-child { border-top: 0; }

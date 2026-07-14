@@ -1,0 +1,15 @@
+PZ MODDING WORKBENCH - AGENT-ASSISTED SETUP
+
+1. Extract this ZIP to a permanent folder.
+2. Open Codex in the extracted PZ-Modding-Workbench folder.
+3. Paste the prompt below.
+
+--- COPY THIS PROMPT ---
+
+Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skill, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files.
+
+--- END PROMPT ---
+
+The agent should ask only when it finds a real ambiguity. Setup remains local:
+your source, logs, game files, decompilation, and search index are not uploaded by
+the workbench.

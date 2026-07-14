@@ -44,7 +44,7 @@ try {
     & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $smokeApp 'install\Configure-PZWorkbench.ps1') -WorkbenchRoot $smokeApp -WorkspaceRoot $smokeWorkspace -GameRoot $game -CodexHome $smokeCodex -SkipIndex
     if ($LASTEXITCODE -ne 0) { throw 'Idempotent configuration smoke failed.' }
     $agents = Get-Content -LiteralPath (Join-Path $smokeWorkspace 'AGENTS.md') -Raw
-    if ($agents -notmatch 'Existing author instructions must survive') { throw 'Installer replaced existing AGENTS.md content.' }
+    if ($agents -notmatch 'Existing author instructions must survive') { throw 'Configuration replaced existing AGENTS.md content.' }
     if ([regex]::Matches($agents, '<!-- PZWB:BEGIN -->').Count -ne 1) { throw 'Managed AGENTS.md block is not idempotent.' }
     $skill = Get-Content -LiteralPath (Join-Path $smokeCodex 'skills\project-zomboid-modding\SKILL.md') -Raw
     if ($skill -match '\{\{WORKBENCH_ROOT\}\}') { throw 'Installed skill still contains a path placeholder.' }

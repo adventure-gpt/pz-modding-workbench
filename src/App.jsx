@@ -1,10 +1,12 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import {
   ArrowRight,
   BookOpenText,
   Box,
+  Check,
   ChevronRight,
   Code2,
+  Copy,
   Database,
   Download,
   ExternalLink,
@@ -21,11 +23,13 @@ import {
 import heroImage from './assets/workbench-hero.webp'
 import './index.css'
 
+const agentPrompt = 'Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skill, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files.'
+
 const release = {
-  version: '1.0.0',
-  assetUrl: 'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.0.0/PZ-Modding-Workbench-Setup-1.0.0.exe',
-  sha256: '1e7f9987b8a7c0efdd410aa3a8d492a543f03db3d5710e1eb5152d2ace2a4f2d',
-  bytes: 16978213,
+  version: '1.1.0',
+  assetUrl: 'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.1.0/PZ-Modding-Workbench-1.1.0.zip',
+  sha256: '1bc145c61bb30874c955c4d4aa392e565de313f62c5128cc9a6486c2275d2199',
+  bytes: 18896487,
 }
 
 const capabilities = [
@@ -59,12 +63,47 @@ const documentation = [
 ]
 
 function formatBytes(bytes) {
-  if (!bytes) return 'Windows x64'
   return `${(bytes / 1024 / 1024).toFixed(1)} MB`
 }
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [copyStatus, setCopyStatus] = useState('idle')
+  const promptRef = useRef(null)
+
+  const copyAgentPrompt = async () => {
+    let success = false
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(agentPrompt)
+        success = true
+      } catch {
+        success = false
+      }
+    }
+    if (!success) {
+      const field = document.createElement('textarea')
+      field.value = agentPrompt
+      field.setAttribute('readonly', '')
+      field.style.position = 'fixed'
+      field.style.opacity = '0'
+      document.body.appendChild(field)
+      field.select()
+      success = document.execCommand('copy')
+      field.remove()
+    }
+    if (!success && promptRef.current) {
+      const selection = window.getSelection()
+      const range = document.createRange()
+      range.selectNodeContents(promptRef.current)
+      selection.removeAllRanges()
+      selection.addRange(range)
+      setCopyStatus('selected')
+    } else if (success) {
+      setCopyStatus('copied')
+    }
+    window.setTimeout(() => setCopyStatus('idle'), 2200)
+  }
 
   return (
     <div className="site-shell">
@@ -77,6 +116,7 @@ function App() {
           {menuOpen ? <X /> : <Menu />}
         </button>
         <nav className={menuOpen ? 'nav-links open' : 'nav-links'} aria-label="Primary navigation">
+          <a href="#setup" onClick={() => setMenuOpen(false)}>Setup</a>
           <a href="#capabilities" onClick={() => setMenuOpen(false)}>Capabilities</a>
           <a href="#documentation" onClick={() => setMenuOpen(false)}>Documentation</a>
           <a href="https://github.com/adventure-gpt/pz-modding-workbench" target="_blank" rel="noreferrer">GitHub <ExternalLink size={14} /></a>
@@ -87,12 +127,12 @@ function App() {
         <section className="hero" style={{ backgroundImage: `url(${heroImage})` }}>
           <div className="hero-scrim" />
           <div className="hero-content">
-            <div className="status-line"><span className="status-dot" /> Open source · MIT · Build 42 baseline</div>
+            <div className="status-line"><span className="status-dot" /> Open source | MIT | Build 42 baseline</div>
             <h1>PZ Modding Workbench</h1>
-            <p className="hero-copy">A one-install Codex engineering environment for Project Zomboid mods of any size, language, runtime, or domain.</p>
+            <p className="hero-copy">A portable Codex engineering environment for Project Zomboid mods of any size, language, runtime, or domain.</p>
             <div className="hero-actions">
               <a className="primary-action" href={release.assetUrl}>
-                <Download size={20} /> Download for Windows
+                <Download size={20} /> Download ZIP
               </a>
               <a className="secondary-action" href="https://github.com/adventure-gpt/pz-modding-workbench" target="_blank" rel="noreferrer">
                 <GitBranch size={19} /> View source
@@ -101,25 +141,36 @@ function App() {
             <div className="release-line">
               <span>v{release.version}</span>
               <span>{formatBytes(release.bytes)}</span>
-              <span>No account required</span>
+              <span>No installer</span>
+              <span>Agent-configured</span>
             </div>
             <div className="checksum" title={release.sha256}><ShieldCheck size={15} /> SHA-256: {release.sha256}</div>
           </div>
-          <a className="hero-next" href="#installed"><span>What the installer configures</span><ChevronRight /></a>
+          <a className="hero-next" href="#setup"><span>How setup works</span><ChevronRight /></a>
         </section>
 
-        <section className="installed-band" id="installed">
+        <section className="installed-band" id="setup">
           <div className="section-inner installed-layout">
             <div className="section-heading">
-              <span className="eyebrow">One executable</span>
-              <h2>Codex starts with the evidence, not a guess.</h2>
-              <p>The installer connects the game, your source workspace, and Codex while preserving existing instructions and local projects.</p>
+              <span className="eyebrow">One portable ZIP</span>
+              <h2>Extract it, then let Codex fit it to your machine.</h2>
+              <p>The package contains the full workbench and a setup contract. Your agent discovers the real environment, preserves existing instructions, and validates its own configuration.</p>
+              <div className="prompt-panel">
+                <div className="prompt-header">
+                  <strong>Agent setup prompt</strong>
+                  <button type="button" className="copy-button" onClick={copyAgentPrompt} aria-label="Copy setup prompt">
+                    {copyStatus === 'idle' ? <Copy /> : <Check />}
+                    {copyStatus === 'copied' ? 'Copied' : copyStatus === 'selected' ? 'Press Ctrl+C' : 'Copy'}
+                  </button>
+                </div>
+                <p ref={promptRef}>{agentPrompt}</p>
+              </div>
             </div>
             <ol className="install-list">
-              <li><span>01</span><div><strong>Detects your exact game</strong><p>Finds Project Zomboid, its JAR, Steam library, local mods, and optional ZombieBuddy installation.</p></div></li>
-              <li><span>02</span><div><strong>Installs the Codex skill</strong><p>Routes every PZ task through research, authority analysis, live-file safety, testing, and retrospectives.</p></div></li>
-              <li><span>03</span><div><strong>Ships the full reference set</strong><p>Includes the curated playbooks, Build 42 catalogs, CFR, portable Python, ripgrep, schemas, and profile examples.</p></div></li>
-              <li><span>04</span><div><strong>Builds a private local index</strong><p>Searches your mods and installed game locally. Source and decompilation never leave your PC.</p></div></li>
+              <li><span>01</span><div><strong>Extract somewhere permanent</strong><p>Keep the ZIP contents together. No setup executable or administrator access is required.</p></div></li>
+              <li><span>02</span><div><strong>Open the folder in Codex</strong><p>Paste the prompt above, or the identical prompt in <code>START-HERE.txt</code>.</p></div></li>
+              <li><span>03</span><div><strong>Let the agent investigate</strong><p>It finds the game, Steam libraries, authored sources, servers, existing instructions, tools, and optional ZombieBuddy installation.</p></div></li>
+              <li><span>04</span><div><strong>Review the setup report</strong><p>Codex reports every path, profile, skill change, validation result, and unresolved ambiguity before you continue.</p></div></li>
             </ol>
           </div>
         </section>
@@ -146,7 +197,7 @@ function App() {
           <div className="section-inner docs-layout">
             <div className="docs-console" aria-label="Example workbench commands">
               <div className="console-bar"><span /><span /><span /><b>PowerShell</b></div>
-              <pre><code><em>PS</em> pz-workbench.ps1 begin -Task "Fix MP desync" -Mod MyMod{`\n`}<em>PS</em> pz-workbench.ps1 search -Query "sendClientCommand vehicle"{`\n`}<em>PS</em> pz-workbench.ps1 contract -ClassName zombie.vehicles.BaseVehicle{`\n`}<em>PS</em> pz-workbench.ps1 test-mod -Mod MyMod{`\n`}<span>✓ evidence captured · exact build indexed · turn open</span></code></pre>
+              <pre><code><em>PS</em> pz-workbench.ps1 begin -Task "Fix MP desync" -Mod MyMod{`\n`}<em>PS</em> pz-workbench.ps1 search -Query "sendClientCommand vehicle"{`\n`}<em>PS</em> pz-workbench.ps1 contract -ClassName zombie.vehicles.BaseVehicle{`\n`}<em>PS</em> pz-workbench.ps1 test-mod -Mod MyMod{`\n`}<span>OK evidence captured | exact build indexed | turn open</span></code></pre>
             </div>
             <div className="docs-copy">
               <span className="eyebrow">Documentation included</span>
@@ -163,21 +214,20 @@ function App() {
           <div className="section-inner trust-grid">
             <div><HardDriveDownload /><strong>Local by design</strong><p>Your game, source, logs, decompilation, and search database remain on your machine.</p></div>
             <div><Database /><strong>Reproducible evidence</strong><p>JAR hashes, tree fingerprints, generated catalogs, and task records make stale assumptions visible.</p></div>
-            <div><Code2 /><strong>Open implementation</strong><p>MIT licensed source, installer definition, website, tests, and documentation.</p></div>
-            <div><Box /><strong>Clean removal</strong><p>Uninstall removes its managed Codex integration while preserving unrelated workspace instructions.</p></div>
+            <div><Code2 /><strong>Open implementation</strong><p>MIT licensed source, packaging scripts, website, tests, and documentation.</p></div>
+            <div><Box /><strong>Reversible integration</strong><p>The removal script deletes only its managed skill and AGENTS block, preserving projects and unrelated instructions.</p></div>
           </div>
         </section>
 
         <section className="final-band">
           <div className="section-inner final-layout">
-            <div><span className="eyebrow">Version {release.version}</span><h2>Put the exact game build in the loop.</h2><p>Windows 10/11 x64. Project Zomboid and Codex are installed separately. The installer is currently unsigned; verify its published SHA-256 if SmartScreen warns.</p></div>
-            <a className="primary-action light" href={release.assetUrl}><Download /> Download installer</a>
+            <div><span className="eyebrow">Version {release.version}</span><h2>Put the exact game build in the loop.</h2><p>Windows 10/11 x64. Project Zomboid and Codex are installed separately. Extract the ZIP, open its folder in Codex, and paste the included setup prompt.</p></div>
+            <a className="primary-action light" href={release.assetUrl}><Download /> Download ZIP</a>
           </div>
         </section>
       </main>
 
-      <footer><div className="section-inner footer-inner"><span>PZ Modding Workbench</span><span>Independent community tooling · Not affiliated with The Indie Stone</span><a href="https://github.com/adventure-gpt/pz-modding-workbench/blob/main/LICENSE">MIT License</a></div></footer>
-
+      <footer><div className="section-inner footer-inner"><span>PZ Modding Workbench</span><span>Independent community tooling | Not affiliated with The Indie Stone</span><a href="https://github.com/adventure-gpt/pz-modding-workbench/blob/main/LICENSE">MIT License</a></div></footer>
     </div>
   )
 }

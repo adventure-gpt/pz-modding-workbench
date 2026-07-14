@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-PZ Modding Workbench is distributed under the MIT License. The installer also
+PZ Modding Workbench is distributed under the MIT License. The ZIP also
 ships tools used only for local research:
 
 - CFR Java decompiler, MIT License: https://github.com/leibnitz27/cfr

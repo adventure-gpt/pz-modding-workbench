@@ -1,25 +1,43 @@
-import { render, screen } from '@testing-library/react'
-import { describe, expect, test } from 'vitest'
+import { fireEvent, render, screen, waitFor } from '@testing-library/react'
+import { beforeEach, describe, expect, test, vi } from 'vitest'
 import App from './App.jsx'
 
-describe('public download page', () => {
-  test('renders a download without requiring an account', () => {
+describe('public ZIP download page', () => {
+  beforeEach(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: vi.fn().mockResolvedValue(undefined) },
+    })
+  })
+
+  test('renders the agent-configured ZIP download', () => {
     render(<App />)
     expect(screen.getByRole('heading', { name: 'PZ Modding Workbench' })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /download for windows/i })).toBeInTheDocument()
-    expect(screen.getByText('No account required')).toBeInTheDocument()
+    expect(screen.getAllByRole('link', { name: /download zip/i })).toHaveLength(2)
+    expect(screen.getByText('No installer')).toBeInTheDocument()
+    expect(screen.getByText('Agent-configured')).toBeInTheDocument()
   })
 
   test('describes local-only source indexing', () => {
     render(<App />)
-    expect(screen.getByText(/Source and decompilation never leave your PC/i)).toBeInTheDocument()
+    expect(screen.getByText(/remain on your machine/i)).toBeInTheDocument()
   })
 
-  test('links directly to the versioned installer release', () => {
+  test('links directly to the versioned ZIP release', () => {
     render(<App />)
-    expect(screen.getByRole('link', { name: /download for windows/i })).toHaveAttribute(
-      'href',
-      expect.stringContaining('/releases/download/v1.0.0/PZ-Modding-Workbench-Setup-1.0.0.exe'),
-    )
+    for (const link of screen.getAllByRole('link', { name: /download zip/i })) {
+      expect(link).toHaveAttribute(
+        'href',
+        'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.1.0/PZ-Modding-Workbench-1.1.0.zip',
+      )
+    }
+  })
+
+  test('copies the complete agent setup prompt', async () => {
+    render(<App />)
+    fireEvent.click(screen.getByRole('button', { name: 'Copy setup prompt' }))
+    await waitFor(() => expect(navigator.clipboard.writeText).toHaveBeenCalledTimes(1))
+    expect(navigator.clipboard.writeText.mock.calls[0][0]).toMatch(/Read AGENT-SETUP\.md first/)
+    expect(await screen.findByText('Copied')).toBeInTheDocument()
   })
 })

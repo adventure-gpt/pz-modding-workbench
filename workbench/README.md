@@ -5,10 +5,12 @@ Project Zomboid mod authors using Codex on Windows. It is designed for any mod:
 Lua-only, Java/ZombieBuddy, multiplayer, UI, vehicles, crafting, world content,
 assets, localization, or server administration.
 
-The installer configures the workbench, installs the Codex skill, preserves and
-extends an existing workspace `AGENTS.md`, and indexes the author's exact game
-build and mod sources. The bundled documentation provides an immediately useful
-Build 42 baseline while local generation keeps exact-build evidence current.
+The public ZIP is configured by a Codex agent using the root-level
+`AGENT-SETUP.md` contract. The agent installs the Codex skill, preserves and
+extends an existing workspace `AGENTS.md`, builds useful local profiles, and
+indexes the author's exact game build and mod sources. The bundled documentation
+provides an immediately useful Build 42 baseline while local generation keeps
+exact-build evidence current.
 
 ## First Run
 

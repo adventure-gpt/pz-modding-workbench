@@ -6,36 +6,46 @@ ZombieBuddy Java, multiplayer systems, UI, vehicles, maps, recipes, audio,
 localization, server tooling, and Workshop releases all use the same
 evidence-first workflow.
 
-The public download is one Windows installer. It includes the workbench,
-portable search and Python runtimes, CFR, a large curated documentation set,
-exact-build catalog generators, test/release protocols, and a Codex skill.
+The public download is a portable ZIP. It includes the workbench, portable
+search and Python runtimes, CFR, a curated documentation set, exact-build
+catalog generators, test/release protocols, and a Codex skill. Codex performs
+the installation so it can discover and tailor the setup to the author's real
+game, Steam libraries, source repositories, servers, dependencies, and existing
+instructions.
 
-## Install
+## Install With Codex
 
-1. Download `PZ-Modding-Workbench-Setup-1.0.0.exe` from the latest release.
-2. Run the installer and confirm the detected mod source workspace, Project
-   Zomboid game folder, and Codex Home.
-3. Restart Codex so the `project-zomboid-modding` skill is discovered.
-4. Run `pz-workbench.ps1 doctor` from the installed workbench if a path changes.
+1. Download `PZ-Modding-Workbench-1.1.0.zip` from the latest release.
+2. Extract it to a permanent folder.
+3. Open that folder in Codex and paste the prompt from `START-HERE.txt`.
+4. Review the paths and profiles Codex reports, then restart Codex if requested.
 
-The installer is per-user and does not require administrator access. It is not
-currently code-signed, so Windows SmartScreen may show an unrecognized-app
-warning. Verify the published SHA-256 checksum before running it.
+The bundled prompt is short:
 
-## What It Changes
+```text
+Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skill, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files.
+```
 
-- Installs under `%LOCALAPPDATA%\Programs\PZModdingWorkbench` by default.
-- Generates a machine-local `config/workbench.json` from the paths selected in
-  the wizard.
-- Installs the `project-zomboid-modding` Codex skill under the selected Codex
-  Home. An existing skill is backed up before replacement.
-- Preserves an existing workspace `AGENTS.md` and adds one idempotent managed
-  block between `PZWB:BEGIN` and `PZWB:END` markers.
-- Builds a private SQLite FTS index over the installed documentation, game
+[`AGENT-SETUP.md`](AGENT-SETUP.md) defines the complete safety, discovery,
+configuration, validation, and reporting contract behind that prompt.
+
+## What Agent Setup Changes
+
+- Generates a machine-local `workbench/config/workbench.json` from discovered
+  and confirmed paths.
+- Installs the `project-zomboid-modding` skill under the user's Codex Home. An
+  existing skill is backed up before replacement.
+- Preserves an existing source-workspace `AGENTS.md` and adds one idempotent
+  managed block between `PZWB:BEGIN` and `PZWB:END` markers.
+- Creates useful mod/server profiles only for projects whose identity and source
+  ownership can be established.
+- Builds a private SQLite FTS index over the bundled documentation, exact game
   build, and selected source workspace.
 
-Uninstall removes only the managed skill and managed `AGENTS.md` block. It does
-not delete mod sources or unrelated instructions.
+To remove only the managed integration, have Codex run
+`workbench/install/Remove-PZWorkbenchIntegration.ps1`. Deleting the extracted
+folder is a separate, explicit action; neither operation deletes mod sources or
+unrelated instructions.
 
 ## Privacy
 
@@ -54,11 +64,14 @@ pz-workbench.ps1 contract -ClassName zombie.vehicles.BaseVehicle
 pz-workbench.ps1 diagnostics -Mod MyMod
 pz-workbench.ps1 test-mod -Mod MyMod
 pz-workbench.ps1 release-check -Mod MyMod
-pz-workbench.ps1 finish -Summary "Implemented and verified exact-pair detach" `
+pz-workbench.ps1 finish `
+  -Outcome "Implemented and verified exact-pair detach" `
+  -AssumptionWrong "Initial ownership assumption was client-only" `
   -Evidence "Static tests; disposable client; hosted-server matrix" `
-  -Failures "Initial ownership assumption was client-only" `
-  -Lessons "Authoritative topology must persist on the server" `
-  -FollowUps "Run dedicated-server soak before Workshop upload"
+  -Feedback "Authoritative topology must persist on the server" `
+  -Missing "Dedicated-server soak time was unavailable" `
+  -Regression "Added ownership and restart coverage" `
+  -Uncertainty "Long-chain physics still needs field testing"
 ```
 
 `begin` and `finish` create durable task records and retrospectives. Search and
@@ -66,7 +79,7 @@ contract commands prefer the exact local game build over remembered APIs.
 
 ## Documentation
 
-The installer includes:
+The ZIP includes:
 
 - core protocols for research, evidence, testing, releases, servers, and
   continuous improvement;
@@ -85,17 +98,17 @@ Start at [`workbench/docs/INDEX.md`](workbench/docs/INDEX.md) and
 ## Repository Layout
 
 ```text
-workbench/     Installer payload, skill, tools, docs, schemas, and profiles
-installer/     Inno Setup definition plus payload and install smoke tests
-src/           React website and tests
-public/        Site icon and security headers
-release/       Generated installer and checksum (not committed)
+workbench/      Portable payload, skill, tools, docs, schemas, and profiles
+packaging/      ZIP build, payload audit, and extracted-package smoke tests
+src/            React website and tests
+public/         Site icon and security headers
+release/        Generated ZIP and checksum (not committed)
 ```
 
 ## Build And Test
 
-Requirements for contributors are Node.js, PowerShell 5.1+, Inno Setup 6, and a
-local Project Zomboid installation for exact-build installer smoke tests.
+Requirements for contributors are Node.js, PowerShell 5.1+, and a local Project
+Zomboid installation for exact-build package smoke tests.
 
 ```powershell
 npm install --legacy-peer-deps
@@ -104,22 +117,23 @@ npm test
 npm run build
 npm run pages:dev
 
-powershell -NoProfile -ExecutionPolicy Bypass -File installer/test-payload.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File installer/build-installer.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File installer/test-installer.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File packaging/test-payload.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File packaging/build-package.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File packaging/test-package.ps1
 ```
 
 The payload test parses every PowerShell and Python file, audits bundled tools,
 checks for machine-specific or private data, and verifies idempotent integration.
-The installer test runs the compiled EXE silently in a disposable workspace,
-executes an indexed search, uninstalls it, and verifies cleanup.
+The package test extracts the public ZIP into a disposable directory, performs
+the same configuration an agent invokes, runs workbench health checks, removes
+the managed integration, and verifies the checksum.
 
 ## Website
 
-The website is a static Vite/React download page hosted on Cloudflare Pages.
-It has no authentication, service worker, Pages Functions, D1 database, or
-server-side state. The installer is distributed directly as a versioned GitHub
-release asset, and its checksum is embedded in the static page at build time.
+The website is a static Vite/React download page hosted on Cloudflare Pages. It
+has no authentication, service worker, Pages Functions, D1 database, or
+server-side state. The ZIP is distributed directly as a versioned GitHub release
+asset, and its checksum is embedded in the static page at build time.
 
 ## License
 

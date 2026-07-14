@@ -1,7 +1,7 @@
 # Contributing
 
 Contributions are welcome across the workbench tools, documentation, profiles,
-tests, installer, and website.
+tests, agent setup workflow, packaging, and website.
 
 ## Ground Rules
 
@@ -9,8 +9,8 @@ tests, installer, and website.
   paths, Steam IDs, server names, credentials, private keys, or Workshop state.
 - Verify Project Zomboid APIs against an exact game build, official references,
   or a known-working implementation. Clearly label inference.
-- Preserve source workspaces and existing `AGENTS.md` content. Installer and
-  uninstall changes must remain idempotent and reversible.
+- Preserve source workspaces and existing `AGENTS.md` content. Agent setup and
+  managed-integration removal must remain idempotent and reversible.
 - Never commit decompiled proprietary game classes, local logs, generated
   machine configuration, search databases, or signing material.
 - Add verification proportional to the change's runtime and authority risk.
@@ -21,8 +21,8 @@ tests, installer, and website.
 2. Describe affected runtimes: main menu, single-player, client, hosted server,
    dedicated server, or Workshop packaging.
 3. Run `npm run lint`, `npm test`, and `npm run build` for website changes.
-4. Run `installer/test-payload.ps1` for every payload change.
-5. Rebuild and run `installer/test-installer.ps1` for installer or integration
+4. Run `packaging/test-payload.ps1` for every payload change.
+5. Rebuild and run `packaging/test-package.ps1` for packaging or integration
    changes.
 6. Confirm the privacy scan and machine-specific config exclusion still pass.
 7. Update the relevant docs and include rollback notes for risky changes.
