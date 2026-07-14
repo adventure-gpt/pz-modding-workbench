@@ -1,0 +1,695 @@
+﻿# Source JAR: C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\projectzomboid.jar
+# SHA-256: 901a12e3e2e4f3de841c17d9a30d0e2fe97115d390e8af577fdcdcb98c5d7d76
+# Generated: 2026-07-14T02:11:06.5383649-04:00
+
+Compiled from "IsoCell.java"
+public final class zombie.iso.IsoCell {
+  public static final int CELL_SIZE_IN_CHUNKS;
+    descriptor: I
+  public static final int CELL_SIZE_IN_SQUARES;
+    descriptor: I
+  public static int maxHeight;
+    descriptor: I
+  public static zombie.core.opengl.Shader floorRenderShader;
+    descriptor: Lzombie/core/opengl/Shader;
+  public static zombie.core.opengl.Shader wallRenderShader;
+    descriptor: Lzombie/core/opengl/Shader;
+  public java.util.ArrayList<zombie.iso.IsoGridSquare> trees;
+    descriptor: Ljava/util/ArrayList;
+  public int minHeight;
+    descriptor: I
+  public final zombie.iso.IsoChunkMap[] chunkMap;
+    descriptor: [Lzombie/iso/IsoChunkMap;
+  public final java.util.ArrayList<zombie.iso.areas.IsoBuilding> buildingList;
+    descriptor: Ljava/util/ArrayList;
+  public final java.util.Set<zombie.iso.objects.IsoWorldInventoryObject> processWorldItemsRemove;
+    descriptor: Ljava/util/Set;
+  public static final boolean ENABLE_SQUARE_CACHE;
+    descriptor: Z
+  public zombie.core.utils.IntGrid dangerScore;
+    descriptor: Lzombie/core/utils/IntGrid;
+  public final java.util.ArrayList<zombie.iso.IsoRoomLight> roomLights;
+    descriptor: Ljava/util/ArrayList;
+  public final java.util.Set<zombie.vehicles.BaseVehicle> addVehicles;
+    descriptor: Ljava/util/Set;
+  public final java.util.Set<zombie.vehicles.BaseVehicle> vehicles;
+    descriptor: Ljava/util/Set;
+  public static final int ISOANGLEFACTOR;
+    descriptor: I
+  public static final int ZOMBIESCANBUDGET;
+    descriptor: I
+  public static final float NEARESTZOMBIEDISTSQRMAX;
+    descriptor: F
+  public int zombieScanCursor;
+    descriptor: I
+  public final zombie.characters.IsoZombie[] nearestVisibleZombie;
+    descriptor: [Lzombie/characters/IsoZombie;
+  public final float[] nearestVisibleZombieDistSqr;
+    descriptor: [F
+  public static java.util.ArrayList<zombie.iso.IsoGridSquare> gridStack;
+    descriptor: Ljava/util/ArrayList;
+  public static final int RTF_SolidFloor;
+    descriptor: I
+  public static final int RTF_VegetationCorpses;
+    descriptor: I
+  public static final int RTF_MinusFloorCharacters;
+    descriptor: I
+  public static final int RTF_ShadedFloor;
+    descriptor: I
+  public static final int RTF_Shadows;
+    descriptor: I
+  public static final java.util.ArrayList<zombie.iso.IsoGridSquare> ShadowSquares;
+    descriptor: Ljava/util/ArrayList;
+  public static final java.util.ArrayList<zombie.iso.IsoGridSquare> MinusFloorCharacters;
+    descriptor: Ljava/util/ArrayList;
+  public static final java.util.ArrayList<zombie.iso.IsoGridSquare> SolidFloor;
+    descriptor: Ljava/util/ArrayList;
+  public static final java.util.ArrayList<zombie.iso.IsoGridSquare> ShadedFloor;
+    descriptor: Ljava/util/ArrayList;
+  public static final java.util.ArrayList<zombie.iso.IsoGridSquare> VegetationCorpses;
+    descriptor: Ljava/util/ArrayList;
+  public static final zombie.iso.IsoCell$PerPlayerRender[] perPlayerRender;
+    descriptor: [Lzombie/iso/IsoCell$PerPlayerRender;
+  public int stencilX1;
+    descriptor: I
+  public int stencilY1;
+    descriptor: I
+  public int stencilX2;
+    descriptor: I
+  public int stencilY2;
+    descriptor: I
+  public int deferredCharacterTick;
+    descriptor: I
+  public boolean recalcFloors;
+    descriptor: Z
+  public int recalcShading;
+    descriptor: I
+  public int lastMinX;
+    descriptor: I
+  public int lastMinY;
+    descriptor: I
+  public int lightUpdateCount;
+    descriptor: I
+  public boolean rendering;
+    descriptor: Z
+  public final boolean[] hideFloors;
+    descriptor: [Z
+  public final int[] unhideFloorsCounter;
+    descriptor: [I
+  public boolean occludedByOrphanStructureFlag;
+    descriptor: Z
+  public long playerPeekedRoomId;
+    descriptor: J
+  public final java.util.ArrayList<java.util.ArrayList<zombie.iso.areas.IsoBuilding>> playerOccluderBuildings;
+    descriptor: Ljava/util/ArrayList;
+  public final zombie.iso.areas.IsoBuilding[][] playerOccluderBuildingsArr;
+    descriptor: [[Lzombie/iso/areas/IsoBuilding;
+  public final long[] playerWindowPeekingRoomId;
+    descriptor: [J
+  public final boolean[] playerHidesOrphanStructures;
+    descriptor: [Z
+  public final boolean[] playerCutawaysDirty;
+    descriptor: [Z
+  public java.util.ArrayList<java.util.ArrayList<java.lang.Long>> tempPlayerCutawayRoomIds;
+    descriptor: Ljava/util/ArrayList;
+  public final zombie.iso.IsoGridSquare[] lastPlayerSquare;
+    descriptor: [Lzombie/iso/IsoGridSquare;
+  public final boolean[] lastPlayerSquareHalf;
+    descriptor: [Z
+  public final zombie.iso.IsoDirections[] lastPlayerDir;
+    descriptor: [Lzombie/iso/IsoDirections;
+  public final zombie.iso.Vector2[] lastPlayerAngle;
+    descriptor: [Lzombie/iso/Vector2;
+  public int hidesOrphanStructuresAbove;
+    descriptor: I
+  public final java.util.ArrayList<java.util.ArrayList<zombie.iso.areas.IsoBuilding>> zombieOccluderBuildings;
+    descriptor: Ljava/util/ArrayList;
+  public final zombie.iso.areas.IsoBuilding[][] zombieOccluderBuildingsArr;
+    descriptor: [[Lzombie/iso/areas/IsoBuilding;
+  public final zombie.iso.IsoGridSquare[] lastZombieSquare;
+    descriptor: [Lzombie/iso/IsoGridSquare;
+  public final boolean[] lastZombieSquareHalf;
+    descriptor: [Z
+  public final java.util.ArrayList<java.util.ArrayList<zombie.iso.areas.IsoBuilding>> otherOccluderBuildings;
+    descriptor: Ljava/util/ArrayList;
+  public final zombie.iso.areas.IsoBuilding[][] otherOccluderBuildingsArr;
+    descriptor: [[Lzombie/iso/areas/IsoBuilding;
+  public final java.util.ArrayList<zombie.iso.IsoGridSquare> gridSquaresTempLeft;
+    descriptor: Ljava/util/ArrayList;
+  public final java.util.ArrayList<zombie.iso.IsoGridSquare> gridSquaresTempRight;
+    descriptor: Ljava/util/ArrayList;
+  public int minX;
+    descriptor: I
+  public int maxX;
+    descriptor: I
+  public int minY;
+    descriptor: I
+  public int maxY;
+    descriptor: I
+  public int minZ;
+    descriptor: I
+  public int maxZ;
+    descriptor: I
+  public static int getMaxHeight();
+    descriptor: ()I
+
+  public static int getCellSizeInChunks();
+    descriptor: ()I
+
+  public static int getCellSizeInSquares();
+    descriptor: ()I
+
+  public zombie.iso.LotHeader getCurrentLotHeader();
+    descriptor: ()Lzombie/iso/LotHeader;
+
+  public zombie.iso.IsoChunkMap getChunkMap(int);
+    descriptor: (I)Lzombie/iso/IsoChunkMap;
+
+  public zombie.iso.IsoGridSquare getFreeTile(zombie.iso.RoomDef);
+    descriptor: (Lzombie/iso/RoomDef;)Lzombie/iso/IsoGridSquare;
+
+  public static java.util.Stack<zombie.iso.areas.BuildingScore> getBuildings();
+    descriptor: ()Ljava/util/Stack;
+
+  public static void setBuildings(java.util.Stack<zombie.iso.areas.BuildingScore>);
+    descriptor: (Ljava/util/Stack;)V
+
+  public zombie.characters.IsoZombie getNearestVisibleZombie(int);
+    descriptor: (I)Lzombie/characters/IsoZombie;
+
+  public zombie.iso.IsoChunk getChunkForGridSquare(int, int, int);
+    descriptor: (III)Lzombie/iso/IsoChunk;
+
+  public zombie.iso.IsoChunk getChunk(int, int);
+    descriptor: (II)Lzombie/iso/IsoChunk;
+
+  public zombie.iso.IsoCell(int, int);
+    descriptor: (II)V
+
+  public void CalculateVertColoursForTile(zombie.iso.IsoGridSquare, int, int, int, int);
+    descriptor: (Lzombie/iso/IsoGridSquare;IIII)V
+
+  public void DrawStencilMask();
+    descriptor: ()V
+
+  public void RenderTiles(int);
+    descriptor: (I)V
+
+  public void initTileShaders();
+    descriptor: ()V
+
+  public zombie.iso.IsoCell$PerPlayerRender getPerPlayerRenderAt(int);
+    descriptor: (I)Lzombie/iso/IsoCell$PerPlayerRender;
+
+  public void flattenAnyFoliage(zombie.iso.IsoCell$PerPlayerRender, int);
+    descriptor: (Lzombie/iso/IsoCell$PerPlayerRender;I)V
+
+  public void renderShadows();
+    descriptor: ()V
+
+  public void renderDebugPhysics(int);
+    descriptor: (I)V
+
+  public void renderDebugLighting(zombie.iso.IsoCell$PerPlayerRender, int);
+    descriptor: (Lzombie/iso/IsoCell$PerPlayerRender;I)V
+
+  public void RenderFloorShading(int);
+    descriptor: (I)V
+
+  public boolean IsPlayerWindowPeeking(int);
+    descriptor: (I)Z
+
+  public boolean CanBuildingSquareOccludePlayer(zombie.iso.IsoGridSquare, int);
+    descriptor: (Lzombie/iso/IsoGridSquare;I)Z
+
+  public long GetEffectivePlayerRoomId();
+    descriptor: ()J
+
+  public boolean SetCutawayRoomsForPlayer();
+    descriptor: ()Z
+
+  public boolean IsCutawaySquare(zombie.iso.IsoGridSquare, long);
+    descriptor: (Lzombie/iso/IsoGridSquare;J)Z
+
+  public boolean DoesSquareHaveValidCutaways(zombie.iso.IsoGridSquare, zombie.iso.IsoGridSquare, int, long);
+    descriptor: (Lzombie/iso/IsoGridSquare;Lzombie/iso/IsoGridSquare;IJ)Z
+
+  public boolean IsCollapsibleBuildingSquare(zombie.iso.IsoGridSquare);
+    descriptor: (Lzombie/iso/IsoGridSquare;)Z
+
+  public boolean collapsibleBuildingSquareAlgorithm(zombie.iso.BuildingDef, zombie.iso.IsoGridSquare, zombie.iso.IsoGridSquare);
+    descriptor: (Lzombie/iso/BuildingDef;Lzombie/iso/IsoGridSquare;Lzombie/iso/IsoGridSquare;)Z
+
+  public void setSnowTarget(int);
+    descriptor: (I)V
+
+  public int getSnowTarget();
+    descriptor: ()I
+
+  public boolean gridSquareIsSnow(int, int, int);
+    descriptor: (III)Z
+
+  public void RenderSnow(int);
+    descriptor: (I)V
+
+  public zombie.iso.areas.IsoBuilding getClosestBuildingExcept(zombie.characters.IsoGameCharacter, zombie.iso.areas.IsoRoom);
+    descriptor: (Lzombie/characters/IsoGameCharacter;Lzombie/iso/areas/IsoRoom;)Lzombie/iso/areas/IsoBuilding;
+
+  public int getDangerScore(int, int);
+    descriptor: (II)I
+
+  public void addToProcessIsoObject(zombie.iso.IsoObject);
+    descriptor: (Lzombie/iso/IsoObject;)V
+
+  public void addToProcessIsoObjectRemove(zombie.iso.IsoObject);
+    descriptor: (Lzombie/iso/IsoObject;)V
+
+  public void addToStaticUpdaterObjectList(zombie.iso.IsoObject);
+    descriptor: (Lzombie/iso/IsoObject;)V
+
+  public void addToProcessItems(zombie.inventory.InventoryItem);
+    descriptor: (Lzombie/inventory/InventoryItem;)V
+
+  public void addToProcessItems(java.util.ArrayList<zombie.inventory.InventoryItem>);
+    descriptor: (Ljava/util/ArrayList;)V
+
+  public void addToProcessItemsRemove(zombie.inventory.InventoryItem);
+    descriptor: (Lzombie/inventory/InventoryItem;)V
+
+  public void addToProcessItemsRemove(java.util.ArrayList<zombie.inventory.InventoryItem>);
+    descriptor: (Ljava/util/ArrayList;)V
+
+  public void addToProcessWorldItems(zombie.iso.objects.IsoWorldInventoryObject);
+    descriptor: (Lzombie/iso/objects/IsoWorldInventoryObject;)V
+
+  public void addToProcessWorldItemsRemove(zombie.iso.objects.IsoWorldInventoryObject);
+    descriptor: (Lzombie/iso/objects/IsoWorldInventoryObject;)V
+
+  public zombie.characters.IsoSurvivor getNetworkPlayer(int);
+    descriptor: (I)Lzombie/characters/IsoSurvivor;
+
+  public zombie.iso.IsoGridSquare ConnectNewSquare(zombie.iso.IsoGridSquare, boolean);
+    descriptor: (Lzombie/iso/IsoGridSquare;Z)Lzombie/iso/IsoGridSquare;
+
+  public void PlaceLot(java.lang.String, int, int, int, boolean);
+    descriptor: (Ljava/lang/String;IIIZ)V
+
+  public void PlaceLot(zombie.iso.IsoLot, int, int, int, boolean);
+    descriptor: (Lzombie/iso/IsoLot;IIIZ)V
+
+  public int PlaceLot(zombie.iso.IsoLot, int, int, int, zombie.iso.IsoChunk, int, int, boolean[]);
+    descriptor: (Lzombie/iso/IsoLot;IIILzombie/iso/IsoChunk;II[Z)I
+
+  public void setDrag(se.krka.kahlua.vm.KahluaTable, int);
+    descriptor: (Lse/krka/kahlua/vm/KahluaTable;I)V
+
+  public se.krka.kahlua.vm.KahluaTable getDrag(int);
+    descriptor: (I)Lse/krka/kahlua/vm/KahluaTable;
+
+  public boolean DoBuilding(int, boolean);
+    descriptor: (IZ)Z
+
+  public float DistanceFromSupport(int, int, int);
+    descriptor: (III)F
+
+  public java.util.ArrayList<zombie.iso.areas.IsoBuilding> getBuildingList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.iso.objects.IsoWindow> getWindowList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public void addToWindowList(zombie.iso.objects.IsoWindow);
+    descriptor: (Lzombie/iso/objects/IsoWindow;)V
+
+  public void removeFromWindowList(zombie.iso.objects.IsoWindow);
+    descriptor: (Lzombie/iso/objects/IsoWindow;)V
+
+  public java.util.Set<zombie.iso.IsoMovingObject> getObjectList();
+    descriptor: ()Ljava/util/Set;
+
+  public java.util.List<zombie.iso.IsoMovingObject> getObjectListForLua();
+    descriptor: ()Ljava/util/List;
+
+  public zombie.iso.areas.IsoRoom getRoom(int);
+    descriptor: (I)Lzombie/iso/areas/IsoRoom;
+
+  public java.util.ArrayList<zombie.iso.IsoPushableObject> getPushableObjectList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.HashMap<java.lang.Integer, zombie.iso.areas.BuildingScore> getBuildingScores();
+    descriptor: ()Ljava/util/HashMap;
+
+  public java.util.ArrayList<zombie.iso.areas.IsoRoom> getRoomList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.iso.IsoObject> getStaticUpdaterObjectList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.characters.IsoZombie> getZombieList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.characters.IsoGameCharacter> getRemoteSurvivorList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.Set<zombie.iso.IsoMovingObject> getRemoveList();
+    descriptor: ()Ljava/util/Set;
+
+  public java.util.Set<zombie.iso.IsoMovingObject> getAddList();
+    descriptor: ()Ljava/util/Set;
+
+  public void addMovingObject(zombie.iso.IsoMovingObject);
+    descriptor: (Lzombie/iso/IsoMovingObject;)V
+
+  public java.util.ArrayList<zombie.inventory.InventoryItem> getProcessItems();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.iso.objects.IsoWorldInventoryObject> getProcessWorldItems();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.ArrayList<zombie.iso.IsoObject> getProcessIsoObjects();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public java.util.Set<zombie.inventory.InventoryItem> getProcessItemsRemove();
+    descriptor: ()Ljava/util/Set;
+
+  public java.util.Set<zombie.vehicles.BaseVehicle> getVehicles();
+    descriptor: ()Ljava/util/Set;
+
+  public int getHeight();
+    descriptor: ()I
+
+  public void setHeight(int);
+    descriptor: (I)V
+
+  public int getWidth();
+    descriptor: ()I
+
+  public void setWidth(int);
+    descriptor: (I)V
+
+  public int getWorldX();
+    descriptor: ()I
+
+  public void setWorldX(int);
+    descriptor: (I)V
+
+  public int getWorldY();
+    descriptor: ()I
+
+  public void setWorldY(int);
+    descriptor: (I)V
+
+  public boolean isSafeToAdd();
+    descriptor: ()Z
+
+  public void setSafeToAdd(boolean);
+    descriptor: (Z)V
+
+  public java.util.Stack<zombie.iso.IsoLightSource> getLamppostPositions();
+    descriptor: ()Ljava/util/Stack;
+
+  public zombie.iso.IsoLightSource getLightSourceAt(int, int, int);
+    descriptor: (III)Lzombie/iso/IsoLightSource;
+
+  public void addLamppost(zombie.iso.IsoLightSource);
+    descriptor: (Lzombie/iso/IsoLightSource;)V
+
+  public zombie.iso.IsoLightSource addLamppost(int, int, int, float, float, float, int);
+    descriptor: (IIIFFFI)Lzombie/iso/IsoLightSource;
+
+  public void removeLamppost(int, int, int);
+    descriptor: (III)V
+
+  public void removeLamppost(zombie.iso.IsoLightSource);
+    descriptor: (Lzombie/iso/IsoLightSource;)V
+
+  public int getCurrentLightX();
+    descriptor: ()I
+
+  public void setCurrentLightX(int);
+    descriptor: (I)V
+
+  public int getCurrentLightY();
+    descriptor: ()I
+
+  public void setCurrentLightY(int);
+    descriptor: (I)V
+
+  public int getCurrentLightZ();
+    descriptor: ()I
+
+  public void setCurrentLightZ(int);
+    descriptor: (I)V
+
+  public int getMinX();
+    descriptor: ()I
+
+  public void setMinX(int);
+    descriptor: (I)V
+
+  public int getMaxX();
+    descriptor: ()I
+
+  public void setMaxX(int);
+    descriptor: (I)V
+
+  public int getMinY();
+    descriptor: ()I
+
+  public void setMinY(int);
+    descriptor: (I)V
+
+  public int getMaxY();
+    descriptor: ()I
+
+  public void setMaxY(int);
+    descriptor: (I)V
+
+  public int getMinZ();
+    descriptor: ()I
+
+  public void setMinZ(int);
+    descriptor: (I)V
+
+  public int getMaxZ();
+    descriptor: ()I
+
+  public void setMaxZ(int);
+    descriptor: (I)V
+
+  public zombie.core.utils.OnceEvery getDangerUpdate();
+    descriptor: ()Lzombie/core/utils/OnceEvery;
+
+  public void setDangerUpdate(zombie.core.utils.OnceEvery);
+    descriptor: (Lzombie/core/utils/OnceEvery;)V
+
+  public java.lang.Thread getLightInfoUpdate();
+    descriptor: ()Ljava/lang/Thread;
+
+  public void setLightInfoUpdate(java.lang.Thread);
+    descriptor: (Ljava/lang/Thread;)V
+
+  public java.util.ArrayList<zombie.characters.IsoSurvivor> getSurvivorList();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public static int getRComponent(int);
+    descriptor: (I)I
+
+  public static int getGComponent(int);
+    descriptor: (I)I
+
+  public static int getBComponent(int);
+    descriptor: (I)I
+
+  public static int toIntColor(float, float, float, float);
+    descriptor: (FFFF)I
+
+  public zombie.iso.IsoGridSquare getRandomOutdoorTile();
+    descriptor: ()Lzombie/iso/IsoGridSquare;
+
+  public java.util.Stack<zombie.iso.areas.BuildingScore> getBestBuildings(zombie.iso.IsoCell$BuildingSearchCriteria, int);
+    descriptor: (Lzombie/iso/IsoCell$BuildingSearchCriteria;I)Ljava/util/Stack;
+
+  public boolean blocked(zombie.ai.astar.Mover, int, int, int, int, int, int);
+    descriptor: (Lzombie/ai/astar/Mover;IIIIII)Z
+
+  public void Dispose();
+    descriptor: ()V
+
+  public zombie.iso.IsoGridSquare getGridSquare(double, double, double);
+    descriptor: (DDD)Lzombie/iso/IsoGridSquare;
+
+  public zombie.iso.IsoGridSquare getOrCreateGridSquare(double, double, double);
+    descriptor: (DDD)Lzombie/iso/IsoGridSquare;
+
+  public void setCacheGridSquare(int, int, int, zombie.iso.IsoGridSquare);
+    descriptor: (IIILzombie/iso/IsoGridSquare;)V
+
+  public void setCacheChunk(zombie.iso.IsoChunk);
+    descriptor: (Lzombie/iso/IsoChunk;)V
+
+  public void setCacheChunk(zombie.iso.IsoChunk, int);
+    descriptor: (Lzombie/iso/IsoChunk;I)V
+
+  public void clearCacheGridSquare(int);
+    descriptor: (I)V
+
+  public void setCacheGridSquareLocal(int, int, int, zombie.iso.IsoGridSquare, int);
+    descriptor: (IIILzombie/iso/IsoGridSquare;I)V
+
+  public zombie.iso.IsoGridSquare getGridSquare(java.lang.Double, java.lang.Double, java.lang.Double);
+    descriptor: (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)Lzombie/iso/IsoGridSquare;
+
+  public zombie.iso.IsoGridSquare getGridSquare(int, int, int);
+    descriptor: (III)Lzombie/iso/IsoGridSquare;
+
+  public void EnsureSurroundNotNull(int, int, int);
+    descriptor: (III)V
+
+  public void DeleteAllMovingObjects();
+    descriptor: ()V
+
+  public int getMaxFloors();
+    descriptor: ()I
+
+  public se.krka.kahlua.vm.KahluaTable getLuaObjectList();
+    descriptor: ()Lse/krka/kahlua/vm/KahluaTable;
+
+  public int getHeightInTiles();
+    descriptor: ()I
+
+  public int getWidthInTiles();
+    descriptor: ()I
+
+  public boolean isNull(int, int, int);
+    descriptor: (III)Z
+
+  public void Remove(zombie.iso.IsoMovingObject);
+    descriptor: (Lzombie/iso/IsoMovingObject;)V
+
+  public static zombie.iso.IsoCell getInstance();
+    descriptor: ()Lzombie/iso/IsoCell;
+
+  public void render();
+    descriptor: ()V
+
+  public void invalidatePeekedRoom(int);
+    descriptor: (I)V
+
+  public zombie.iso.weather.fx.IsoWeatherFX getWeatherFX();
+    descriptor: ()Lzombie/iso/weather/fx/IsoWeatherFX;
+
+  public void renderRain();
+    descriptor: ()V
+
+  public void setRainAlpha(int);
+    descriptor: (I)V
+
+  public void setRainIntensity(int);
+    descriptor: (I)V
+
+  public int getRainIntensity();
+    descriptor: ()I
+
+  public void setRainSpeed(int);
+    descriptor: (I)V
+
+  public void reloadRainTextures();
+    descriptor: ()V
+
+  public void GetBuildingsInFrontOfCharacter(java.util.ArrayList<zombie.iso.areas.IsoBuilding>, zombie.iso.IsoGridSquare, boolean);
+    descriptor: (Ljava/util/ArrayList;Lzombie/iso/IsoGridSquare;Z)V
+
+  public java.util.ArrayList<zombie.iso.areas.IsoBuilding> GetBuildingsInFrontOfMustSeeSquare(zombie.iso.IsoGridSquare, zombie.iso.IsoGridOcclusionData$OcclusionFilter);
+    descriptor: (Lzombie/iso/IsoGridSquare;Lzombie/iso/IsoGridOcclusionData$OcclusionFilter;)Ljava/util/ArrayList;
+
+  public zombie.iso.areas.IsoBuilding GetPeekedInBuilding(zombie.iso.IsoGridSquare, zombie.iso.IsoDirections);
+    descriptor: (Lzombie/iso/IsoGridSquare;Lzombie/iso/IsoDirections;)Lzombie/iso/areas/IsoBuilding;
+
+  public void GetSquaresAroundPlayerSquare(zombie.characters.IsoPlayer, zombie.iso.IsoGridSquare, java.util.ArrayList<zombie.iso.IsoGridSquare>, java.util.ArrayList<zombie.iso.IsoGridSquare>);
+    descriptor: (Lzombie/characters/IsoPlayer;Lzombie/iso/IsoGridSquare;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+  public boolean IsBehindStuff(zombie.iso.IsoGridSquare);
+    descriptor: (Lzombie/iso/IsoGridSquare;)Z
+
+  public static zombie.iso.IsoDirections FromMouseTile();
+    descriptor: ()Lzombie/iso/IsoDirections;
+
+  public void update();
+    descriptor: ()V
+
+  public zombie.iso.IsoGridSquare getRandomFreeTileInRoom();
+    descriptor: ()Lzombie/iso/IsoGridSquare;
+
+  public void roomSpotted(zombie.iso.areas.IsoRoom);
+    descriptor: (Lzombie/iso/areas/IsoRoom;)V
+
+  public void ProcessSpottedRooms();
+    descriptor: ()V
+
+  public zombie.iso.IsoObject addTileObject(zombie.iso.IsoGridSquare, java.lang.String);
+    descriptor: (Lzombie/iso/IsoGridSquare;Ljava/lang/String;)Lzombie/iso/IsoObject;
+
+  public void save(java.io.DataOutputStream, boolean) throws java.io.IOException;
+    descriptor: (Ljava/io/DataOutputStream;Z)V
+
+  public boolean LoadPlayer(int) throws java.io.FileNotFoundException, java.io.IOException;
+    descriptor: (I)Z
+
+  public zombie.iso.IsoGridSquare getRelativeGridSquare(int, int, int);
+    descriptor: (III)Lzombie/iso/IsoGridSquare;
+
+  public zombie.iso.IsoGridSquare createNewGridSquare(int, int, int, boolean);
+    descriptor: (IIIZ)Lzombie/iso/IsoGridSquare;
+
+  public zombie.iso.IsoGridSquare getGridSquareDirect(int, int, int, int);
+    descriptor: (IIII)Lzombie/iso/IsoGridSquare;
+
+  public boolean isInChunkMap(int, int);
+    descriptor: (II)Z
+
+  public java.util.ArrayList<zombie.iso.IsoObject> getProcessIsoObjectRemove();
+    descriptor: ()Ljava/util/ArrayList;
+
+  public void checkHaveRoof(int, int);
+    descriptor: (II)V
+
+  public zombie.characters.IsoZombie getFakeZombieForHit();
+    descriptor: ()Lzombie/characters/IsoZombie;
+
+  public void addHeatSource(zombie.iso.IsoHeatSource);
+    descriptor: (Lzombie/iso/IsoHeatSource;)V
+
+  public void removeHeatSource(zombie.iso.IsoHeatSource);
+    descriptor: (Lzombie/iso/IsoHeatSource;)V
+
+  public void updateHeatSources();
+    descriptor: ()V
+
+  public int getHeatSourceTemperature(int, int, int);
+    descriptor: (III)I
+
+  public float getHeatSourceHighestTemperature(float, int, int, int);
+    descriptor: (FIII)F
+
+  public void putInVehicle(zombie.characters.IsoGameCharacter);
+    descriptor: (Lzombie/characters/IsoGameCharacter;)V
+
+  public void resumeVehicleSounds(zombie.characters.IsoGameCharacter);
+    descriptor: (Lzombie/characters/IsoGameCharacter;)V
+
+  public void AddUniqueToBuildingList(java.util.ArrayList<zombie.iso.areas.IsoBuilding>, zombie.iso.areas.IsoBuilding);
+    descriptor: (Ljava/util/ArrayList;Lzombie/iso/areas/IsoBuilding;)V
+
+  public zombie.iso.sprite.IsoSpriteManager getSpriteManager();
+    descriptor: ()Lzombie/iso/sprite/IsoSpriteManager;
+
+  public java.util.List<zombie.characters.animals.IsoAnimal> getAnimals();
+    descriptor: ()Ljava/util/List;
+
+  public static boolean isBasementWallAdjacentToTheVoid_North(zombie.iso.IsoObject);
+    descriptor: (Lzombie/iso/IsoObject;)Z
+
+  public static boolean isBasementWallAdjacentToTheVoid_West(zombie.iso.IsoObject);
+    descriptor: (Lzombie/iso/IsoObject;)Z
+}

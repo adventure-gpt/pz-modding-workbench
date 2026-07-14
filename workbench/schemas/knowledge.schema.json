@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PZ Workbench Knowledge Record",
+  "type": "object",
+  "required": ["id", "kind", "status", "summary", "scope", "evidence", "updatedAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "kind": { "enum": ["incident", "decision", "feedback", "unknown", "contract"] },
+    "status": { "enum": ["provisional", "confirmed", "superseded", "open", "closed"] },
+    "summary": { "type": "string" },
+    "scope": { "type": "array", "items": { "type": "string" } },
+    "versions": { "type": "object" },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "regressionTests": { "type": "array", "items": { "type": "string" } },
+    "supersedes": { "type": "array", "items": { "type": "string" } },
+    "updatedAt": { "type": "string" }
+  }
+}

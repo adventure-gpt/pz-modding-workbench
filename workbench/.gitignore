@@ -1,0 +1,13 @@
+cache/
+state/
+turns/open/
+config/workbench.json
+config/*.backup-*
+docs/generated/api/*.csv
+docs/generated/api/*.jsonl
+docs/generated/search/
+*.log
+*.tmp
+*.bak
+*.pyc
+__pycache__/

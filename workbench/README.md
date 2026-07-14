@@ -1,0 +1,40 @@
+# PZ Modding Workbench
+
+PZ Modding Workbench is a local research, testing, and release environment for
+Project Zomboid mod authors using Codex on Windows. It is designed for any mod:
+Lua-only, Java/ZombieBuddy, multiplayer, UI, vehicles, crafting, world content,
+assets, localization, or server administration.
+
+The installer configures the workbench, installs the Codex skill, preserves and
+extends an existing workspace `AGENTS.md`, and indexes the author's exact game
+build and mod sources. The bundled documentation provides an immediately useful
+Build 42 baseline while local generation keeps exact-build evidence current.
+
+## First Run
+
+```powershell
+.\pz-workbench.ps1 doctor
+.\pz-workbench.ps1 fingerprint -Deep
+.\pz-workbench.ps1 decompile -Target game
+.\pz-workbench.ps1 document
+.\pz-workbench.ps1 index
+```
+
+ZombieBuddy is optional. When installed, `decompile -Target all` and the
+ZombieBuddy references add its exact JAR, transformer, exposure, and signing
+surfaces to the same searchable evidence base.
+
+## Core Commands
+
+- `begin` / `finish`: mandatory task record and retrospective.
+- `search`: full-text search across local mods, vanilla Lua/scripts, docs, and
+  generated decompilation.
+- `contract`: exact Java signature lookup through `javap`.
+- `diagnostics`: copy logs and relevant server mod state into a dated bundle.
+- `compatibility`: discover Mod IDs, dependencies, event hooks, wrappers, Java
+  packages, and likely collision surfaces across the whole source workspace.
+- `test-mod`: run commands declared by a mod profile.
+- `release-check`: validate identity, Workshop metadata, profile policy, and
+  unfinished work before publishing.
+
+See `docs/INDEX.md` and `profiles/README.md` for the full operating model.

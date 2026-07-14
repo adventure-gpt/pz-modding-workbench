@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Zomboid Mod Engineering"
+  short_description: "Exact-build PZ and ZombieBuddy engineering"
+  default_prompt: "Use $project-zomboid-modding to investigate and implement this Project Zomboid task against the exact local build."
+policy:
+  allow_implicit_invocation: true

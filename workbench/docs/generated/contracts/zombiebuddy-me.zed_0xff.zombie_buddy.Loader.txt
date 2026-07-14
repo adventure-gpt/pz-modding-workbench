@@ -1,0 +1,29 @@
+﻿# Source JAR: C:\Program Files (x86)\Steam\steamapps\workshop\content\108600\3619862853\mods\ZombieBuddy\libs\ZombieBuddy.jar
+# SHA-256: 6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6
+# Generated: 2026-07-14T02:14:37.0926725-04:00
+
+Compiled from "Loader.java"
+public class me.zed_0xff.zombie_buddy.Loader {
+  public static boolean g_hasDoLoadingText;
+    descriptor: Z
+  public me.zed_0xff.zombie_buddy.Loader();
+    descriptor: ()V
+
+  public static void loadMods(java.util.ArrayList<java.lang.String>);
+    descriptor: (Ljava/util/ArrayList;)V
+
+  public static void onEnterLoadMods(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public static void onExitLoadMods(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public static void setAutoFixModOrder(boolean);
+    descriptor: (Z)V
+
+  public static boolean fixApprovalDialogCursor();
+    descriptor: ()Z
+
+  public static void setFixApprovalDialogCursor(boolean);
+    descriptor: (Z)V
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "paths": {
+    "repoRoot": "{{WORKSPACE_ROOT}}",
+    "gameRoot": "{{GAME_ROOT}}",
+    "gameJar": "{{GAME_JAR}}",
+    "workshopCache": "{{WORKSHOP_CACHE}}",
+    "localMods": "{{LOCAL_MODS}}",
+    "zomboidUser": "{{ZOMBOID_USER}}",
+    "projectZomboidJava": "{{PZ_JAVA}}",
+    "zombieBuddy": "{{ZOMBIEBUDDY_ROOT}}",
+    "zombieBuddyJar": "{{ZOMBIEBUDDY_JAR}}",
+    "cfrJar": "{{CFR_JAR}}"
+  },
+  "sourceExclusions": [],
+  "policies": {
+    "sourceIsTruth": true,
+    "protectLiveRuntime": true,
+    "requireTurnRecord": true,
+    "requireExactBuildEvidence": true
+  }
+}

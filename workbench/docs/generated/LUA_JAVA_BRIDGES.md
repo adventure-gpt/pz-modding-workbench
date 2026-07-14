@@ -1,0 +1,5007 @@
+# Java/Lua Bridge Reference
+
+Generated: 2026-07-14T10:59:30.171878+00:00
+
+This is a search-oriented inventory of reconstructed Java lines mentioning Lua managers, events, Kahlua, exposure, or event triggers. Confirm semantics in surrounding source and bytecode.
+
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:27`: `protected TokenFilterContext _exposedContext;`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:146`: `if (!this._allowMultipleMatches && this._currToken != null && this._exposedContext == null && this._currToken.isScalarValue() && !this._headContext.isStartHandled() && this._inclusion == TokenFilter.Inclusion.ONLY_INCLUDE_ALL && this._itemF`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:150`: `TokenFilterContext ctxt = this._exposedContext;`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:158`: `this._exposedContext = null;`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:165`: `this._exposedContext = ctxt = this._headContext.findChildOf(ctxt);`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:541`: `this._exposedContext = buffRoot;`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:551`: `this._exposedContext = ctxt = this._exposedContext.findChildOf(ctxt);`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:554`: `} while ((t = this._exposedContext.nextTokenToRead()) == null);`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:746`: `if (this._exposedContext != null) {`
+- `com/fasterxml/jackson/core/filter/FilteringParserDelegate.java:747`: `return this._exposedContext;`
+- `com/sun/jna/platform/unix/X11.java:1467`: `public XExposeEvent xexpose;`
+- `com/sun/jna/platform/unix/X11.java:1468`: `public XGraphicsExposeEvent xgraphicsexpose;`
+- `com/sun/jna/platform/unix/X11.java:1469`: `public XNoExposeEvent xnoexpose;`
+- `org/luaj/kahluafork/compiler/FuncState.java:12`: `import se.krka.kahlua.vm.KahluaException;`
+- `org/luaj/kahluafork/compiler/FuncState.java:1100`: `throw new KahluaException((Object)"compiler assert failed");`
+- `org/luaj/kahluafork/compiler/LexState.java:17`: `import se.krka.kahlua.vm.KahluaException;`
+- `org/luaj/kahluafork/compiler/LexState.java:234`: `throw new KahluaException(errorMessage, cid, this.linenumber);`
+- `org/lwjgl/system/linux/XEvent.java:134`: `public XExposeEvent xexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:135`: `return XEvent.nxexpose(this.address());`
+- `org/lwjgl/system/linux/XEvent.java:138`: `public XGraphicsExposeEvent xgraphicsexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:139`: `return XEvent.nxgraphicsexpose(this.address());`
+- `org/lwjgl/system/linux/XEvent.java:142`: `public XNoExposeEvent xnoexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:143`: `return XEvent.nxnoexpose(this.address());`
+- `org/lwjgl/system/linux/XEvent.java:368`: `public static XExposeEvent nxexpose(long struct) {`
+- `org/lwjgl/system/linux/XEvent.java:372`: `public static XGraphicsExposeEvent nxgraphicsexpose(long struct) {`
+- `org/lwjgl/system/linux/XEvent.java:376`: `public static XNoExposeEvent nxnoexpose(long struct) {`
+- `org/lwjgl/system/linux/XEvent.java:576`: `public XExposeEvent xexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:577`: `return XEvent.nxexpose(this.address());`
+- `org/lwjgl/system/linux/XEvent.java:580`: `public XGraphicsExposeEvent xgraphicsexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:581`: `return XEvent.nxgraphicsexpose(this.address());`
+- `org/lwjgl/system/linux/XEvent.java:584`: `public XNoExposeEvent xnoexpose() {`
+- `org/lwjgl/system/linux/XEvent.java:585`: `return XEvent.nxnoexpose(this.address());`
+- `se/krka/kahlua/converter/KahluaConverterManager.java:13`: `public class KahluaConverterManager {`
+- `se/krka/kahlua/integration/doc/ApiDocumentationExporter.java:14`: `import se.krka.kahlua.integration.expose.ClassDebugInformation;`
+- `se/krka/kahlua/integration/doc/ApiDocumentationExporter.java:15`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/doc/ApiInformation.java:7`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/doc/DokuWikiPrinter.java:13`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/doc/DokuWikiPrinter.java:14`: `import se.krka.kahlua.integration.expose.MethodParameter;`
+- `se/krka/kahlua/integration/expose/AnnotationUtil.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/caller/AbstractCaller.java:4`: `package se.krka.kahlua.integration.expose.caller;`
+- `se/krka/kahlua/integration/expose/caller/AbstractCaller.java:6`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/caller/AbstractCaller.java:7`: `import se.krka.kahlua.integration.expose.caller.Caller;`
+- `se/krka/kahlua/integration/expose/caller/Caller.java:4`: `package se.krka.kahlua.integration.expose.caller;`
+- `se/krka/kahlua/integration/expose/caller/Caller.java:7`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/caller/ConstructorCaller.java:4`: `package se.krka.kahlua.integration.expose.caller;`
+- `se/krka/kahlua/integration/expose/caller/ConstructorCaller.java:8`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/caller/ConstructorCaller.java:9`: `import se.krka.kahlua.integration.expose.caller.AbstractCaller;`
+- `se/krka/kahlua/integration/expose/caller/MethodCaller.java:4`: `package se.krka.kahlua.integration.expose.caller;`
+- `se/krka/kahlua/integration/expose/caller/MethodCaller.java:8`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/caller/MethodCaller.java:9`: `import se.krka.kahlua.integration.expose.caller.AbstractCaller;`
+- `se/krka/kahlua/integration/expose/ClassDebugInformation.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/ClassDebugInformation.java:17`: `import se.krka.kahlua.integration.expose.AnnotationUtil;`
+- `se/krka/kahlua/integration/expose/ClassDebugInformation.java:18`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/expose/ClassDebugInformation.java:19`: `import se.krka.kahlua.integration.expose.MethodParameter;`
+- `se/krka/kahlua/integration/expose/ClassDebugInformation.java:20`: `import se.krka.kahlua.integration.expose.TypeUtil;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:25`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:28`: `import se.krka.kahlua.integration.expose.AnnotationUtil;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:29`: `import se.krka.kahlua.integration.expose.ClassDebugInformation;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:30`: `import se.krka.kahlua.integration.expose.LuaJavaInvoker;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:31`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:32`: `import se.krka.kahlua.integration.expose.MultiLuaJavaInvoker;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:33`: `import se.krka.kahlua.integration.expose.caller.ConstructorCaller;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:34`: `import se.krka.kahlua.integration.expose.caller.MethodCaller;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:37`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:38`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:50`: `private final KahluaConverterManager manager;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:52`: `private final KahluaTable environment;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:53`: `private final KahluaTable classMetatables;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:55`: `private final KahluaTable autoExposeBase;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:59`: `public LuaJavaClassExposer(KahluaConverterManager manager, Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:63`: `public LuaJavaClassExposer(KahluaConverterManager manager, Platform platform, KahluaTable environment_, KahluaTable autoExposeBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:68`: `this.classMetatables = KahluaUtil.getClassMetatables(platform, this.environment);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:80`: `private KahluaTable getMetaTable(Class<?> clazz) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:81`: `return (KahluaTable)this.classMetatables.rawget(clazz);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:84`: `private KahluaTable getIndexTable(KahluaTable metaTable) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:92`: `if (indexObject instanceof KahluaTable) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:93`: `KahluaTable kahluaTable = (KahluaTable)indexObject;`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:99`: `public void exposeGlobalObjectFunction(KahluaTable environment, Object owner, Method method) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:100`: `this.exposeGlobalObjectFunction(environment, owner, method, method.getName());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:103`: `public void exposeGlobalObjectFunction(KahluaTable environment, Object owner, Method method, String methodName) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:109`: `public void exposeGlobalClassFunction(KahluaTable environment, Class<?> clazz, Constructor<?> constructor, String methodName) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:130`: `public void exposeGlobalClassFunction(KahluaTable environment, Class<?> clazz, Method method, String methodName) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:134`: `public void exposeMethod(Class<?> clazz, Method method, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:135`: `this.exposeMethod(clazz, method, method.getName(), staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:138`: `public void exposeMethod(Class<?> clazz, Method method, String methodName, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:145`: `KahluaTable metaTable = this.getMetaTable(clazz);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:146`: `KahluaTable indexTable = this.getIndexTable(metaTable);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:150`: `private void addInvoker(KahluaTable indexTable, String methodName, LuaJavaInvoker invoker) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:180`: `this.exposeLikeJavaRecursively(clazz, this.autoExposeBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:200`: `private void setupMetaTables(Class<?> clazz, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:202`: `this.exposeLikeJavaRecursively(superClazz, staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:203`: `KahluaTable superMetaTable = this.getMetaTable(superClazz);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:204`: `KahluaTable metatable = this.platform.newTable();`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:205`: `KahluaTable indexTable = this.platform.newTable();`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:214`: `private void addJavaEquals(KahluaTable metatable) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:229`: `public void exposeGlobalFunctions(Object object) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:236`: `this.exposeGlobalObjectFunction(this.environment, object, method, methodName);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:240`: `public void exposeLikeJava(Class<?> clazz) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:241`: `this.exposeLikeJava(clazz, this.autoExposeBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:244`: `public void exposeLikeJava(Class<?> clazz, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:249`: `this.exposeMethods(clazz, staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:251`: `this.exposeStatics(clazz, staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:255`: `private void exposeStatics(Class<?> clazz, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:258`: `KahluaTable container = this.createTableStructure(staticBase, packageStructure);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:266`: `this.exposeGlobalClassFunction(container, clazz, method, name);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:286`: `private void exposeMethods(Class<?> clazz, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:290`: `this.exposeMethod(clazz, method, name, staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:294`: `private KahluaTable createTableStructure(KahluaTable base, String[] structure) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:296`: `base = KahluaUtil.getOrCreateTable(this.platform, base, s);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:351`: `return KahluaUtil.tostring(obj, KahluaUtil.getWorkerThread(this.platform, this.environment));`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:354`: `public void exposeLikeJavaRecursively(Type type, KahluaTable staticBase) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:355`: `this.exposeLikeJava(staticBase, this.visitedTypes, type);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:358`: `private void exposeLikeJava(KahluaTable staticBase, Set<Type> visited, Type type) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:371`: `this.exposeLikeJavaByClass(staticBase, visited, clazz);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:374`: `this.exposeList(staticBase, visited, wildcardType.getLowerBounds());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:375`: `this.exposeList(staticBase, visited, wildcardType.getUpperBounds());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:378`: `this.exposeLikeJava(staticBase, visited, parameterizedType.getRawType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:379`: `this.exposeLikeJava(staticBase, visited, parameterizedType.getOwnerType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:380`: `this.exposeList(staticBase, visited, parameterizedType.getActualTypeArguments());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:383`: `this.exposeList(staticBase, visited, typeVariable.getBounds());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:386`: `this.exposeLikeJava(staticBase, visited, genericArrayType.getGenericComponentType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:390`: `private void exposeList(KahluaTable staticBase, Set<Type> visited, Type[] types) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:392`: `this.exposeLikeJava(staticBase, visited, t);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:396`: `private void exposeLikeJavaByClass(KahluaTable staticBase, Set<Type> visited, Class<?> clazz) {`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:403`: `this.exposeList(staticBase, visited, clazz.getInterfaces());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:404`: `this.exposeLikeJava(staticBase, visited, clazz.getGenericSuperclass());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:406`: `this.exposeLikeJavaByClass(staticBase, visited, clazz.getComponentType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:408`: `this.exposeLikeJava(clazz, staticBase);`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:411`: `this.exposeList(staticBase, visited, method.getGenericParameterTypes());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:412`: `this.exposeList(staticBase, visited, method.getGenericExceptionTypes());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:413`: `this.exposeLikeJava(staticBase, visited, method.getGenericReturnType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:416`: `this.exposeLikeJava(staticBase, visited, ((Field)accessibleObject).getGenericType());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:419`: `this.exposeList(staticBase, visited, ((Constructor)accessibleObject).getParameterTypes());`
+- `se/krka/kahlua/integration/expose/LuaJavaClassExposer.java:420`: `this.exposeList(staticBase, visited, ((Constructor)accessibleObject).getExceptionTypes());`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:8`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:9`: `import se.krka.kahlua.integration.expose.ClassDebugInformation;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:10`: `import se.krka.kahlua.integration.expose.LuaJavaClassExposer;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:11`: `import se.krka.kahlua.integration.expose.MethodArguments;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:12`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:13`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:14`: `import se.krka.kahlua.integration.expose.caller.Caller;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:20`: `private final LuaJavaClassExposer exposer;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:21`: `private final KahluaConverterManager manager;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:32`: `public LuaJavaInvoker(LuaJavaClassExposer exposer, KahluaConverterManager manager, Class<?> clazz, String name, Caller caller) {`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:33`: `this.exposer = exposer;`
+- `se/krka/kahlua/integration/expose/LuaJavaInvoker.java:190`: `ClassDebugInformation debugInformation = this.exposer.getDebugdata(this.clazz);`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:7`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:8`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:87`: `if (UIManager.defaultthread == LuaManager.thread) {`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:89`: `StringBuilder sb = LuaManager.thread.startErrorMessage();`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:91`: `LuaManager.thread.flushErrorMessage();`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:93`: `LuaManager.thread.doStacktraceProper();`
+- `se/krka/kahlua/integration/expose/MethodArguments.java:95`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.currentLine - 1);`
+- `se/krka/kahlua/integration/expose/MethodDebugInformation.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/MethodDebugInformation.java:7`: `import se.krka.kahlua.integration.expose.MethodParameter;`
+- `se/krka/kahlua/integration/expose/MethodDebugInformation.java:8`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/MethodDebugInformation.java:9`: `import se.krka.kahlua.integration.expose.TypeUtil;`
+- `se/krka/kahlua/integration/expose/MethodParameter.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/MultiLuaJavaInvoker.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/MultiLuaJavaInvoker.java:10`: `import se.krka.kahlua.integration.expose.LuaJavaInvoker;`
+- `se/krka/kahlua/integration/expose/MultiLuaJavaInvoker.java:11`: `import se.krka.kahlua.integration.expose.MethodArguments;`
+- `se/krka/kahlua/integration/expose/MultiLuaJavaInvoker.java:12`: `import se.krka.kahlua.integration.expose.ReturnValues;`
+- `se/krka/kahlua/integration/expose/ReturnValues.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/expose/ReturnValues.java:7`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `se/krka/kahlua/integration/expose/ReturnValues.java:13`: `private KahluaConverterManager manager;`
+- `se/krka/kahlua/integration/expose/ReturnValues.java:20`: `public static ReturnValues get(KahluaConverterManager manager, LuaCallFrame callFrame) {`
+- `se/krka/kahlua/integration/expose/ReturnValues.java:43`: `ReturnValues(KahluaConverterManager manager, LuaCallFrame callFrame) {`
+- `se/krka/kahlua/integration/expose/TypeUtil.java:4`: `package se.krka.kahlua.integration.expose;`
+- `se/krka/kahlua/integration/LuaCaller.java:6`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `se/krka/kahlua/integration/LuaCaller.java:8`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/integration/LuaCaller.java:11`: `private final KahluaConverterManager converterManager;`
+- `se/krka/kahlua/integration/LuaCaller.java:13`: `public LuaCaller(KahluaConverterManager converterManager) {`
+- `se/krka/kahlua/integration/LuaCaller.java:17`: `public void pcallvoid(KahluaThread thread2, Object functionObject, Object arg) {`
+- `se/krka/kahlua/integration/LuaCaller.java:21`: `public void pcallvoid(KahluaThread thread2, Object functionObject, Object arg, Object arg2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:25`: `public void pcallvoid(KahluaThread thread2, Object functionObject, Object arg, Object arg2, Object arg3) {`
+- `se/krka/kahlua/integration/LuaCaller.java:29`: `public Boolean pcallBoolean(KahluaThread thread2, Object functionObject, Object arg, Object arg2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:33`: `public Boolean pcallBoolean(KahluaThread thread2, Object functionObject, Object arg, Object arg2, Object arg3) {`
+- `se/krka/kahlua/integration/LuaCaller.java:37`: `public void pcallvoid(KahluaThread thread2, Object functionObject, Object[] args2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:46`: `public Object[] pcall(KahluaThread thread2, Object functionObject, Object ... args2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:56`: `public Object[] pcall(KahluaThread thread2, Object functionObject, Object arg) {`
+- `se/krka/kahlua/integration/LuaCaller.java:64`: `public Boolean protectedCallBoolean(KahluaThread thread2, Object functionObject, Object arg) {`
+- `se/krka/kahlua/integration/LuaCaller.java:69`: `public Boolean protectedCallBoolean(KahluaThread thread2, Object functionObject, Object arg, Object arg2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:75`: `public Boolean protectedCallBoolean(KahluaThread thread2, Object functionObject, Object arg, Object arg2, Object arg3) {`
+- `se/krka/kahlua/integration/LuaCaller.java:82`: `public Boolean pcallBoolean(KahluaThread thread2, Object functionObject, Object[] args2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:91`: `public LuaReturn protectedCall(KahluaThread thread2, Object functionObject, Object ... args2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:95`: `public void protectedCallVoid(KahluaThread thread2, Object functionObject, Object arg) {`
+- `se/krka/kahlua/integration/LuaCaller.java:100`: `public void protectedCallVoid(KahluaThread thread2, Object functionObject, Object arg, Object arg2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:106`: `public void protectedCallVoid(KahluaThread thread2, Object functionObject, Object arg, Object arg2, Object arg3) {`
+- `se/krka/kahlua/integration/LuaCaller.java:113`: `public void protectedCallVoid(KahluaThread thread2, Object functionObject, Object[] args2) {`
+- `se/krka/kahlua/integration/LuaCaller.java:117`: `public Boolean protectedCallBoolean(KahluaThread thread2, Object functionObject, Object[] args2) {`
+- `se/krka/kahlua/integration/LuaFail.java:7`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/integration/LuaFail.java:31`: `return KahluaUtil.rawTostring(this.returnValues[1]);`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:10`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:20`: `import se.krka.kahlua.threading.BlockingKahluaThread;`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:21`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:22`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:23`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:41`: `public KahluaTable newTable() {`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:42`: `return new KahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:46`: `public KahluaTable newEnvironment() {`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:47`: `KahluaTable env = this.newTable();`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:53`: `public void setupEnvironment(KahluaTable env) {`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:56`: `env.rawset("_VERSION", (Object)"Kahlua kahlua.major.kahlua.minor.kahlua.fix for Lua lua.version (J2SE)");`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:66`: `KahluaThread workerThread = this.setupWorkerThread(env);`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:67`: `KahluaUtil.setupLibraryText(env, workerThread, new File("stdlib.lua").getAbsoluteFile());`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:78`: `private KahluaThread setupWorkerThread(KahluaTable env) {`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:79`: `BlockingKahluaThread thread2 = new BlockingKahluaThread(this, env);`
+- `se/krka/kahlua/j2se/J2SEPlatform.java:80`: `KahluaUtil.setWorkerThread(env, thread2);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:13`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:14`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:17`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:21`: `public final class KahluaTableImpl`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:22`: `implements KahluaTable {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:24`: `private KahluaTable metatable;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:25`: `private KahluaTable reloadReplace;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:32`: `public KahluaTableImpl(Map<Object, Object> delegate) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:37`: `public void setMetatable(KahluaTable metatable) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:42`: `public KahluaTable getMetatable() {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:57`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key)) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:61`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key) && lastVal != null) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:62`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.lastLine);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:67`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key) && !value.equals(lastVal)) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:68`: `int a = LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().pc;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:72`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().closure.prototype.lines[a] - 1);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:85`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasReadDataBreakpoint(this, key)) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:86`: `int a = LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().pc;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:90`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().closure.prototype.lines[a] - 1);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:100`: `this.rawset(KahluaUtil.toDouble(key), value);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:107`: `public KahluaTableImpl rawgetTable(Object key) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:108`: `return (KahluaTableImpl)this.rawget(key);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:155`: `return this.rawget(KahluaUtil.toDouble(key));`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:160`: `return KahluaUtil.len(this, 0, 2 * this.delegate.size());`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:164`: `public KahluaTableIterator iterator() {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:166`: `return new KahluaTableIterator(){`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:170`: `final /* synthetic */ KahluaTableImpl this$0;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:172`: `KahluaTableImpl kahluaTableImpl = this$0;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:231`: `KahluaTableIterator it = this.iterator();`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:234`: `if (!KahluaTableImpl.canSave(it.getKey(), it.getValue())) continue;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:240`: `byte keyByte = KahluaTableImpl.getKeyByte(it.getKey());`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:241`: `byte valueByte = KahluaTableImpl.getValueByte(it.getValue());`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:257`: `((KahluaTableImpl)o).save(output);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:265`: `KahluaTableIterator it = this.iterator();`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:268`: `if (!KahluaTableImpl.canSave(it.getKey(), it.getValue())) continue;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:274`: `byte keyByte = KahluaTableImpl.getKeyByte(it.getKey());`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:275`: `byte valueByte = KahluaTableImpl.getValueByte(it.getValue());`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:291`: `((KahluaTableImpl)o).save(output);`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:330`: `KahluaTableImpl v = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:369`: `KahluaTableImpl v = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:381`: `public KahluaTableImpl getRewriteTable() {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:382`: `return (KahluaTableImpl)this.reloadReplace;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:386`: `this.reloadReplace = (KahluaTableImpl)value;`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:409`: `if (o instanceof KahluaTableImpl) {`
+- `se/krka/kahlua/j2se/KahluaTableImpl.java:416`: `return KahluaTableImpl.getKeyByte(key) != -1 && KahluaTableImpl.getValueByte(value) != -1;`
+- `se/krka/kahlua/j2se/MathLib.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/j2se/MathLib.java:8`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/j2se/MathLib.java:48`: `public static void register(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/j2se/MathLib.java:49`: `KahluaTable math = platform.newTable();`
+- `se/krka/kahlua/j2se/MathLib.java:51`: `math.rawset("pi", (Object)KahluaUtil.toDouble(Math.PI));`
+- `se/krka/kahlua/j2se/MathLib.java:52`: `math.rawset("huge", (Object)KahluaUtil.toDouble(Double.POSITIVE_INFINITY));`
+- `se/krka/kahlua/j2se/MathLib.java:142`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:143`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[0]);`
+- `se/krka/kahlua/j2se/MathLib.java:144`: `callFrame.push(KahluaUtil.toDouble(Math.abs(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:149`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:150`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[5]);`
+- `se/krka/kahlua/j2se/MathLib.java:151`: `callFrame.push(KahluaUtil.toDouble(Math.ceil(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:156`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:157`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[10]);`
+- `se/krka/kahlua/j2se/MathLib.java:158`: `callFrame.push(KahluaUtil.toDouble(Math.floor(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:179`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:180`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[16]);`
+- `se/krka/kahlua/j2se/MathLib.java:191`: `callFrame.push(KahluaUtil.toDouble(intPart), KahluaUtil.toDouble(fracPart));`
+- `se/krka/kahlua/j2se/MathLib.java:197`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:198`: `double v1 = KahluaUtil.getDoubleArg(callFrame, 1, names[11]);`
+- `se/krka/kahlua/j2se/MathLib.java:199`: `double v2 = KahluaUtil.getDoubleArg(callFrame, 2, names[11]);`
+- `se/krka/kahlua/j2se/MathLib.java:216`: `callFrame.push(KahluaUtil.toDouble(res));`
+- `se/krka/kahlua/j2se/MathLib.java:221`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:222`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[7]);`
+- `se/krka/kahlua/j2se/MathLib.java:223`: `callFrame.push(KahluaUtil.toDouble(Math.cosh(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:228`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:229`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[20]);`
+- `se/krka/kahlua/j2se/MathLib.java:230`: `callFrame.push(KahluaUtil.toDouble(Math.sinh(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:235`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:236`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[23]);`
+- `se/krka/kahlua/j2se/MathLib.java:237`: `callFrame.push(KahluaUtil.toDouble(Math.tanh(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:242`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:243`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[8]);`
+- `se/krka/kahlua/j2se/MathLib.java:244`: `callFrame.push(KahluaUtil.toDouble(Math.toDegrees(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:249`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:250`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[18]);`
+- `se/krka/kahlua/j2se/MathLib.java:251`: `callFrame.push(KahluaUtil.toDouble(Math.toRadians(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:256`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:257`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[1]);`
+- `se/krka/kahlua/j2se/MathLib.java:258`: `callFrame.push(KahluaUtil.toDouble(Math.acos(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:263`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:264`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[2]);`
+- `se/krka/kahlua/j2se/MathLib.java:265`: `callFrame.push(KahluaUtil.toDouble(Math.asin(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:270`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:271`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[3]);`
+- `se/krka/kahlua/j2se/MathLib.java:272`: `callFrame.push(KahluaUtil.toDouble(Math.atan(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:277`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:278`: `double y = KahluaUtil.getDoubleArg(callFrame, 1, names[4]);`
+- `se/krka/kahlua/j2se/MathLib.java:279`: `double x = KahluaUtil.getDoubleArg(callFrame, 2, names[4]);`
+- `se/krka/kahlua/j2se/MathLib.java:280`: `callFrame.push(KahluaUtil.toDouble(Math.atan2(y, x)));`
+- `se/krka/kahlua/j2se/MathLib.java:285`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:286`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[6]);`
+- `se/krka/kahlua/j2se/MathLib.java:287`: `callFrame.push(KahluaUtil.toDouble(Math.cos(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:292`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:293`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[19]);`
+- `se/krka/kahlua/j2se/MathLib.java:294`: `callFrame.push(KahluaUtil.toDouble(Math.sin(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:299`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:300`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[22]);`
+- `se/krka/kahlua/j2se/MathLib.java:301`: `callFrame.push(KahluaUtil.toDouble(Math.tan(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:306`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:307`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[21]);`
+- `se/krka/kahlua/j2se/MathLib.java:308`: `callFrame.push(KahluaUtil.toDouble(Math.sqrt(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:313`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:314`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[9]);`
+- `se/krka/kahlua/j2se/MathLib.java:315`: `callFrame.push(KahluaUtil.toDouble(Math.exp(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:320`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:321`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[17]);`
+- `se/krka/kahlua/j2se/MathLib.java:322`: `double y = KahluaUtil.getDoubleArg(callFrame, 2, names[17]);`
+- `se/krka/kahlua/j2se/MathLib.java:323`: `callFrame.push(KahluaUtil.toDouble(Math.pow(x, y)));`
+- `se/krka/kahlua/j2se/MathLib.java:328`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:329`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[14]);`
+- `se/krka/kahlua/j2se/MathLib.java:330`: `callFrame.push(KahluaUtil.toDouble(Math.log(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:335`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:336`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[15]);`
+- `se/krka/kahlua/j2se/MathLib.java:337`: `callFrame.push(KahluaUtil.toDouble(Math.log10(x)));`
+- `se/krka/kahlua/j2se/MathLib.java:344`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:345`: `double x = KahluaUtil.getDoubleArg(callFrame, 1, names[12]);`
+- `se/krka/kahlua/j2se/MathLib.java:354`: `callFrame.push(KahluaUtil.toDouble(m), KahluaUtil.toDouble(e));`
+- `se/krka/kahlua/j2se/MathLib.java:360`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/j2se/MathLib.java:361`: `double m = KahluaUtil.getDoubleArg(callFrame, 1, names[13]);`
+- `se/krka/kahlua/j2se/MathLib.java:362`: `double dE = KahluaUtil.getDoubleArg(callFrame, 2, names[13]);`
+- `se/krka/kahlua/j2se/MathLib.java:370`: `callFrame.push(KahluaUtil.toDouble(ret));`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:14`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:31`: `public static void register(KahluaTable env) {`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:52`: `KahluaUtil.luaAssert(nArguments >= 2, "not enough arguments");`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:54`: `KahluaUtil.luaAssert(input != null, "No input given");`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:64`: `KahluaUtil.fail("Invalid type to loadstream: " + String.valueOf(input.getClass()));`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:74`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough arguments");`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:76`: `KahluaUtil.luaAssert(source2 != null, "No source given");`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:88`: `public static LuaClosure loadis(InputStream inputStream2, String name, KahluaTable environment) throws IOException {`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:92`: `public static LuaClosure loadis(Reader reader, String name, KahluaTable environment) throws IOException {`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:96`: `public static LuaClosure loadstring(String source2, String name, KahluaTable environment) throws IOException {`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:100`: `private static LuaClosure loadis(Reader reader, String name, String source2, KahluaTable environment) throws IOException {`
+- `se/krka/kahlua/luaj/compiler/LuaCompiler.java:104`: `private static LuaClosure loadis(InputStream inputStream2, String name, String source2, KahluaTable environment) throws IOException {`
+- `se/krka/kahlua/profiler/Sampler.java:19`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/profiler/Sampler.java:25`: `private final KahluaThread thread;`
+- `se/krka/kahlua/profiler/Sampler.java:30`: `public Sampler(KahluaThread thread2, long period, Profiler profiler) {`
+- `se/krka/kahlua/profiler/Sampler.java:34`: `this.timer = new Timer("Kahlua Sampler-" + NEXT_ID.incrementAndGet(), true);`
+- `se/krka/kahlua/require/Loadfile.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/require/Loadfile.java:11`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/require/Loadfile.java:18`: `public void install(KahluaTable environment) {`
+- `se/krka/kahlua/require/Loadfile.java:28`: `String path = KahluaUtil.getStringArg(callFrame, 1, "loadfile");`
+- `se/krka/kahlua/require/Require.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/require/Require.java:14`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/require/Require.java:22`: `public void install(KahluaTable environment) {`
+- `se/krka/kahlua/require/Require.java:34`: `KahluaTable env = callFrame.getEnvironment();`
+- `se/krka/kahlua/require/Require.java:36`: `Result result = (Result)states.get(path = KahluaUtil.getStringArg(callFrame, 1, "require"));`
+- `se/krka/kahlua/require/Require.java:63`: `KahluaUtil.fail(result.errorMessage);`
+- `se/krka/kahlua/require/Require.java:70`: `KahluaUtil.fail(s);`
+- `se/krka/kahlua/stdlib/BaseLib.java:9`: `import se.krka.kahlua.vm.KahluaException;`
+- `se/krka/kahlua/stdlib/BaseLib.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/BaseLib.java:11`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/stdlib/BaseLib.java:12`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/BaseLib.java:48`: `public static void register(KahluaTable environment) {`
+- `se/krka/kahlua/stdlib/BaseLib.java:120`: `Coroutine coroutine = (Coroutine)KahluaUtil.getOptionalArg(callFrame, 1);`
+- `se/krka/kahlua/stdlib/BaseLib.java:124`: `Double levelDouble = KahluaUtil.getOptionalNumberArg(callFrame, 2);`
+- `se/krka/kahlua/stdlib/BaseLib.java:129`: `Double countDouble = KahluaUtil.getOptionalNumberArg(callFrame, 3);`
+- `se/krka/kahlua/stdlib/BaseLib.java:134`: `Double haltAtDouble = KahluaUtil.getOptionalNumberArg(callFrame, 4);`
+- `se/krka/kahlua/stdlib/BaseLib.java:143`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:144`: `KahluaTable t = (KahluaTable)callFrame.get(0);`
+- `se/krka/kahlua/stdlib/BaseLib.java:151`: `KahluaUtil.luaAssert(nArguments >= 3, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:152`: `KahluaTable t = (KahluaTable)callFrame.get(0);`
+- `se/krka/kahlua/stdlib/BaseLib.java:161`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:164`: `callFrame.push(KahluaUtil.toBoolean(BaseLib.luaEquals(o1, o2)));`
+- `se/krka/kahlua/stdlib/BaseLib.java:169`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:170`: `KahluaTable newEnv = (KahluaTable)callFrame.get(1);`
+- `se/krka/kahlua/stdlib/BaseLib.java:171`: `KahluaUtil.luaAssert(newEnv != null, "expected a table");`
+- `se/krka/kahlua/stdlib/BaseLib.java:178`: `KahluaUtil.luaAssert((o = KahluaUtil.rawTonumber(o)) != null, "expected a lua function or a number");`
+- `se/krka/kahlua/stdlib/BaseLib.java:186`: `KahluaUtil.fail("No closure found at this level: " + level);`
+- `se/krka/kahlua/stdlib/BaseLib.java:200`: `KahluaTable res = null;`
+- `se/krka/kahlua/stdlib/BaseLib.java:207`: `Double d = KahluaUtil.rawTonumber(o);`
+- `se/krka/kahlua/stdlib/BaseLib.java:208`: `KahluaUtil.luaAssert(d != null, "Expected number");`
+- `se/krka/kahlua/stdlib/BaseLib.java:210`: `KahluaUtil.luaAssert(level >= 0, "level must be non-negative");`
+- `se/krka/kahlua/stdlib/BaseLib.java:222`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:223`: `KahluaTable t = (KahluaTable)callFrame.get(0);`
+- `se/krka/kahlua/stdlib/BaseLib.java:232`: `if ((nReturnValues = 1 + (j = dj != null ? (int)KahluaUtil.fromDouble(dj) : t.len()) - (i = di != null ? (int)KahluaUtil.fromDouble(di) : 1)) <= 0) {`
+- `se/krka/kahlua/stdlib/BaseLib.java:238`: `callFrame.set(b, t.rawget(KahluaUtil.toDouble(i + b)));`
+- `se/krka/kahlua/stdlib/BaseLib.java:245`: `String stacktrace = KahluaUtil.getOptionalStringArg(callFrame, 2);`
+- `se/krka/kahlua/stdlib/BaseLib.java:250`: `throw new KahluaException(callFrame.get(0));`
+- `se/krka/kahlua/stdlib/BaseLib.java:260`: `KahluaThread thread2 = callFrame.getThread();`
+- `se/krka/kahlua/stdlib/BaseLib.java:261`: `KahluaTable env = thread2.getEnvironment();`
+- `se/krka/kahlua/stdlib/BaseLib.java:285`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:288`: `callFrame.push(KahluaUtil.toDouble(nArguments - 1));`
+- `se/krka/kahlua/stdlib/BaseLib.java:291`: `Double d_indexDouble = KahluaUtil.rawTonumber(arg1);`
+- `se/krka/kahlua/stdlib/BaseLib.java:292`: `double d_index = KahluaUtil.fromDouble(d_indexDouble);`
+- `se/krka/kahlua/stdlib/BaseLib.java:302`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:310`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:312`: `KahluaTable newMeta = (KahluaTable)callFrame.get(1);`
+- `se/krka/kahlua/stdlib/BaseLib.java:318`: `public static void setmetatable(KahluaThread thread2, Object o, KahluaTable newMeta, boolean raw) {`
+- `se/krka/kahlua/stdlib/BaseLib.java:319`: `KahluaUtil.luaAssert(o != null, "Expected table, got nil");`
+- `se/krka/kahlua/stdlib/BaseLib.java:328`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:330`: `callFrame.push(KahluaUtil.type(o));`
+- `se/krka/kahlua/stdlib/BaseLib.java:335`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:337`: `String res = KahluaUtil.tostring(o, callFrame.getThread());`
+- `se/krka/kahlua/stdlib/BaseLib.java:343`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/BaseLib.java:346`: `callFrame.push(KahluaUtil.rawTonumber(o));`
+- `se/krka/kahlua/stdlib/BaseLib.java:351`: `Double radixDouble = KahluaUtil.rawTonumber(radixObj);`
+- `se/krka/kahlua/stdlib/BaseLib.java:356`: `KahluaUtil.luaAssert(radixDouble != null, "Argument 2 must be a number");`
+- `se/krka/kahlua/stdlib/BaseLib.java:357`: `double dradix = KahluaUtil.fromDouble(radixDouble);`
+- `se/krka/kahlua/stdlib/BaseLib.java:366`: `Double res = KahluaUtil.tonumber(s, radix);`
+- `se/krka/kahlua/stdlib/BaseLib.java:393`: `return KahluaUtil.toDouble((double)freeMemory / 1024.0);`
+- `se/krka/kahlua/stdlib/BaseLib.java:397`: `String modname = KahluaUtil.getStringArg(callFrame, 1, "loader");`
+- `se/krka/kahlua/stdlib/BaseLib.java:398`: `KahluaTable packageTable = (KahluaTable)callFrame.getEnvironment().rawget("package");`
+- `se/krka/kahlua/stdlib/BaseLib.java:412`: `if ((closure = KahluaUtil.loadByteCodeFromResource((String)path + modname, callFrame.getEnvironment())) != null) {`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:9`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:35`: `public static void register(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:36`: `KahluaTable coroutine = platform.newTable();`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:41`: `KahluaTable metatables = KahluaUtil.getClassMetatables(platform, env);`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:88`: `KahluaUtil.fail("Can not resume coroutine that is in status: " + status);`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:110`: `KahluaUtil.luaAssert(parent != null, "Can not yield outside of a coroutine");`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:125`: `Object o = KahluaUtil.getArg(callFrame, 1, name);`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:126`: `KahluaUtil.luaAssert(o instanceof LuaClosure, "argument must be a lua function");`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:132`: `Object o = KahluaUtil.getArg(callFrame, 1, name);`
+- `se/krka/kahlua/stdlib/CoroutineLib.java:133`: `KahluaUtil.luaAssert(o instanceof Coroutine, "argument must be a coroutine");`
+- `se/krka/kahlua/stdlib/OsLib.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/OsLib.java:11`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/OsLib.java:45`: `public static void register(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/stdlib/OsLib.java:46`: `KahluaTable os = platform.newTable();`
+- `se/krka/kahlua/stdlib/OsLib.java:76`: `cf.push(KahluaUtil.toDouble(t));`
+- `se/krka/kahlua/stdlib/OsLib.java:78`: `KahluaTable table = (KahluaTable)KahluaUtil.getArg(cf, 1, "time");`
+- `se/krka/kahlua/stdlib/OsLib.java:80`: `cf.push(KahluaUtil.toDouble(t));`
+- `se/krka/kahlua/stdlib/OsLib.java:86`: `double t2 = KahluaUtil.getDoubleArg(cf, 1, "difftime");`
+- `se/krka/kahlua/stdlib/OsLib.java:87`: `double t1 = KahluaUtil.getDoubleArg(cf, 2, "difftime");`
+- `se/krka/kahlua/stdlib/OsLib.java:88`: `cf.push(KahluaUtil.toDouble(t2 - t1));`
+- `se/krka/kahlua/stdlib/OsLib.java:97`: `String format = KahluaUtil.getStringArg(cf, 1, "date");`
+- `se/krka/kahlua/stdlib/OsLib.java:101`: `double t = KahluaUtil.getDoubleArg(cf, 2, "date");`
+- `se/krka/kahlua/stdlib/OsLib.java:236`: `public static KahluaTable getTableFromDate(Calendar c, Platform platform) {`
+- `se/krka/kahlua/stdlib/OsLib.java:237`: `KahluaTable time = platform.newTable();`
+- `se/krka/kahlua/stdlib/OsLib.java:238`: `time.rawset(YEAR, (Object)KahluaUtil.toDouble(c.get(1)));`
+- `se/krka/kahlua/stdlib/OsLib.java:239`: `time.rawset(MONTH, (Object)KahluaUtil.toDouble(c.get(2) + 1));`
+- `se/krka/kahlua/stdlib/OsLib.java:240`: `time.rawset(DAY, (Object)KahluaUtil.toDouble(c.get(5)));`
+- `se/krka/kahlua/stdlib/OsLib.java:241`: `time.rawset(HOUR, (Object)KahluaUtil.toDouble(c.get(11)));`
+- `se/krka/kahlua/stdlib/OsLib.java:242`: `time.rawset(MIN, (Object)KahluaUtil.toDouble(c.get(12)));`
+- `se/krka/kahlua/stdlib/OsLib.java:243`: `time.rawset(SEC, (Object)KahluaUtil.toDouble(c.get(13)));`
+- `se/krka/kahlua/stdlib/OsLib.java:244`: `time.rawset(WDAY, (Object)KahluaUtil.toDouble(c.get(7)));`
+- `se/krka/kahlua/stdlib/OsLib.java:245`: `time.rawset(YDAY, (Object)KahluaUtil.toDouble(OsLib.getDayOfYear(c)));`
+- `se/krka/kahlua/stdlib/OsLib.java:246`: `time.rawset(MILLISECOND, (Object)KahluaUtil.toDouble(c.get(14)));`
+- `se/krka/kahlua/stdlib/OsLib.java:250`: `public static Date getDateFromTable(KahluaTable time) {`
+- `se/krka/kahlua/stdlib/OsLib.java:252`: `c.set(1, (int)KahluaUtil.fromDouble(time.rawget(YEAR)));`
+- `se/krka/kahlua/stdlib/OsLib.java:253`: `c.set(2, (int)KahluaUtil.fromDouble(time.rawget(MONTH)) - 1);`
+- `se/krka/kahlua/stdlib/OsLib.java:254`: `c.set(5, (int)KahluaUtil.fromDouble(time.rawget(DAY)));`
+- `se/krka/kahlua/stdlib/OsLib.java:260`: `c.set(11, (int)KahluaUtil.fromDouble(hour));`
+- `se/krka/kahlua/stdlib/OsLib.java:265`: `c.set(12, (int)KahluaUtil.fromDouble(minute));`
+- `se/krka/kahlua/stdlib/OsLib.java:270`: `c.set(13, (int)KahluaUtil.fromDouble(seconds));`
+- `se/krka/kahlua/stdlib/OsLib.java:275`: `c.set(14, (int)KahluaUtil.fromDouble(milliseconds));`
+- `se/krka/kahlua/stdlib/RandomLib.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/RandomLib.java:9`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/RandomLib.java:29`: `public static void register(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/stdlib/RandomLib.java:30`: `KahluaTable t = platform.newTable();`
+- `se/krka/kahlua/stdlib/RandomLib.java:35`: `KahluaTable metatables = KahluaUtil.getClassMetatables(platform, environment);`
+- `se/krka/kahlua/stdlib/RandomLib.java:67`: `Double min = KahluaUtil.getOptionalNumberArg(callFrame, 2);`
+- `se/krka/kahlua/stdlib/RandomLib.java:68`: `Double max = KahluaUtil.getOptionalNumberArg(callFrame, 3);`
+- `se/krka/kahlua/stdlib/RandomLib.java:70`: `return callFrame.push(KahluaUtil.toDouble(random.nextDouble()));`
+- `se/krka/kahlua/stdlib/RandomLib.java:79`: `return callFrame.push(KahluaUtil.toDouble(m + random.nextInt(n - m + 1)));`
+- `se/krka/kahlua/stdlib/RandomLib.java:83`: `Object obj = KahluaUtil.getArg(callFrame, 1, name);`
+- `se/krka/kahlua/stdlib/RandomLib.java:85`: `KahluaUtil.fail("First argument to " + name + " must be an object of type random.");`
+- `se/krka/kahlua/stdlib/StringLib.java:9`: `import se.krka.kahlua.vm.KahluaException;`
+- `se/krka/kahlua/stdlib/StringLib.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/StringLib.java:11`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/StringLib.java:15`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/stdlib/StringLib.java:54`: `public static void register(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/stdlib/StringLib.java:55`: `KahluaTable string = platform.newTable();`
+- `se/krka/kahlua/stdlib/StringLib.java:60`: `KahluaTable metatables = KahluaUtil.getClassMetatables(platform, env);`
+- `se/krka/kahlua/stdlib/StringLib.java:126`: `String f = KahluaUtil.getStringArg(callFrame, 1, names[6]);`
+- `se/krka/kahlua/stdlib/StringLib.java:133`: `KahluaUtil.luaAssert(++i < len, "incomplete option to 'format'");`
+- `se/krka/kahlua/stdlib/StringLib.java:170`: `KahluaUtil.luaAssert(++i < len, "incomplete option to 'format'");`
+- `se/krka/kahlua/stdlib/StringLib.java:176`: `KahluaUtil.luaAssert(++i < len, "incomplete option to 'format'");`
+- `se/krka/kahlua/stdlib/StringLib.java:183`: `KahluaUtil.luaAssert(++i < len, "incomplete option to 'format'");`
+- `se/krka/kahlua/stdlib/StringLib.java:187`: `KahluaUtil.luaAssert(++i < len, "incomplete option to 'format'");`
+- `se/krka/kahlua/stdlib/StringLib.java:323`: `if (KahluaUtil.isNegative(vDouble)) {`
+- `se/krka/kahlua/stdlib/StringLib.java:334`: `result.append(KahluaUtil.numberToString(v));`
+- `se/krka/kahlua/stdlib/StringLib.java:352`: `if (KahluaUtil.isNegative(vDouble)) {`
+- `se/krka/kahlua/stdlib/StringLib.java:363`: `result.append(KahluaUtil.numberToString(v));`
+- `se/krka/kahlua/stdlib/StringLib.java:367`: `if (x == 0.0 || x >= 1.0E-4 && x < (double)KahluaUtil.ipow(10L, precision)) {`
+- `se/krka/kahlua/stdlib/StringLib.java:515`: `fPart = KahluaUtil.round(iPart + fPart) - iPart;`
+- `se/krka/kahlua/stdlib/StringLib.java:536`: `fPart = KahluaUtil.round(fPart);`
+- `se/krka/kahlua/stdlib/StringLib.java:592`: `return KahluaUtil.getStringArg(callFrame, argc, funcname);`
+- `se/krka/kahlua/stdlib/StringLib.java:600`: `return KahluaUtil.getNumberArg(callFrame, argc, name);`
+- `se/krka/kahlua/stdlib/StringLib.java:604`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough arguments");`
+- `se/krka/kahlua/stdlib/StringLib.java:611`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough arguments");`
+- `se/krka/kahlua/stdlib/StringLib.java:618`: `KahluaUtil.luaAssert(nArguments >= 2, "not enough arguments");`
+- `se/krka/kahlua/stdlib/StringLib.java:626`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough arguments");`
+- `se/krka/kahlua/stdlib/StringLib.java:634`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough arguments");`
+- `se/krka/kahlua/stdlib/StringLib.java:636`: `int i = this.nullDefault(1, KahluaUtil.getOptionalNumberArg(callFrame, 2));`
+- `se/krka/kahlua/stdlib/StringLib.java:637`: `int j = this.nullDefault(i, KahluaUtil.getOptionalNumberArg(callFrame, 3));`
+- `se/krka/kahlua/stdlib/StringLib.java:658`: `callFrame.set(i2, KahluaUtil.toDouble(c));`
+- `se/krka/kahlua/stdlib/StringLib.java:707`: `double roundingOffset = KahluaUtil.ipow(10L, precision);`
+- `se/krka/kahlua/stdlib/StringLib.java:708`: `return KahluaUtil.round(x * roundingOffset) / roundingOffset;`
+- `se/krka/kahlua/stdlib/StringLib.java:718`: `double lowerLimit = KahluaUtil.ipow(10L, precision - 1);`
+- `se/krka/kahlua/stdlib/StringLib.java:727`: `return KahluaUtil.round(x * multiplier) / multiplier;`
+- `se/krka/kahlua/stdlib/StringLib.java:756`: `KahluaUtil.luaAssert(nlevels <= 32, "too many captures");`
+- `se/krka/kahlua/stdlib/StringLib.java:804`: `String source2 = KahluaUtil.getStringArg(callFrame, 1, f);`
+- `se/krka/kahlua/stdlib/StringLib.java:805`: `String pattern = KahluaUtil.getStringArg(callFrame, 2, f);`
+- `se/krka/kahlua/stdlib/StringLib.java:806`: `Double i = KahluaUtil.getOptionalNumberArg(callFrame, 3);`
+- `se/krka/kahlua/stdlib/StringLib.java:807`: `boolean plain = KahluaUtil.boolEval(KahluaUtil.getOptionalArg(callFrame, 4));`
+- `se/krka/kahlua/stdlib/StringLib.java:819`: `return callFrame.push(KahluaUtil.toDouble(pos + 1), KahluaUtil.toDouble(pos + pattern.length()));`
+- `se/krka/kahlua/stdlib/StringLib.java:847`: `KahluaUtil.luaAssert(level < 32, "too many captures");`
+- `se/krka/kahlua/stdlib/StringLib.java:882`: `KahluaUtil.luaAssert((l -= 49) < 0 || l >= ms.level || ms.capture[l].len == -1, "invalid capture index");`
+- `se/krka/kahlua/stdlib/StringLib.java:898`: `KahluaUtil.luaAssert(p.getChar() != '\u0000' && p.getChar(1) != '\u0000', "unbalanced pattern");`
+- `se/krka/kahlua/stdlib/StringLib.java:923`: `KahluaUtil.luaAssert(p.getChar() != '\u0000', "malformed pattern (ends with '%')");`
+- `se/krka/kahlua/stdlib/StringLib.java:932`: `KahluaUtil.luaAssert(p.getChar() != '\u0000', "malformed pattern (missing ']')");`
+- `se/krka/kahlua/stdlib/StringLib.java:1059`: `KahluaUtil.luaAssert(p.getChar() == '[', "missing '[' after '%%f' in pattern");`
+- `se/krka/kahlua/stdlib/StringLib.java:1233`: `String srcTemp = KahluaUtil.getStringArg(cf, 1, names[9]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1234`: `String pTemp = KahluaUtil.getStringArg(cf, 2, names[9]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1235`: `Object repl = KahluaUtil.getArg(cf, 3, names[9]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1236`: `String tmp = KahluaUtil.rawTostring(repl);`
+- `se/krka/kahlua/stdlib/StringLib.java:1240`: `int maxSubstitutions = (num = KahluaUtil.getOptionalNumberArg(cf, 4)) == null ? Integer.MAX_VALUE : num.intValue();`
+- `se/krka/kahlua/stdlib/StringLib.java:1248`: `if (!(repl instanceof Double || repl instanceof String || repl instanceof LuaClosure || repl instanceof JavaFunction || repl instanceof KahluaTable)) {`
+- `se/krka/kahlua/stdlib/StringLib.java:1249`: `KahluaUtil.fail("string/function/table expected, got " + String.valueOf(repl));`
+- `se/krka/kahlua/stdlib/StringLib.java:1274`: `String srcTemp = KahluaUtil.getStringArg(cf, 1, names[10]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1279`: `String srcTemp = KahluaUtil.getStringArg(cf, 1, names[11]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1280`: `String srcTemp2 = KahluaUtil.getStringArg(cf, 2, names[11]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1282`: `KahluaTable t = LuaManager.platform.newTable();`
+- `se/krka/kahlua/stdlib/StringLib.java:1291`: `String srcTemp = KahluaUtil.getStringArg(cf, 1, names[12]);`
+- `se/krka/kahlua/stdlib/StringLib.java:1292`: `return cf.push(srcTemp.compareTo(srcTemp2 = KahluaUtil.getStringArg(cf, 2, names[12])) > 0);`
+- `se/krka/kahlua/stdlib/StringLib.java:1296`: `String replString = KahluaUtil.rawTostring(repl);`
+- `se/krka/kahlua/stdlib/StringLib.java:1301`: `String match = captures != null ? KahluaUtil.rawTostring(captures) : src.getStringSubString(e.getIndex() - src.getIndex());`
+- `se/krka/kahlua/stdlib/StringLib.java:1303`: `if (repl instanceof KahluaTable) {`
+- `se/krka/kahlua/stdlib/StringLib.java:1304`: `KahluaTable kahluaTable = (KahluaTable)repl;`
+- `se/krka/kahlua/stdlib/StringLib.java:1312`: `b.append(KahluaUtil.rawTostring(res));`
+- `se/krka/kahlua/stdlib/StringLib.java:1336`: `throw new KahluaException((Object)"invalid capture index");`
+- `se/krka/kahlua/stdlib/StringLib.java:1338`: `buf.append(KahluaUtil.tostring(o, null));`
+- `se/krka/kahlua/stdlib/TableLib.java:7`: `import se.krka.kahlua.vm.KahluaArray;`
+- `se/krka/kahlua/stdlib/TableLib.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/stdlib/TableLib.java:9`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/stdlib/TableLib.java:10`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/stdlib/TableLib.java:35`: `public static void register(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/stdlib/TableLib.java:36`: `KahluaTable table = platform.newTable();`
+- `se/krka/kahlua/stdlib/TableLib.java:82`: `KahluaTable table = TableLib.getTable(callFrame, nArguments);`
+- `se/krka/kahlua/stdlib/TableLib.java:88`: `KahluaTable table = TableLib.getTable(callFrame, nArguments);`
+- `se/krka/kahlua/stdlib/TableLib.java:89`: `return callFrame.push(KahluaUtil.toBoolean(table.isEmpty()));`
+- `se/krka/kahlua/stdlib/TableLib.java:93`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/TableLib.java:95`: `KahluaUtil.luaAssert(o instanceof KahluaTable, "Expected a table");`
+- `se/krka/kahlua/stdlib/TableLib.java:96`: `KahluaTable t = (KahluaTable)o;`
+- `se/krka/kahlua/stdlib/TableLib.java:101`: `KahluaUtil.luaAssert(nArguments >= 1, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/TableLib.java:103`: `KahluaUtil.luaAssert(o instanceof KahluaTable, "Expected a table");`
+- `se/krka/kahlua/stdlib/TableLib.java:104`: `KahluaTable t = (KahluaTable)o;`
+- `se/krka/kahlua/stdlib/TableLib.java:116`: `Object param = KahluaUtil.getOptionalArg(callFrame, 1);`
+- `se/krka/kahlua/stdlib/TableLib.java:117`: `KahluaArray ret = new KahluaArray();`
+- `se/krka/kahlua/stdlib/TableLib.java:118`: `if (param instanceof KahluaTable) {`
+- `se/krka/kahlua/stdlib/TableLib.java:119`: `KahluaTable t = (KahluaTable)param;`
+- `se/krka/kahlua/stdlib/TableLib.java:140`: `KahluaTable table = TableLib.getTable(callFrame, nArguments);`
+- `se/krka/kahlua/stdlib/TableLib.java:143`: `separator = KahluaUtil.rawTostring(callFrame.get(1));`
+- `se/krka/kahlua/stdlib/TableLib.java:147`: `Double firstDouble = KahluaUtil.rawTonumber(callFrame.get(2));`
+- `se/krka/kahlua/stdlib/TableLib.java:151`: `Double lastDouble = KahluaUtil.rawTonumber(callFrame.get(3));`
+- `se/krka/kahlua/stdlib/TableLib.java:161`: `Double key = KahluaUtil.toDouble(i);`
+- `se/krka/kahlua/stdlib/TableLib.java:163`: `buffer.append(KahluaUtil.rawTostring(value));`
+- `se/krka/kahlua/stdlib/TableLib.java:168`: `public static void insert(KahluaThread state, KahluaTable table, Object element) {`
+- `se/krka/kahlua/stdlib/TableLib.java:172`: `public static void append(KahluaThread state, KahluaTable table, Object element) {`
+- `se/krka/kahlua/stdlib/TableLib.java:174`: `state.tableSet(table, KahluaUtil.toDouble(position), element);`
+- `se/krka/kahlua/stdlib/TableLib.java:177`: `public static void rawappend(KahluaTable table, Object element) {`
+- `se/krka/kahlua/stdlib/TableLib.java:179`: `table.rawset(KahluaUtil.toDouble(position), element);`
+- `se/krka/kahlua/stdlib/TableLib.java:182`: `public static void insert(KahluaThread state, KahluaTable table, int position, Object element) {`
+- `se/krka/kahlua/stdlib/TableLib.java:185`: `state.tableSet(table, KahluaUtil.toDouble(i + 1), state.tableget(table, KahluaUtil.toDouble(i)));`
+- `se/krka/kahlua/stdlib/TableLib.java:187`: `state.tableSet(table, KahluaUtil.toDouble(position), element);`
+- `se/krka/kahlua/stdlib/TableLib.java:190`: `public static void rawinsert(KahluaTable table, int position, Object element) {`
+- `se/krka/kahlua/stdlib/TableLib.java:193`: `Double dest = KahluaUtil.toDouble(len + 1);`
+- `se/krka/kahlua/stdlib/TableLib.java:195`: `Double src = KahluaUtil.toDouble(i);`
+- `se/krka/kahlua/stdlib/TableLib.java:201`: `table.rawset(KahluaUtil.toDouble(position), element);`
+- `se/krka/kahlua/stdlib/TableLib.java:207`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/TableLib.java:208`: `KahluaTable t = (KahluaTable)callFrame.get(0);`
+- `se/krka/kahlua/stdlib/TableLib.java:211`: `pos = KahluaUtil.rawTonumber(callFrame.get(1)).intValue();`
+- `se/krka/kahlua/stdlib/TableLib.java:220`: `public static Object remove(KahluaThread state, KahluaTable table) {`
+- `se/krka/kahlua/stdlib/TableLib.java:224`: `public static Object remove(KahluaThread thread2, KahluaTable table, int position) {`
+- `se/krka/kahlua/stdlib/TableLib.java:225`: `Object ret = thread2.tableget(table, KahluaUtil.toDouble(position));`
+- `se/krka/kahlua/stdlib/TableLib.java:228`: `thread2.tableSet(table, KahluaUtil.toDouble(i), thread2.tableget(table, KahluaUtil.toDouble(i + 1)));`
+- `se/krka/kahlua/stdlib/TableLib.java:230`: `thread2.tableSet(table, KahluaUtil.toDouble(len), null);`
+- `se/krka/kahlua/stdlib/TableLib.java:235`: `KahluaTable t = TableLib.getTable(callFrame, nArguments);`
+- `se/krka/kahlua/stdlib/TableLib.java:238`: `pos = KahluaUtil.rawTonumber(callFrame.get(1)).intValue();`
+- `se/krka/kahlua/stdlib/TableLib.java:244`: `private static KahluaTable getTable(LuaCallFrame callFrame, int nArguments) {`
+- `se/krka/kahlua/stdlib/TableLib.java:245`: `KahluaUtil.luaAssert(nArguments >= 1, "expected table, got no arguments");`
+- `se/krka/kahlua/stdlib/TableLib.java:246`: `KahluaTable t = (KahluaTable)callFrame.get(0);`
+- `se/krka/kahlua/stdlib/TableLib.java:264`: `KahluaUtil.luaAssert(nArguments >= 2, "Not enough arguments");`
+- `se/krka/kahlua/stdlib/TableLib.java:266`: `KahluaUtil.luaAssert(o instanceof KahluaTable, "Expected a table");`
+- `se/krka/kahlua/stdlib/TableLib.java:267`: `KahluaTable t = (KahluaTable)o;`
+- `se/krka/kahlua/stdlib/TableLib.java:269`: `KahluaUtil.luaAssert(o instanceof Double, "Expected a number");`
+- `se/krka/kahlua/test/UserdataArray.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/test/UserdataArray.java:9`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/test/UserdataArray.java:21`: `private static KahluaTable metatable;`
+- `se/krka/kahlua/test/UserdataArray.java:24`: `public static synchronized void register(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/test/UserdataArray.java:34`: `KahluaTable metatables = KahluaUtil.getClassMetatables(platform, env);`
+- `se/krka/kahlua/test/UserdataArray.java:66`: `KahluaUtil.luaAssert(nArguments >= 2, "not enough parameters");`
+- `se/krka/kahlua/test/UserdataArray.java:80`: `KahluaUtil.luaAssert(nArguments >= 3, "not enough parameters");`
+- `se/krka/kahlua/test/UserdataArray.java:84`: `v.setElementAt(value, (int)KahluaUtil.fromDouble(key));`
+- `se/krka/kahlua/test/UserdataArray.java:89`: `KahluaUtil.luaAssert(nArguments >= 2, "not enough parameters");`
+- `se/krka/kahlua/test/UserdataArray.java:96`: `Object res = key instanceof Double ? v.elementAt((int)KahluaUtil.fromDouble(key)) : metatable.rawget(key);`
+- `se/krka/kahlua/test/UserdataArray.java:102`: `KahluaUtil.luaAssert(nArguments >= 1, "not enough parameters");`
+- `se/krka/kahlua/test/UserdataArray.java:105`: `callFrame.push(KahluaUtil.toDouble(size));`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:14`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:20`: `public class BlockingKahluaThread`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:21`: `extends KahluaThread {`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:24`: `public BlockingKahluaThread(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:28`: `public BlockingKahluaThread(PrintStream stream, Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:122`: `public KahluaTable getEnvironment() {`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:125`: `KahluaTable kahluaTable = super.getEnvironment();`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:164`: `public void setmetatable(Object o, KahluaTable metatable) {`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:205`: `KahluaTable env = platform.newEnvironment();`
+- `se/krka/kahlua/threading/BlockingKahluaThread.java:206`: `final BlockingKahluaThread state = new BlockingKahluaThread(platform, env);`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:10`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:13`: `public class VerifiedSingleKahluaThread`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:14`: `extends KahluaThread {`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:17`: `public VerifiedSingleKahluaThread(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:21`: `public VerifiedSingleKahluaThread(PrintStream stream, Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:87`: `public void setmetatable(Object o, KahluaTable metatable) {`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:128`: `public KahluaTable getEnvironment() {`
+- `se/krka/kahlua/threading/VerifiedSingleKahluaThread.java:131`: `KahluaTable kahluaTable = super.getEnvironment();`
+- `se/krka/kahlua/Version.java:11`: `public static final String VERSION = "Kahlua kahlua.major.kahlua.minor.kahlua.fix for Lua lua.version";`
+- `se/krka/kahlua/vm/Coroutine.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/Coroutine.java:9`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/vm/Coroutine.java:10`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/vm/Coroutine.java:16`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/vm/Coroutine.java:23`: `private KahluaThread thread;`
+- `se/krka/kahlua/vm/Coroutine.java:25`: `public KahluaTable environment;`
+- `se/krka/kahlua/vm/Coroutine.java:45`: `public Coroutine(Platform platform, KahluaTable environment, KahluaThread thread2) {`
+- `se/krka/kahlua/vm/Coroutine.java:53`: `public Coroutine(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/vm/Coroutine.java:134`: `if (Core.debug && this.thread == LuaManager.thread && f != null && f.pc > 0 && f.closure != null && f.closure.prototype.locvarlines != null) {`
+- `se/krka/kahlua/vm/Coroutine.java:229`: `KahluaUtil.luaAssert(level >= 0, "Level must be non-negative");`
+- `se/krka/kahlua/vm/Coroutine.java:231`: `KahluaUtil.luaAssert(index >= 0, "Level too high");`
+- `se/krka/kahlua/vm/Coroutine.java:320`: `KahluaUtil.luaAssert(callFrame.canYield, "Can not yield outside of a coroutine");`
+- `se/krka/kahlua/vm/Coroutine.java:322`: `KahluaThread thread2 = coroutine.getThread();`
+- `se/krka/kahlua/vm/Coroutine.java:324`: `KahluaUtil.luaAssert(parent != null, "Internal error, coroutine must be running");`
+- `se/krka/kahlua/vm/Coroutine.java:325`: `KahluaUtil.luaAssert(coroutine == thread2.currentCoroutine, "Internal error, must yield current thread");`
+- `se/krka/kahlua/vm/Coroutine.java:349`: `public KahluaThread getThread() {`
+- `se/krka/kahlua/vm/KahluaArray.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/KahluaArray.java:12`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `se/krka/kahlua/vm/KahluaArray.java:13`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/vm/KahluaArray.java:16`: `public class KahluaArray`
+- `se/krka/kahlua/vm/KahluaArray.java:17`: `implements KahluaTable {`
+- `se/krka/kahlua/vm/KahluaArray.java:18`: `private KahluaTable metatable;`
+- `se/krka/kahlua/vm/KahluaArray.java:47`: `public KahluaTableIterator iterator() {`
+- `se/krka/kahlua/vm/KahluaArray.java:48`: `return new KahluaTableIterator(this){`
+- `se/krka/kahlua/vm/KahluaArray.java:52`: `final /* synthetic */ KahluaArray this$0;`
+- `se/krka/kahlua/vm/KahluaArray.java:54`: `KahluaArray kahluaArray = this$0;`
+- `se/krka/kahlua/vm/KahluaArray.java:74`: `this.curKey = KahluaUtil.toDouble(localIndex);`
+- `se/krka/kahlua/vm/KahluaArray.java:119`: `KahluaUtil.fail("Index out of range: " + index);`
+- `se/krka/kahlua/vm/KahluaArray.java:159`: `KahluaUtil.fail("Invalid table key: " + String.valueOf(key));`
+- `se/krka/kahlua/vm/KahluaArray.java:171`: `KahluaUtil.fail("invalid key to 'next'");`
+- `se/krka/kahlua/vm/KahluaArray.java:177`: `return KahluaUtil.toDouble(index + 1);`
+- `se/krka/kahlua/vm/KahluaArray.java:185`: `public KahluaTable getMetatable() {`
+- `se/krka/kahlua/vm/KahluaArray.java:190`: `public void setMetatable(KahluaTable metatable) {`
+- `se/krka/kahlua/vm/KahluaException.java:9`: `public class KahluaException`
+- `se/krka/kahlua/vm/KahluaException.java:16`: `public KahluaException(Object errorMessage) {`
+- `se/krka/kahlua/vm/KahluaException.java:22`: `public KahluaException(Object errorMessage, String source2, int lineNumber) {`
+- `se/krka/kahlua/vm/KahluaTable.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `se/krka/kahlua/vm/KahluaTable.java:12`: `public interface KahluaTable {`
+- `se/krka/kahlua/vm/KahluaTable.java:13`: `public void setMetatable(KahluaTable var1);`
+- `se/krka/kahlua/vm/KahluaTable.java:15`: `public KahluaTable getMetatable();`
+- `se/krka/kahlua/vm/KahluaTable.java:27`: `public KahluaTableIterator iterator();`
+- `se/krka/kahlua/vm/KahluaTableIterator.java:8`: `public interface KahluaTableIterator`
+- `se/krka/kahlua/vm/KahluaThread.java:16`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `se/krka/kahlua/vm/KahluaThread.java:21`: `import se.krka.kahlua.vm.KahluaException;`
+- `se/krka/kahlua/vm/KahluaThread.java:22`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/KahluaThread.java:23`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/vm/KahluaThread.java:28`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/vm/KahluaThread.java:36`: `public class KahluaThread {`
+- `se/krka/kahlua/vm/KahluaThread.java:80`: `private final Map<Class<?>, KahluaTable> cachedMetatables = new IdentityHashMap();`
+- `se/krka/kahlua/vm/KahluaThread.java:103`: `HashMap<KahluaTable, ArrayList<Object>> breakpointDataMap = new HashMap();`
+- `se/krka/kahlua/vm/KahluaThread.java:104`: `HashMap<KahluaTable, ArrayList<Object>> breakpointReadDataMap = new HashMap();`
+- `se/krka/kahlua/vm/KahluaThread.java:111`: `public KahluaThread(Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/vm/KahluaThread.java:115`: `public KahluaThread(PrintStream stream, Platform platform, KahluaTable environment) {`
+- `se/krka/kahlua/vm/KahluaThread.java:192`: `if (Core.debug && this == LuaManager.thread && (c = this.getCurrentCoroutine()) != null) {`
+- `se/krka/kahlua/vm/KahluaThread.java:225`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:226`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:232`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:233`: `b = KahluaThread.getBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:234`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:241`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:242`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:243`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:245`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:254`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:255`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:256`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:263`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:264`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:266`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:273`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:274`: `b = KahluaThread.getBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:276`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:283`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:284`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:285`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:289`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:296`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:297`: `b = KahluaThread.getBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:308`: `if (o instanceof KahluaTable && o != value) {`
+- `se/krka/kahlua/vm/KahluaThread.java:309`: `tab = (KahluaTableImpl)o;`
+- `se/krka/kahlua/vm/KahluaThread.java:319`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:320`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:322`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:329`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:330`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:331`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:339`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:341`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:348`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:349`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:350`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:353`: `KahluaThread.lastCallFrame = callFrame;`
+- `se/krka/kahlua/vm/KahluaThread.java:366`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:367`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:368`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:374`: `bd = KahluaUtil.rawTonumber(bo);`
+- `se/krka/kahlua/vm/KahluaThread.java:375`: `if (bd == null || (cd = KahluaUtil.rawTonumber(co)) == null) {`
+- `se/krka/kahlua/vm/KahluaThread.java:376`: `meta_op = KahluaThread.meta_ops[opcode];`
+- `se/krka/kahlua/vm/KahluaThread.java:386`: `KahluaUtil.fail(meta_op + " not defined for operands in " + funcName);`
+- `se/krka/kahlua/vm/KahluaThread.java:392`: `if (Core.debug && this == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:399`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:400`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:402`: `aDouble = KahluaUtil.rawTonumber(aObj);`
+- `se/krka/kahlua/vm/KahluaThread.java:404`: `res = KahluaUtil.toDouble(-KahluaUtil.fromDouble(aDouble));`
+- `se/krka/kahlua/vm/KahluaThread.java:413`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:414`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:416`: `callFrame.set(a, KahluaUtil.toBoolean(KahluaUtil.boolEval(aObj) == false));`
+- `se/krka/kahlua/vm/KahluaThread.java:421`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:422`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:424`: `if (o instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaThread.java:425`: `t = (KahluaTable)o;`
+- `se/krka/kahlua/vm/KahluaThread.java:426`: `res = KahluaUtil.toDouble(t.len());`
+- `se/krka/kahlua/vm/KahluaThread.java:429`: `res = KahluaUtil.toDouble(s.length());`
+- `se/krka/kahlua/vm/KahluaThread.java:435`: `KahluaUtil.luaAssert(f != null, "__len not defined for operand");`
+- `se/krka/kahlua/vm/KahluaThread.java:443`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:444`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:445`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:451`: `resStr = KahluaUtil.rawTostring(res);`
+- `se/krka/kahlua/vm/KahluaThread.java:458`: `if (KahluaUtil.rawTostring(o) == null) break;`
+- `se/krka/kahlua/vm/KahluaThread.java:465`: `concatBuffer.append(KahluaUtil.rawTostring(callFrame.get(firstString)));`
+- `se/krka/kahlua/vm/KahluaThread.java:476`: `KahluaUtil.fail("__concat not defined for operands: " + String.valueOf(leftConcat) + " and " + String.valueOf(res));`
+- `se/krka/kahlua/vm/KahluaThread.java:486`: `callFrame.pc += KahluaThread.getSBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:492`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:493`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:494`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:498`: `bd_primitive = KahluaUtil.fromDouble(bo);`
+- `se/krka/kahlua/vm/KahluaThread.java:499`: `cd_primitive = KahluaUtil.fromDouble(co);`
+- `se/krka/kahlua/vm/KahluaThread.java:541`: `meta_op = KahluaThread.meta_ops[opcode];`
+- `se/krka/kahlua/vm/KahluaThread.java:555`: `KahluaUtil.fail(meta_op + " not defined for operand");`
+- `se/krka/kahlua/vm/KahluaThread.java:558`: `resBool = KahluaUtil.boolEval(res);`
+- `se/krka/kahlua/vm/KahluaThread.java:575`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:576`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:578`: `if (KahluaUtil.boolEval(value) != (c == 0)) break;`
+- `se/krka/kahlua/vm/KahluaThread.java:583`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:584`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:585`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:587`: `if (KahluaUtil.boolEval(value) != (c == 0)) {`
+- `se/krka/kahlua/vm/KahluaThread.java:595`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:596`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:597`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:616`: `KahluaUtil.fail("Object tried to call nil in " + callFrame.getClosure().debugName);`
+- `se/krka/kahlua/vm/KahluaThread.java:618`: `KahluaUtil.fail("Object tried to call nil in " + callFrame.getClosure().prototype.name);`
+- `se/krka/kahlua/vm/KahluaThread.java:620`: `KahluaUtil.fail("Object tried to call nil in unknown");`
+- `se/krka/kahlua/vm/KahluaThread.java:624`: `KahluaUtil.fail("Object " + String.valueOf(funObject) + " did not have __call metatable set");`
+- `se/krka/kahlua/vm/KahluaThread.java:661`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:662`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:670`: `KahluaUtil.luaAssert(funObject != null, "Tried to call nil");`
+- `se/krka/kahlua/vm/KahluaThread.java:673`: `if (Core.debug && UIManager.defaultthread == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:674`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.currentLine - 1);`
+- `se/krka/kahlua/vm/KahluaThread.java:678`: `KahluaUtil.fail("");`
+- `se/krka/kahlua/vm/KahluaThread.java:682`: `KahluaUtil.fail("Object did not have __call metatable set");`
+- `se/krka/kahlua/vm/KahluaThread.java:699`: `KahluaUtil.fail("Tried to call a non-function: " + String.valueOf(fun));`
+- `se/krka/kahlua/vm/KahluaThread.java:731`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:732`: `b = KahluaThread.getB9(op) - 1;`
+- `se/krka/kahlua/vm/KahluaThread.java:766`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:767`: `b = KahluaThread.getSBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:768`: `iter = KahluaUtil.fromDouble(callFrame.get(a));`
+- `se/krka/kahlua/vm/KahluaThread.java:769`: `step = KahluaUtil.fromDouble(callFrame.get(a + 2));`
+- `se/krka/kahlua/vm/KahluaThread.java:770`: `callFrame.set(a, KahluaUtil.toDouble(iter - step));`
+- `se/krka/kahlua/vm/KahluaThread.java:775`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:776`: `iter = KahluaUtil.fromDouble(callFrame.get(a));`
+- `se/krka/kahlua/vm/KahluaThread.java:777`: `end = KahluaUtil.fromDouble(callFrame.get(a + 1));`
+- `se/krka/kahlua/vm/KahluaThread.java:778`: `step = KahluaUtil.fromDouble(callFrame.get(a + 2));`
+- `se/krka/kahlua/vm/KahluaThread.java:779`: `iterDouble = KahluaUtil.toDouble(iter += step);`
+- `se/krka/kahlua/vm/KahluaThread.java:782`: `b = KahluaThread.getSBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:791`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:792`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:807`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:808`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:809`: `c = KahluaThread.getC9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:817`: `t = (KahluaTable)callFrame.get(a);`
+- `se/krka/kahlua/vm/KahluaThread.java:819`: `key = KahluaUtil.toDouble(offset + i);`
+- `se/krka/kahlua/vm/KahluaThread.java:826`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:831`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:832`: `b = KahluaThread.getBx(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:840`: `b = KahluaThread.getB9(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:855`: `a = KahluaThread.getA8(op);`
+- `se/krka/kahlua/vm/KahluaThread.java:856`: `b = KahluaThread.getB9(op) - 1;`
+- `se/krka/kahlua/vm/KahluaThread.java:863`: `if (!Core.debug || UIManager.defaultthread == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:871`: `KahluaUtil.fail("");`
+- `se/krka/kahlua/vm/KahluaThread.java:902`: `if (Core.debug && UIManager.defaultthread == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaThread.java:903`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.currentLine - 1);`
+- `se/krka/kahlua/vm/KahluaThread.java:942`: `sb.append(StackTraceContainer.getStackTraceString(LuaManager.getLuaStackStrace(callFrame.coroutine), "\t", 0, -1));`
+- `se/krka/kahlua/vm/KahluaThread.java:945`: `LuaManager.debugcaller.pcall(LuaManager.debugthread, LuaManager.env.rawget("DoLuaError"), f.getFilename(), f.pc);`
+- `se/krka/kahlua/vm/KahluaThread.java:963`: `KahluaTable meta = (KahluaTable)this.getmetatable(o, true);`
+- `se/krka/kahlua/vm/KahluaThread.java:972`: `KahluaTable meta1 = (KahluaTable)this.getmetatable(a, true);`
+- `se/krka/kahlua/vm/KahluaThread.java:973`: `KahluaTable meta2 = (KahluaTable)this.getmetatable(b, true);`
+- `se/krka/kahlua/vm/KahluaThread.java:1021`: `double v1 = KahluaUtil.fromDouble(x);`
+- `se/krka/kahlua/vm/KahluaThread.java:1022`: `double v2 = KahluaUtil.fromDouble(y);`
+- `se/krka/kahlua/vm/KahluaThread.java:1055`: `return KahluaUtil.toDouble(res);`
+- `se/krka/kahlua/vm/KahluaThread.java:1095`: `KahluaTable t;`
+- `se/krka/kahlua/vm/KahluaThread.java:1097`: `boolean isTable = curObj instanceof KahluaTable;`
+- `se/krka/kahlua/vm/KahluaThread.java:1098`: `if (isTable && (res = (t = (KahluaTable)curObj).rawget(key)) != null) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1126`: `if (curObj instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1127`: `KahluaTable t = (KahluaTable)curObj;`
+- `se/krka/kahlua/vm/KahluaThread.java:1142`: `KahluaUtil.luaAssert(metaOp != null, "attempted index of non-table");`
+- `se/krka/kahlua/vm/KahluaThread.java:1153`: `public void setmetatable(Object o, KahluaTable metatable) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1154`: `KahluaUtil.luaAssert(o != null, "Can't set metatable for nil");`
+- `se/krka/kahlua/vm/KahluaThread.java:1155`: `if (o instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1156`: `KahluaTable t = (KahluaTable)o;`
+- `se/krka/kahlua/vm/KahluaThread.java:1159`: `KahluaUtil.fail("Could not set metatable for object");`
+- `se/krka/kahlua/vm/KahluaThread.java:1165`: `KahluaTable metatable;`
+- `se/krka/kahlua/vm/KahluaThread.java:1169`: `if (o instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1170`: `KahluaTable kahluaTable = (KahluaTable)o;`
+- `se/krka/kahlua/vm/KahluaThread.java:1181`: `private KahluaTable getClassMetatable(Class<?> c) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1183`: `KahluaTable metatables = KahluaUtil.getClassMetatables(this.platform, this.getEnvironment());`
+- `se/krka/kahlua/vm/KahluaThread.java:1186`: `KahluaTable metatable = null;`
+- `se/krka/kahlua/vm/KahluaThread.java:1187`: `while (!queue.isEmpty() && (metatable = (KahluaTable)this.tableget(metatables, clazz = (Class)queue.poll())) == null) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1208`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1226`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1237`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1249`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1262`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1275`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1295`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1316`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1338`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1371`: `KahluaUtil.luaAssert(oldCallframetop == newCallframeTop, "error - call stack depth changed.");`
+- `se/krka/kahlua/vm/KahluaThread.java:1381`: `catch (KahluaException e) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1389`: `KahluaUtil.luaAssert(coroutine == this.currentCoroutine, "Internal Kahlua error - coroutine changed in pcall");`
+- `se/krka/kahlua/vm/KahluaThread.java:1406`: `public KahluaTable getEnvironment() {`
+- `se/krka/kahlua/vm/KahluaThread.java:1437`: `public void toggleBreakOnChange(KahluaTable table, Object key) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1452`: `public void toggleBreakOnRead(KahluaTable table, Object key) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1467`: `public boolean hasDataBreakpoint(KahluaTable kahluaTableImpl, Object key) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1475`: `public boolean hasReadDataBreakpoint(KahluaTable kahluaTableImpl, Object key) {`
+- `se/krka/kahlua/vm/KahluaThread.java:1506`: `KahluaThread.meta_ops[12] = "__add";`
+- `se/krka/kahlua/vm/KahluaThread.java:1507`: `KahluaThread.meta_ops[13] = "__sub";`
+- `se/krka/kahlua/vm/KahluaThread.java:1508`: `KahluaThread.meta_ops[14] = "__mul";`
+- `se/krka/kahlua/vm/KahluaThread.java:1509`: `KahluaThread.meta_ops[15] = "__div";`
+- `se/krka/kahlua/vm/KahluaThread.java:1510`: `KahluaThread.meta_ops[16] = "__mod";`
+- `se/krka/kahlua/vm/KahluaThread.java:1511`: `KahluaThread.meta_ops[17] = "__pow";`
+- `se/krka/kahlua/vm/KahluaThread.java:1512`: `KahluaThread.meta_ops[23] = "__eq";`
+- `se/krka/kahlua/vm/KahluaThread.java:1513`: `KahluaThread.meta_ops[24] = "__lt";`
+- `se/krka/kahlua/vm/KahluaThread.java:1514`: `KahluaThread.meta_ops[25] = "__le";`
+- `se/krka/kahlua/vm/KahluaThread.java:1515`: `CLASS_NAME = KahluaThread.class.getName();`
+- `se/krka/kahlua/vm/KahluaUtil.java:11`: `import se.krka.kahlua.integration.expose.LuaJavaInvoker;`
+- `se/krka/kahlua/vm/KahluaUtil.java:12`: `import se.krka.kahlua.integration.expose.MethodDebugInformation;`
+- `se/krka/kahlua/vm/KahluaUtil.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/KahluaUtil.java:17`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `se/krka/kahlua/vm/KahluaUtil.java:18`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/vm/KahluaUtil.java:23`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/vm/KahluaUtil.java:33`: `public class KahluaUtil {`
+- `se/krka/kahlua/vm/KahluaUtil.java:64`: `public static @Nullable LuaClosure loadByteCodeFromFile(File file, KahluaTable environment) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:68`: `luaClosure = KahluaUtil.getLuaClosure(environment, stream);`
+- `se/krka/kahlua/vm/KahluaUtil.java:88`: `public static @Nullable LuaClosure loadByteCodeFromResource(String name, KahluaTable environment) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:93`: `luaClosure = KahluaUtil.getLuaClosure(environment, stream);`
+- `se/krka/kahlua/vm/KahluaUtil.java:117`: `private static @Nullable LuaClosure getLuaClosure(KahluaTable environment, InputStream stream) throws IOException {`
+- `se/krka/kahlua/vm/KahluaUtil.java:126`: `KahluaUtil.fail(msg);`
+- `se/krka/kahlua/vm/KahluaUtil.java:131`: `if (Core.debug && UIManager.defaultthread == LuaManager.thread) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:133`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.currentLine - 1);`
+- `se/krka/kahlua/vm/KahluaUtil.java:140`: `return -KahluaUtil.round(-x);`
+- `se/krka/kahlua/vm/KahluaUtil.java:170`: `public static KahluaTable getClassMetatables(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:171`: `return KahluaUtil.getOrCreateTable(platform, env, "__classmetatables");`
+- `se/krka/kahlua/vm/KahluaUtil.java:174`: `public static KahluaThread getWorkerThread(Platform platform, KahluaTable env) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:177`: `workerThread = new KahluaThread(platform, env);`
+- `se/krka/kahlua/vm/KahluaUtil.java:180`: `return (KahluaThread)workerThread;`
+- `se/krka/kahlua/vm/KahluaUtil.java:183`: `public static void setWorkerThread(KahluaTable env, KahluaThread thread2) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:187`: `public static KahluaTable getOrCreateTable(Platform platform, KahluaTable env, String name) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:189`: `if (t == null || !(t instanceof KahluaTable)) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:193`: `return (KahluaTable)t;`
+- `se/krka/kahlua/vm/KahluaUtil.java:196`: `public static void setupLibrary(KahluaTable env, KahluaThread workerThread, File library) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:197`: `LuaClosure closure = KahluaUtil.loadByteCodeFromFile(library, env);`
+- `se/krka/kahlua/vm/KahluaUtil.java:199`: `KahluaUtil.fail("Could not load " + String.valueOf(library));`
+- `se/krka/kahlua/vm/KahluaUtil.java:204`: `public static void setupLibraryText(KahluaTable env, KahluaThread workerThread, File library) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:219`: `if (KahluaUtil.isNegative(num)) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:247`: `if (o instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:257`: `return KahluaUtil.type(o) == TYPE_USERDATA;`
+- `se/krka/kahlua/vm/KahluaUtil.java:261`: `return KahluaUtil.type(o) == TYPE_TABLE;`
+- `se/krka/kahlua/vm/KahluaUtil.java:264`: `public static String tostring(Object o, KahluaThread thread2) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:273`: `return KahluaUtil.rawTostring(o);`
+- `se/krka/kahlua/vm/KahluaUtil.java:286`: `if (o instanceof KahluaTable && KahluaUtil.type(toStringMember = thread2.tableget(o, "tostring")) == TYPE_FUNCTION) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:293`: `if (o instanceof KahluaTable) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:294`: `KahluaTable table = (KahluaTable)o;`
+- `se/krka/kahlua/vm/KahluaUtil.java:301`: `toStringBuilder.append(KahluaUtil.type(o)).append(" 0x").append(System.identityHashCode(o));`
+- `se/krka/kahlua/vm/KahluaUtil.java:303`: `KahluaTableIterator it = table.iterator();`
+- `se/krka/kahlua/vm/KahluaUtil.java:307`: `if (!KahluaUtil.isTable(value)) continue;`
+- `se/krka/kahlua/vm/KahluaUtil.java:314`: `toStringBuilder.append(KahluaUtil.tostring(key, thread2));`
+- `se/krka/kahlua/vm/KahluaUtil.java:316`: `toStringBuilder.append(KahluaUtil.tostring(value, thread2));`
+- `se/krka/kahlua/vm/KahluaUtil.java:332`: `return KahluaUtil.tonumber(s, 10);`
+- `se/krka/kahlua/vm/KahluaUtil.java:343`: `return KahluaUtil.toDouble(Integer.parseInt(s, radix));`
+- `se/krka/kahlua/vm/KahluaUtil.java:348`: `return KahluaUtil.toDouble(Double.NaN);`
+- `se/krka/kahlua/vm/KahluaUtil.java:352`: `return KahluaUtil.toDouble(Double.NEGATIVE_INFINITY);`
+- `se/krka/kahlua/vm/KahluaUtil.java:354`: `return KahluaUtil.toDouble(Double.POSITIVE_INFINITY);`
+- `se/krka/kahlua/vm/KahluaUtil.java:367`: `return KahluaUtil.numberToString(d);`
+- `se/krka/kahlua/vm/KahluaUtil.java:382`: `return KahluaUtil.numberToString(d);`
+- `se/krka/kahlua/vm/KahluaUtil.java:443`: `return KahluaUtil.tonumber(s);`
+- `se/krka/kahlua/vm/KahluaUtil.java:449`: `Object o = KahluaUtil.getArg(callFrame, n, function);`
+- `se/krka/kahlua/vm/KahluaUtil.java:450`: `String res = KahluaUtil.rawTostring(o);`
+- `se/krka/kahlua/vm/KahluaUtil.java:452`: `KahluaUtil.fail(n, function, TYPE_STRING, KahluaUtil.type(res));`
+- `se/krka/kahlua/vm/KahluaUtil.java:458`: `Object o = KahluaUtil.getOptionalArg(callFrame, n);`
+- `se/krka/kahlua/vm/KahluaUtil.java:459`: `return KahluaUtil.rawTostring(o);`
+- `se/krka/kahlua/vm/KahluaUtil.java:463`: `Object o = KahluaUtil.getArg(callFrame, n, function);`
+- `se/krka/kahlua/vm/KahluaUtil.java:464`: `Double res = KahluaUtil.rawTonumber(o);`
+- `se/krka/kahlua/vm/KahluaUtil.java:466`: `KahluaUtil.fail(n, function, "double", KahluaUtil.type(res));`
+- `se/krka/kahlua/vm/KahluaUtil.java:472`: `Object o = KahluaUtil.getOptionalArg(callFrame, n);`
+- `se/krka/kahlua/vm/KahluaUtil.java:473`: `return KahluaUtil.rawTonumber(o);`
+- `se/krka/kahlua/vm/KahluaUtil.java:482`: `KahluaUtil.fail(n, function, type, "null");`
+- `se/krka/kahlua/vm/KahluaUtil.java:496`: `Object res = KahluaUtil.getOptionalArg(callFrame, n);`
+- `se/krka/kahlua/vm/KahluaUtil.java:503`: `public static int len(KahluaTable kahluaTable, int low, int high) {`
+- `se/krka/kahlua/vm/KahluaUtil.java:520`: `return KahluaUtil.getNumberArg(callFrame, i, name);`
+- `se/krka/kahlua/vm/LuaCallFrame.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/LuaCallFrame.java:10`: `import se.krka.kahlua.vm.KahluaThread;`
+- `se/krka/kahlua/vm/LuaCallFrame.java:15`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/vm/LuaCallFrame.java:150`: `public KahluaTable getEnvironment() {`
+- `se/krka/kahlua/vm/LuaCallFrame.java:209`: `if (f.closure != null && f.closure.prototype.locvarlines != null && this.getThread() == LuaManager.thread) {`
+- `se/krka/kahlua/vm/LuaCallFrame.java:224`: `public KahluaThread getThread() {`
+- `se/krka/kahlua/vm/LuaClosure.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/LuaClosure.java:12`: `import zombie.Lua.LuaEventManager;`
+- `se/krka/kahlua/vm/LuaClosure.java:13`: `import zombie.Lua.LuaManager;`
+- `se/krka/kahlua/vm/LuaClosure.java:23`: `public KahluaTable env;`
+- `se/krka/kahlua/vm/LuaClosure.java:28`: `public LuaClosure(Prototype prototype, KahluaTable env) {`
+- `se/krka/kahlua/vm/LuaClosure.java:31`: `LuaEventManager.reroute(prototype, this);`
+- `se/krka/kahlua/vm/LuaClosure.java:60`: `KahluaTable tab = (KahluaTable)LuaManager.env.rawget("PauseBuggedModList");`
+- `se/krka/kahlua/vm/LuaClosure.java:168`: `KahluaTable tab = (KahluaTable)LuaManager.env.rawget("PauseBuggedModList");`
+- `se/krka/kahlua/vm/Platform.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/Platform.java:11`: `public KahluaTable newTable();`
+- `se/krka/kahlua/vm/Platform.java:13`: `public KahluaTable newEnvironment();`
+- `se/krka/kahlua/vm/Platform.java:15`: `public void setupEnvironment(KahluaTable var1);`
+- `se/krka/kahlua/vm/Prototype.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `se/krka/kahlua/vm/Prototype.java:14`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `se/krka/kahlua/vm/Prototype.java:76`: `o = KahluaUtil.toDouble(Double.longBitsToDouble(bits));`
+- `se/krka/kahlua/vm/Prototype.java:170`: `public static LuaClosure loadByteCode(DataInputStream in, KahluaTable env) throws IOException {`
+- `se/krka/kahlua/vm/Prototype.java:205`: `public static LuaClosure loadByteCode(InputStream in, KahluaTable env) throws IOException {`
+- `zombie/ai/StateMachine.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/ai/StateMachine.java:70`: `LuaEventManager.triggerEvent("OnAIStateChange", this.getOwner(), this.currentState, this.previousState);`
+- `zombie/ai/states/ClimbOverFenceState.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/ai/states/ClimbOverFenceState.java:568`: `KahluaTableIterator iter = fence.getModData().iterator();`
+- `zombie/ai/states/ClimbThroughWindowPositioningParams.java:14`: `import zombie.network.PZNetKahluaTableImpl;`
+- `zombie/ai/states/ClimbThroughWindowPositioningParams.java:109`: `PZNetKahluaTableImpl.saveIsoGameCharacter(b, this.climbingCharacter);`
+- `zombie/ai/states/ClimbThroughWindowPositioningParams.java:110`: `PZNetKahluaTableImpl.saveIsoObject(b, this.windowObject);`
+- `zombie/ai/states/ClimbThroughWindowPositioningParams.java:130`: `this.climbingCharacter = PZNetKahluaTableImpl.loadIsoGameCharacter(b, null);`
+- `zombie/ai/states/ClimbThroughWindowPositioningParams.java:131`: `this.windowObject = PZNetKahluaTableImpl.loadIsoObject(b, null);`
+- `zombie/ai/states/GrappledThrownIntoContainerState.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ai/states/GrappledThrownIntoContainerState.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/ai/states/GrappledThrownIntoContainerState.java:113`: `KahluaTable args2 = LuaManager.platform.newTable();`
+- `zombie/ai/states/SwipeStatePlayer.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/ai/states/SwipeStatePlayer.java:193`: `LuaEventManager.triggerEvent("OnWeaponSwing", player, weapon);`
+- `zombie/ai/states/SwipeStatePlayer.java:455`: `LuaEventManager.triggerEvent("OnPlayerAttackFinished", owner, weapon);`
+- `zombie/ai/states/SwipeStatePlayer.java:475`: `LuaEventManager.triggerEvent("GrappleGrabCollisionCheck", owner, weapon);`
+- `zombie/AmbientSoundManager.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/AmbientSoundManager.java:291`: `LuaEventManager.triggerEvent("OnAmbientSound", name, Float.valueOf(x), Float.valueOf(y));`
+- `zombie/AmbientStreamManager.java:17`: `import zombie.Lua.LuaEventManager;`
+- `zombie/AmbientStreamManager.java:803`: `LuaEventManager.triggerEvent("OnAmbientSound", name, Float.valueOf(x), Float.valueOf(y));`
+- `zombie/audio/MusicIntensityConfig.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/audio/MusicIntensityConfig.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/audio/MusicIntensityConfig.java:34`: `public void initEvents(KahluaTableImpl eventsTable) {`
+- `zombie/audio/MusicIntensityConfig.java:37`: `KahluaTableIterator it = eventsTable.iterator();`
+- `zombie/audio/MusicIntensityConfig.java:41`: `KahluaTableImpl eventTable = (KahluaTableImpl)it.getValue();`
+- `zombie/audio/MusicIntensityConfig.java:60`: `public MusicIntensityEvent triggerEvent(String id, MusicIntensityEvents mie) {`
+- `zombie/audio/MusicThreatConfig.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/audio/MusicThreatConfig.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/audio/MusicThreatConfig.java:27`: `public void initStatuses(KahluaTableImpl statusesTable) {`
+- `zombie/audio/MusicThreatConfig.java:30`: `KahluaTableIterator it = statusesTable.iterator();`
+- `zombie/audio/MusicThreatConfig.java:34`: `KahluaTableImpl statusTable = (KahluaTableImpl)it.getValue();`
+- `zombie/basements/BasementsV1.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/basements/BasementsV1.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/basements/BasementsV1.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/basements/BasementsV1.java:18`: `public void addAccessDefinitions(String mapID, KahluaTable table) {`
+- `zombie/basements/BasementsV1.java:20`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/basements/BasementsV1.java:23`: `KahluaTable definitionTable = (KahluaTable)iterator2.getValue();`
+- `zombie/basements/BasementsV1.java:41`: `public void addBasementDefinitions(String mapID, KahluaTable table) {`
+- `zombie/basements/BasementsV1.java:43`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/basements/BasementsV1.java:46`: `KahluaTable definitionTable = (KahluaTable)iterator2.getValue();`
+- `zombie/basements/BasementsV1.java:64`: `public void addSpawnLocations(String mapID, KahluaTable table) {`
+- `zombie/basements/BasementsV1.java:66`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/basements/BasementsV1.java:68`: `KahluaTable locationTable = (KahluaTable)iterator2.getValue();`
+- `zombie/basements/BasementsV1.java:84`: `if (object instanceof KahluaTable) {`
+- `zombie/basements/BasementsV1.java:85`: `KahluaTable kahluaTable = (KahluaTable)object;`
+- `zombie/basements/BasementsV1.java:87`: `KahluaTableIterator iterator22 = kahluaTable.iterator();`
+- `zombie/basements/BasementsV1.java:101`: `public BasementSpawnLocation registerBasementSpawnLocation(String mapID, String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/basements/BasementsV1.java:114`: `bsl.stairX = ((KahluaTableImpl)properties).rawgetInt("StairX");`
+- `zombie/basements/BasementsV1.java:117`: `bsl.stairY = ((KahluaTableImpl)properties).rawgetInt("StairY");`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:53`: `private KahluaTable luaEditor;`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:68`: `public void setLuaEditor(KahluaTable table) {`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:166`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), functionObj, argsArray);`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:457`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:458`: `exposer.setExposed(BuildingRoomsEditor.class);`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:459`: `exposer.setExposed(BREBuilding.class);`
+- `zombie/buildingRooms/BuildingRoomsEditor.java:460`: `exposer.setExposed(BRERoom.class);`
+- `zombie/characters/animals/AnimalDefinitions.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/AnimalDefinitions.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/AnimalDefinitions.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/AnimalDefinitions.java:177`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("AnimalDefinitions");`
+- `zombie/characters/animals/AnimalDefinitions.java:181`: `KahluaTableImpl animals = (KahluaTableImpl)definitions.rawget("animals");`
+- `zombie/characters/animals/AnimalDefinitions.java:182`: `KahluaTableIterator iterator2 = animals.iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:189`: `KahluaTableIterator it2 = ((KahluaTableImpl)iterator2.getValue()).iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:530`: `AnimalDefinitions.loadStages(def, (KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalDefinitions.java:533`: `AnimalDefinitions.loadBreeds(def, (KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalDefinitions.java:536`: `AnimalDefinitions.loadGenes(def, (KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalDefinitions.java:563`: `private static void loadGenes(AnimalDefinitions def, KahluaTableImpl table) {`
+- `zombie/characters/animals/AnimalDefinitions.java:564`: `KahluaTableIterator it = table.iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:573`: `private static void loadBreeds(AnimalDefinitions def, KahluaTableImpl table) {`
+- `zombie/characters/animals/AnimalDefinitions.java:574`: `KahluaTableIterator it = table.iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:579`: `KahluaTableIterator it2 = ((KahluaTableImpl)value).iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:600`: `breed.loadForcedGenes((KahluaTableImpl)value2);`
+- `zombie/characters/animals/AnimalDefinitions.java:642`: `breed.loadSounds((KahluaTableImpl)value2);`
+- `zombie/characters/animals/AnimalDefinitions.java:651`: `private static void loadStages(AnimalDefinitions def, KahluaTableImpl table) {`
+- `zombie/characters/animals/AnimalDefinitions.java:652`: `KahluaTableIterator it = table.iterator();`
+- `zombie/characters/animals/AnimalDefinitions.java:657`: `KahluaTableIterator it2 = ((KahluaTableImpl)value).iterator();`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:27`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("AnimalGenomeDefinitions");`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:31`: `KahluaTableImpl genes = (KahluaTableImpl)definitions.rawget("genes");`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:32`: `KahluaTableIterator iterator2 = genes.iterator();`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:36`: `KahluaTableIterator it2 = ((KahluaTableImpl)iterator2.getValue()).iterator();`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:51`: `def.loadRatio((KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:55`: `KahluaTableImpl disorder = (KahluaTableImpl)definitions.rawget("geneticDisorder");`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:65`: `private void loadRatio(KahluaTableImpl def) {`
+- `zombie/characters/animals/AnimalGenomeDefinitions.java:67`: `KahluaTableIterator it = def.iterator();`
+- `zombie/characters/animals/AnimalPart.java:6`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/AnimalPart.java:17`: `public AnimalPart(KahluaTableImpl def) {`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:16`: `KahluaTableImpl animalDef = AnimalPartsDefinitions.getAnimalDef(animalType);`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:24`: `KahluaTableImpl animalDef = AnimalPartsDefinitions.getAnimalDef(animalType);`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:32`: `KahluaTableImpl animalDef = AnimalPartsDefinitions.getAnimalDef(animalType);`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:39`: `public static ArrayList<AnimalPart> getDef(KahluaTableImpl def, String type) {`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:41`: `KahluaTableImpl parts = (KahluaTableImpl)def.rawget(type);`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:45`: `KahluaTableIterator allParts = parts.iterator();`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:47`: `KahluaTableImpl partDef = (KahluaTableImpl)allParts.getValue();`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:54`: `public static KahluaTableImpl getAnimalDef(String animalType) {`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:55`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("AnimalPartsDefinitions");`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:59`: `KahluaTableImpl animals = (KahluaTableImpl)definitions.rawget("animals");`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:63`: `KahluaTableIterator iterator2 = animals.iterator();`
+- `zombie/characters/animals/AnimalPartsDefinitions.java:67`: `return (KahluaTableImpl)iterator2.getValue();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:97`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("AnimalTracksDefinitions");`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:101`: `KahluaTableImpl animallist = (KahluaTableImpl)definitions.rawget("animallist");`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:102`: `KahluaTableIterator iterator2 = animallist.iterator();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:107`: `KahluaTableIterator it2 = ((KahluaTableImpl)iterator2.getValue()).iterator();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:122`: `def.loadTracks((KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:125`: `def.loadTrackChance((KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:130`: `private void loadTrackChance(KahluaTableImpl trackDef) {`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:132`: `KahluaTableIterator iterator2 = trackDef.iterator();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:141`: `private void loadTracks(KahluaTableImpl trackDef) {`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:143`: `KahluaTableIterator iterator2 = trackDef.iterator();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:148`: `KahluaTableIterator it2 = ((KahluaTableImpl)iterator2.getValue()).iterator();`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:178`: `def.loadSprites((KahluaTableImpl)value);`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:199`: `private void loadSprites(KahluaTableImpl trackDef) {`
+- `zombie/characters/animals/AnimalTracksDefinitions.java:201`: `KahluaTableIterator iterator2 = trackDef.iterator();`
+- `zombie/characters/animals/AnimalZone.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/animals/AnimalZone.java:30`: `public AnimalZone(String name, String type, int x, int y, int z, int w, int h, KahluaTable properties) {`
+- `zombie/characters/animals/datas/AnimalBreed.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/datas/AnimalBreed.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/datas/AnimalBreed.java:50`: `public void loadForcedGenes(KahluaTableImpl def) {`
+- `zombie/characters/animals/datas/AnimalBreed.java:52`: `KahluaTableIterator it = def.iterator();`
+- `zombie/characters/animals/datas/AnimalBreed.java:56`: `KahluaTableIterator it2 = ((KahluaTableImpl)it.getValue()).iterator();`
+- `zombie/characters/animals/datas/AnimalBreed.java:70`: `public void loadSounds(KahluaTableImpl soundsTable) {`
+- `zombie/characters/animals/datas/AnimalBreed.java:72`: `KahluaTableIterator it = soundsTable.iterator();`
+- `zombie/characters/animals/datas/AnimalBreed.java:75`: `if (!(object instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/animals/datas/AnimalBreed.java:76`: `KahluaTableImpl soundTable = (KahluaTableImpl)object;`
+- `zombie/characters/animals/IsoAnimal.java:18`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/IsoAnimal.java:22`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/animals/IsoAnimal.java:23`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/IsoAnimal.java:1084`: `LuaEventManager.triggerEvent("OnCharacterDeath", this);`
+- `zombie/characters/animals/IsoAnimal.java:1332`: `this.table = LuaManager.platform.newTable();`
+- `zombie/characters/animals/IsoAnimal.java:1459`: `if (!StringUtils.isNullOrEmpty(this.adef.textureSkinned) && ((KahluaTableImpl)this.getModData()).rawgetBool("skinned")) {`
+- `zombie/characters/animals/IsoAnimal.java:3304`: `if (!StringUtils.isNullOrEmpty(AnimalDefinitions.getDef((String)this.getAnimalType()).textureSkinned) && ((KahluaTableImpl)this.getModData()).rawgetBool("skinned") && !this.getAnimalVisual().getSkinTexture().equalsIgnoreCase(AnimalDefinitio`
+- `zombie/characters/animals/IsoAnimal.java:3316`: `IsoAnimal animal = new IsoAnimal(body.getSquare().getCell(), body.getSquare().getX(), body.getSquare().getY(), body.getSquare().getZ(), ((KahluaTableImpl)body.getModData()).rawgetStr("AnimalType"), ((KahluaTableImpl)body.getModData()).rawge`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:58`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("MigrationGroupDefinitions");`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:62`: `KahluaTableIterator iterator2 = definitions.iterator();`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:66`: `KahluaTableImpl value2 = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:68`: `def.group = MigrationGroupDefinitions.loadGroup((KahluaTableImpl)value2.rawget("groups"));`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:72`: `KahluaTableIterator it2 = value2.iterator();`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:156`: `private static ArrayList<MigrationGroupDefinitionsGrouped> loadGroup(KahluaTableImpl def) {`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:157`: `KahluaTableIterator it = def.iterator();`
+- `zombie/characters/animals/MigrationGroupDefinitions.java:161`: `KahluaTableImpl value = (KahluaTableImpl)it.getValue();`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:11`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:13`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:14`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:202`: `KahluaTableImpl definition = (KahluaTableImpl)LuaManager.env.rawget("AttachedWeaponDefinitions");`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:209`: `if (!(iterator2 instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:210`: `KahluaTableImpl outfitdefinition = (KahluaTableImpl)((Object)iterator2);`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:213`: `AttachedWeaponCustomOutfit def = this.initOutfit((String)customOutfit.getKey(), (KahluaTableImpl)customOutfit.getValue());`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:226`: `private AttachedWeaponCustomOutfit initOutfit(String key, KahluaTableImpl value) {`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:231`: `KahluaTableImpl weaponsDef = (KahluaTableImpl)value.rawget("weapons");`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:233`: `KahluaTableImpl wpnValue = (KahluaTableImpl)weapon.getValue();`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:241`: `private AttachedWeaponDefinition init(String key, KahluaTableImpl value) {`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:247`: `KahluaTableImpl bloodPossibilitiesTable = (KahluaTableImpl)value.rawget("bloodLocations");`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:249`: `KahluaTableIterator iterator2 = bloodPossibilitiesTable.iterator();`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:266`: `private void tableToArrayList(KahluaTable table, String key, ArrayList<String> list) {`
+- `zombie/characters/AttachedItems/AttachedWeaponDefinitions.java:267`: `KahluaTableImpl table2 = (KahluaTableImpl)table.rawget(key);`
+- `zombie/characters/BodyDamage/BodyDamage.java:13`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/BodyDamage/BodyDamage.java:14`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/BodyDamage/BodyDamage.java:516`: `Object functionObj = LuaManager.getFunctionObject(pill2.getOnEat());`
+- `zombie/characters/BodyDamage/BodyDamage.java:518`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, pill, this.parentChar);`
+- `zombie/characters/BodyDamage/BodyDamage.java:1977`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "POISON", Float.valueOf(poisonDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:1980`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "HUNGRY", Float.valueOf(hungryDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:1983`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "SICK", Float.valueOf(sickDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:1986`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "BLEEDING", Float.valueOf(bleedingDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:1989`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "THIRST", Float.valueOf(thirstDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:1992`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "HEAVYLOAD", Float.valueOf(heavyLoadDamage));`
+- `zombie/characters/BodyDamage/BodyDamage.java:2017`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "INFECTION", 110);`
+- `zombie/characters/BodyDamage/BodyDamage.java:2034`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "INFECTION", 110);`
+- `zombie/characters/BodyDamage/BodyDamage.java:2042`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "INFECTION", Float.valueOf(excessHealth));`
+- `zombie/characters/BodyDamage/BodyPart.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/BodyDamage/BodyPart.java:164`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parentChar, "BLEEDING", Float.valueOf(finalBleedDamage));`
+- `zombie/characters/BodyDamage/Fitness.java:11`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/BodyDamage/Fitness.java:14`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/BodyDamage/Fitness.java:370`: `KahluaTableImpl exercisesType = (KahluaTableImpl)LuaManager.env.rawget("FitnessExercises");`
+- `zombie/characters/BodyDamage/Fitness.java:374`: `KahluaTableImpl exercisesList = (KahluaTableImpl)exercisesType.rawget("exercisesType");`
+- `zombie/characters/BodyDamage/Fitness.java:379`: `this.exercises.put((String)objectObjectEntry.getKey(), new FitnessExercise((KahluaTableImpl)objectObjectEntry.getValue()));`
+- `zombie/characters/BodyDamage/Fitness.java:420`: `public FitnessExercise(KahluaTableImpl exeDatas) {`
+- `zombie/characters/BodyDamage/Nutrition.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/BodyDamage/Nutrition.java:305`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this.parent, "LOWWEIGHT", Float.valueOf(lowWeightDamage));`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:15`: `KahluaTable table;`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:18`: `public LuaTimedAction(KahluaTable table, IsoGameCharacter chr) {`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:22`: `this.maxTime = LuaManager.converterManager.fromLuaToJava(maxTime, Integer.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:28`: `this.stopOnWalk = LuaManager.converterManager.fromLuaToJava(stopOnWalk, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:31`: `this.stopOnRun = LuaManager.converterManager.fromLuaToJava(stopOnRun, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:34`: `this.stopOnAim = LuaManager.converterManager.fromLuaToJava(stopOnAim, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:46`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.table.rawget("onUpdateFunc"), statObj);`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:52`: `Object[] o = LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("isValidFunc"), this.table.rawget("character"), this.table.rawget("param1"), this.table.rawget("param2"), this.table.rawget("param3"), this.table.rawget("param4"), th`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:60`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("startFunc"), this.table.rawget("character"), this.table.rawget("param1"), this.table.rawget("param2"), this.table.rawget("param3"), this.table.rawget("param4"), this.table.rawget`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:66`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("onStopFunc"), this.table.rawget("character"), this.table.rawget("param1"), this.table.rawget("param2"), this.table.rawget("param3"), this.table.rawget("param4"), this.table.rawge`
+- `zombie/characters/CharacterTimedActions/LuaTimedAction.java:72`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("performFunc"), this.table.rawget("character"), this.table.rawget("param1"), this.table.rawget("param2"), this.table.rawget("param3"), this.table.rawget("param4"), this.table.rawg`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:31`: `KahluaTable table;`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:37`: `public LuaTimedActionNew(KahluaTable table, IsoGameCharacter chr) {`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:41`: `this.maxTime = LuaManager.converterManager.fromLuaToJava(maxTime, Integer.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:51`: `this.stopOnWalk = LuaManager.converterManager.fromLuaToJava(stopOnWalk, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:54`: `this.stopOnRun = LuaManager.converterManager.fromLuaToJava(stopOnRun, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:57`: `this.stopOnAim = LuaManager.converterManager.fromLuaToJava(stopOnAim, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:60`: `this.caloriesModifier = LuaManager.converterManager.fromLuaToJava(caloriesModifier, Float.class).floatValue();`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:63`: `this.useProgressBar = LuaManager.converterManager.fromLuaToJava(useProgressBar, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:66`: `this.forceProgressBar = LuaManager.converterManager.fromLuaToJava(forceProgressBar, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:69`: `this.loopAction = LuaManager.converterManager.fromLuaToJava(loopedAction, Boolean.class);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:72`: `this.setAllowedWhileDraggingCorpses(LuaManager.converterManager.fromLuaToJava(allowedWhileDraggingCorpses, Boolean.class));`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:81`: `Boolean bWait = LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.table.rawget("waitToStart"), this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:90`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.table.rawget("update"), this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:107`: `Object[] o = LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("isValid"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:114`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("interruptWaitToStart"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:122`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("start"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:137`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("stop"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:148`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("perform"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:159`: `LuaManager.caller.pcall(LuaManager.thread, this.table.rawget("complete"), (Object)this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:166`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.table.rawget("failedPathfind"), this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:172`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.table.rawget("succeededPathfind"), this.table);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:203`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this.table, event.eventName, event.parameterValue);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:211`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this.table, modifiers);`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:229`: `KahluaTableIterator it = this.table.iterator();`
+- `zombie/characters/CharacterTimedActions/LuaTimedActionNew.java:244`: `public KahluaTable getTable() {`
+- `zombie/characters/HairOutfitDefinitions.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/HairOutfitDefinitions.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/HairOutfitDefinitions.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/HairOutfitDefinitions.java:39`: `KahluaTableImpl definition = (KahluaTableImpl)LuaManager.env.rawget("HairOutfitDefinitions");`
+- `zombie/characters/HairOutfitDefinitions.java:44`: `if (!(object instanceof KahluaTableImpl)) {`
+- `zombie/characters/HairOutfitDefinitions.java:47`: `KahluaTableImpl hairForWorldAgeDefinition = (KahluaTableImpl)object;`
+- `zombie/characters/HairOutfitDefinitions.java:48`: `KahluaTableIterator iterator2 = hairForWorldAgeDefinition.iterator();`
+- `zombie/characters/HairOutfitDefinitions.java:51`: `if (!(object2 instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/HairOutfitDefinitions.java:52`: `KahluaTableImpl hairForWorldAge = (KahluaTableImpl)object2;`
+- `zombie/characters/HairOutfitDefinitions.java:57`: `if (!(def instanceof KahluaTableImpl)) {`
+- `zombie/characters/HairOutfitDefinitions.java:60`: `KahluaTableImpl hairForOutfitDefinition = (KahluaTableImpl)def;`
+- `zombie/characters/HairOutfitDefinitions.java:64`: `if (!(object3 instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/HairOutfitDefinitions.java:65`: `KahluaTableImpl hairForOutfit = (KahluaTableImpl)object3;`
+- `zombie/characters/IsoGameCharacter.java:28`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/IsoGameCharacter.java:36`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/IsoGameCharacter.java:38`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/IsoGameCharacter.java:964`: `LuaEventManager.triggerEvent("GrapplerLetGo", owner, grappleResult);`
+- `zombie/characters/IsoGameCharacter.java:1598`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:1616`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:2112`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this, "FALLDOWN", Float.valueOf(healthReduction));`
+- `zombie/characters/IsoGameCharacter.java:3000`: `LuaEventManager.triggerEvent("OnEquipPrimary", this, leftHandItem);`
+- `zombie/characters/IsoGameCharacter.java:3187`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:3355`: `LuaEventManager.triggerEvent("OnEquipSecondary", this, rightHandItem);`
+- `zombie/characters/IsoGameCharacter.java:4503`: `LuaEventManager.triggerEvent("LevelPerk", this, perk, info.level, false);`
+- `zombie/characters/IsoGameCharacter.java:4509`: `LuaEventManager.triggerEvent("LevelPerk", this, perk, 0, false);`
+- `zombie/characters/IsoGameCharacter.java:4531`: `LuaEventManager.triggerEventGarbage("LevelPerk", this, perk, info.level, true);`
+- `zombie/characters/IsoGameCharacter.java:4544`: `LuaEventManager.triggerEvent("LevelPerk", this, perk, info.level, true);`
+- `zombie/characters/IsoGameCharacter.java:4582`: `LuaEventManager.triggerEvent("OnCharacterDeath", this);`
+- `zombie/characters/IsoGameCharacter.java:5350`: `if (food.getOnEat() != null && (functionObj = LuaManager.getFunctionObject(food.getOnEat())) != null) {`
+- `zombie/characters/IsoGameCharacter.java:5351`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, info, this, BoxedStaticValues.toDouble(percentage));`
+- `zombie/characters/IsoGameCharacter.java:5408`: `if (food.getOnEat() != null && (functionObj = LuaManager.getFunctionObject(food.getOnEat())) != null) {`
+- `zombie/characters/IsoGameCharacter.java:5409`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, info, this, BoxedStaticValues.toDouble(percentage));`
+- `zombie/characters/IsoGameCharacter.java:5548`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this, "FIRE", Float.valueOf(dpm));`
+- `zombie/characters/IsoGameCharacter.java:5555`: `LuaEventManager.triggerEvent("OnZombieDead", this);`
+- `zombie/characters/IsoGameCharacter.java:5698`: `LuaEventManager.triggerEvent("OnWeaponHitCharacter", wielder, this, weapon, Float.valueOf(damageSplit));`
+- `zombie/characters/IsoGameCharacter.java:5699`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this, "WEAPONHIT", Float.valueOf(damageSplit));`
+- `zombie/characters/IsoGameCharacter.java:6040`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this, "FIRE", Float.valueOf(dpm));`
+- `zombie/characters/IsoGameCharacter.java:6046`: `LuaEventManager.triggerEvent("OnZombieDead", this);`
+- `zombie/characters/IsoGameCharacter.java:7570`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:8624`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:9536`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/characters/IsoGameCharacter.java:9655`: `LuaEventManager.triggerEvent("OnMechanicActionDone", this, success);`
+- `zombie/characters/IsoGameCharacter.java:10298`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoGameCharacter.java:10300`: `LuaEventManager.triggerEvent("onItemFall", item1);`
+- `zombie/characters/IsoGameCharacter.java:10314`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoGameCharacter.java:10316`: `LuaEventManager.triggerEvent("onItemFall", item2);`
+- `zombie/characters/IsoGameCharacter.java:11945`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:11966`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:11992`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:12017`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:12063`: `LuaEventManager.triggerEvent("OnClothingUpdated", this);`
+- `zombie/characters/IsoGameCharacter.java:13027`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoGameCharacter.java:13029`: `LuaEventManager.triggerEvent("onItemFall", item1);`
+- `zombie/characters/IsoGameCharacter.java:13043`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoGameCharacter.java:13045`: `LuaEventManager.triggerEvent("onItemFall", item2);`
+- `zombie/characters/IsoGameCharacter.java:13753`: `KahluaTable table;`
+- `zombie/characters/IsoGameCharacter.java:13757`: `KahluaTable kahluaTable = table = this.hasModData() ? Type.tryCastTo(this.getModData().rawget("MusicIntensityEvent"), KahluaTable.class) : null;`
+- `zombie/characters/IsoGameCharacter.java:13762`: `table = LuaManager.platform.newTable();`
+- `zombie/characters/IsoGameCharacter.java:13771`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/characters/IsoGameCharacter.java:13774`: `KahluaTable table = (KahluaTable)object;`
+- `zombie/characters/IsoGameCharacter.java:14978`: `LuaEventManager.triggerEvent("OnExitVehicle", this);`
+- `zombie/characters/IsoGameCharacter.java:15632`: `LuaEventManager.triggerEventGarbage("AddXP", this.chr, type, Float.valueOf(amount));`
+- `zombie/characters/IsoPlayer.java:35`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/IsoPlayer.java:562`: `LuaEventManager.triggerEvent("OnCreateLivingCharacter", this, this.descriptor);`
+- `zombie/characters/IsoPlayer.java:629`: `LuaEventManager.triggerEvent("OnCreateLivingCharacter", this, this.descriptor);`
+- `zombie/characters/IsoPlayer.java:1939`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", this, "CARHITDAMAGE", Float.valueOf(damage));`
+- `zombie/characters/IsoPlayer.java:2129`: `LuaEventManager.triggerEvent("OnPlayerMove", this);`
+- `zombie/characters/IsoPlayer.java:2175`: `LuaEventManager.triggerEvent("OnPlayerUpdate", this);`
+- `zombie/characters/IsoPlayer.java:3216`: `LuaEventManager.triggerEvent("OnPressReloadButton", this, weapon);`
+- `zombie/characters/IsoPlayer.java:3219`: `LuaEventManager.triggerEvent("OnPressRackButton", this, weapon, characterInputComponent.isShiftKeyDown());`
+- `zombie/characters/IsoPlayer.java:3883`: `LuaEventManager.triggerEvent("OnUseVehicle", this, vehicle);`
+- `zombie/characters/IsoPlayer.java:4419`: `LuaEventManager.triggerEvent("OnContextKey", this, BoxedStaticValues.toDouble(PZMath.fastfloor(this.timePressedContext * 1000.0f)));`
+- `zombie/characters/IsoPlayer.java:4500`: `LuaEventManager.triggerEvent("OnContextKey", this, BoxedStaticValues.toDouble(PZMath.fastfloor(this.timePressedContext * 1000.0f)));`
+- `zombie/characters/IsoPlayer.java:5882`: `LuaEventManager.triggerEvent("OnPressWalkTo", 0, 0, 0);`
+- `zombie/characters/IsoPlayer.java:6081`: `LuaEventManager.triggerEvent("OnPlayerDeath", this);`
+- `zombie/characters/IsoPlayer.java:6225`: `LuaEventManager.triggerEvent("OnPlayerMove", this);`
+- `zombie/characters/IsoPlayer.java:6770`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoPlayer.java:6779`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/characters/IsoPlayer.java:6852`: `LuaEventManager.triggerEvent("OnMiniScoreboardUpdate");`
+- `zombie/characters/IsoPlayer.java:7755`: `MusicIntensityConfig.getInstance().triggerEvent(id, this.getMusicIntensityEvents());`
+- `zombie/characters/IsoSurvivor.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/IsoSurvivor.java:47`: `LuaEventManager.triggerEvent("OnCreateSurvivor", this);`
+- `zombie/characters/IsoSurvivor.java:63`: `LuaEventManager.triggerEventGarbage("OnCreateSurvivor", this);`
+- `zombie/characters/IsoSurvivor.java:64`: `LuaEventManager.triggerEventGarbage("OnCreateLivingCharacter", this, this.descriptor);`
+- `zombie/characters/IsoSurvivor.java:85`: `LuaEventManager.triggerEvent("OnCreateSurvivor", this);`
+- `zombie/characters/IsoZombie.java:18`: `import zombie.Lua.LuaEventManager;`
+- `zombie/characters/IsoZombie.java:713`: `this.setVariable("bpassengerexposed", () -> AttackVehicleState.instance().isPassengerExposed(this), (IAnimationVariableSource owner) -> "When attacking a vehicle, is the target inside the vehicle exposed to attack.");`
+- `zombie/characters/IsoZombie.java:1093`: `LuaEventManager.triggerEvent("OnHitZombie", this, wielder, (Object)bodyPart, weapon);`
+- `zombie/characters/IsoZombie.java:2693`: `LuaEventManager.triggerEvent("OnZombieUpdate", this);`
+- `zombie/characters/IsoZombie.java:4558`: `LuaEventManager.triggerEvent("OnZombieDead", this);`
+- `zombie/characters/skills/CustomPerks.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/skills/CustomPerks.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/skills/CustomPerks.java:63`: `KahluaTable perks = (KahluaTable)LuaManager.env.rawget("Perks");`
+- `zombie/characters/SurvivorDesc.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/SurvivorDesc.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/SurvivorDesc.java:73`: `private KahluaTable metaTable;`
+- `zombie/characters/SurvivorDesc.java:163`: `public KahluaTable getMeta() {`
+- `zombie/characters/SurvivorDesc.java:165`: `this.metaTable = (KahluaTable)LuaManager.caller.pcall(LuaManager.thread, LuaManager.env.rawget("createMetaSurvivor"), (Object)this)[1];`
+- `zombie/characters/SurvivorDesc.java:172`: `KahluaTable tab = (KahluaTable)LuaManager.env.rawget("MetaSurvivor");`
+- `zombie/characters/SurvivorDesc.java:173`: `Double tough = (Double)LuaManager.caller.pcall(LuaManager.thread, tab.rawget("getCalculatedToughness"), (Object)this.metaTable)[1];`
+- `zombie/characters/UnderwearDefinition.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/UnderwearDefinition.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/UnderwearDefinition.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/UnderwearDefinition.java:31`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("UnderwearDefinition");`
+- `zombie/characters/UnderwearDefinition.java:36`: `KahluaTableIterator iterator2 = definitions.iterator();`
+- `zombie/characters/UnderwearDefinition.java:40`: `if (!(object instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/UnderwearDefinition.java:41`: `KahluaTableImpl def = (KahluaTableImpl)object;`
+- `zombie/characters/UnderwearDefinition.java:43`: `if (object2 instanceof KahluaTableImpl) {`
+- `zombie/characters/UnderwearDefinition.java:44`: `KahluaTableImpl tops = (KahluaTableImpl)object2;`
+- `zombie/characters/UnderwearDefinition.java:46`: `KahluaTableIterator ittop = tops.iterator();`
+- `zombie/characters/UnderwearDefinition.java:49`: `if (!(object3 instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/UnderwearDefinition.java:50`: `KahluaTableImpl deftop = (KahluaTableImpl)object3;`
+- `zombie/characters/ZombiesZoneDefinition.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/characters/ZombiesZoneDefinition.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/characters/ZombiesZoneDefinition.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/characters/ZombiesZoneDefinition.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/characters/ZombiesZoneDefinition.java:48`: `Object object = LuaManager.env.rawget("ZombiesZoneDefinition");`
+- `zombie/characters/ZombiesZoneDefinition.java:49`: `if (!(object instanceof KahluaTableImpl)) {`
+- `zombie/characters/ZombiesZoneDefinition.java:52`: `KahluaTableImpl zombiesZoneDefinition = (KahluaTableImpl)object;`
+- `zombie/characters/ZombiesZoneDefinition.java:53`: `KahluaTableIterator iterator2 = zombiesZoneDefinition.iterator();`
+- `zombie/characters/ZombiesZoneDefinition.java:56`: `if (!(object2 instanceof KahluaTableImpl)) continue;`
+- `zombie/characters/ZombiesZoneDefinition.java:57`: `KahluaTableImpl zoneTable = (KahluaTableImpl)object2;`
+- `zombie/characters/ZombiesZoneDefinition.java:65`: `private static ZZDZone initZone(String name, KahluaTableImpl zoneTable) {`
+- `zombie/characters/ZombiesZoneDefinition.java:72`: `KahluaTableIterator iterator2 = zoneTable.iterator();`
+- `zombie/characters/ZombiesZoneDefinition.java:74`: `KahluaTableImpl outfitTable;`
+- `zombie/characters/ZombiesZoneDefinition.java:77`: `if (!(object instanceof KahluaTableImpl) || (outfit = ZombiesZoneDefinition.initOutfit(outfitTable = (KahluaTableImpl)object)) == null) continue;`
+- `zombie/characters/ZombiesZoneDefinition.java:84`: `private static ZZDOutfit initOutfit(KahluaTableImpl outfitTable) {`
+- `zombie/characters/ZombiesZoneDefinition.java:265`: `KahluaTable zombiesZoneDefinition = (KahluaTable)LuaManager.env.rawget("ZombiesZoneDefinition");`
+- `zombie/chat/ChatBase.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/chat/ChatBase.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/chat/ChatBase.java:277`: `LuaEventManager.triggerEvent("OnAddMessage", msg, this.getTabID());`
+- `zombie/chat/ChatBase.java:350`: `chatLine.append("[").append(LuaManager.getHourMinuteJava()).append("]");`
+- `zombie/chat/ChatManager.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/chat/ChatManager.java:125`: `LuaEventManager.triggerEvent("OnChatWindowInit");`
+- `zombie/chat/ChatManager.java:138`: `LuaEventManager.triggerEvent("OnSetDefaultTab", this.tabs.get((short)0).getTitle());`
+- `zombie/chat/ChatManager.java:501`: `LuaEventManager.triggerEvent("OnTabAdded", newTab.getTitle(), newTab.getID());`
+- `zombie/chat/ChatManager.java:509`: `LuaEventManager.triggerEvent("OnTabRemoved", tab.getTitle(), tab.getID());`
+- `zombie/chat/defaultChats/GeneralChat.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/chat/defaultChats/GeneralChat.java:97`: `chatLine.append("[").append(LuaManager.getHourMinuteJava()).append("]");`
+- `zombie/chat/defaultChats/RadioChat.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/chat/defaultChats/RadioChat.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/chat/defaultChats/RadioChat.java:98`: `LuaEventManager.triggerEvent("OnAddMessage", msg, this.getTabID());`
+- `zombie/chat/defaultChats/RadioChat.java:135`: `chatLine.append("[").append(LuaManager.getHourMinuteJava()).append("]");`
+- `zombie/chat/defaultChats/ServerChat.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/chat/defaultChats/ServerChat.java:112`: `LuaEventManager.triggerEvent("OnAddMessage", msg, this.getTabID());`
+- `zombie/chat/defaultChats/ServerChat.java:114`: `LuaEventManager.triggerEvent("OnAlertMessage", msg, this.getTabID());`
+- `zombie/chat/defaultChats/WhisperChat.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/chat/defaultChats/WhisperChat.java:66`: `chatLine.append("[").append(LuaManager.getHourMinuteJava()).append("]");`
+- `zombie/CombatManager.java:20`: `import zombie.Lua.LuaEventManager;`
+- `zombie/CombatManager.java:491`: `LuaEventManager.triggerEvent("OnWeaponHitTree", owner, weapon);`
+- `zombie/CombatManager.java:580`: `LuaEventManager.triggerEvent("OnWeaponSwingHitPoint", owner, weapon);`
+- `zombie/CombatManager.java:939`: `LuaEventManager.triggerEvent("OnWeaponHitXp", owner, weapon, hitObject, Float.valueOf(damageSplit), 1);`
+- `zombie/commands/serverCommands/CheckModsNeedUpdate.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/commands/serverCommands/CheckModsNeedUpdate.java:26`: `LuaManager.GlobalObject.checkModsNeedUpdate(this.connection);`
+- `zombie/commands/serverCommands/CreateHorde2Command.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/commands/serverCommands/CreateHorde2Command.java:151`: `LuaManager.GlobalObject.addZombiesInOutfit(x1, y1, z, 1, outfitName, femaleChance, crawler, isFallOnFront, isFakeDead, isKnockedDown, isInvulnerable, isSitting, health, isRecordingAnims, heightOffset, isRagdolling, onFire);`
+- `zombie/commands/serverCommands/ReloadAllLuaCommand.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/commands/serverCommands/ReloadAllLuaCommand.java:27`: `int size = LuaManager.loaded.size();`
+- `zombie/commands/serverCommands/ReloadAllLuaCommand.java:29`: `String luaFile = LuaManager.loaded.get(i);`
+- `zombie/commands/serverCommands/ReloadAllLuaCommand.java:31`: `LuaManager.loaded.remove(luaFile);`
+- `zombie/commands/serverCommands/ReloadAllLuaCommand.java:32`: `LuaManager.RunLua(luaFile, true);`
+- `zombie/commands/serverCommands/ReloadLuaCommand.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/commands/serverCommands/ReloadLuaCommand.java:29`: `for (String s : LuaManager.loaded) {`
+- `zombie/commands/serverCommands/ReloadLuaCommand.java:31`: `LuaManager.loaded.remove(s);`
+- `zombie/commands/serverCommands/ReloadLuaCommand.java:32`: `LuaManager.RunLua(s, true);`
+- `zombie/core/ActionManager.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/ActionManager.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/core/ActionManager.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/core/ActionManager.java:217`: `public byte createNetTimedAction(IsoPlayer player, KahluaTable actionTable) {`
+- `zombie/core/ActionManager.java:223`: `public byte createBuildAction(IsoPlayer player, float x, float y, float z, boolean north, String spriteName, KahluaTable item) {`
+- `zombie/core/ActionManager.java:229`: `public byte createFishingAction(IsoPlayer player, InventoryItem item, IsoGridSquare sq, KahluaTable bobber) {`
+- `zombie/core/ActionManager.java:257`: `KahluaTable table = (KahluaTable)LuaManager.env.rawget("ISTimedActionQueue");`
+- `zombie/core/ActionManager.java:258`: `KahluaTable queues = (KahluaTable)table.rawget("queues");`
+- `zombie/core/ActionManager.java:259`: `KahluaTable queue = (KahluaTable)queues.rawget(player);`
+- `zombie/core/ActionManager.java:261`: `KahluaTableIterator queueIt = queue.iterator();`
+- `zombie/core/ActionManager.java:264`: `KahluaTable actions = (KahluaTable)queueIt.getValue();`
+- `zombie/core/ActionManager.java:265`: `KahluaTableIterator actionsIt = actions.iterator();`
+- `zombie/core/ActionManager.java:267`: `KahluaTable action = (KahluaTable)actionsIt.getValue();`
+- `zombie/core/ActionManager.java:268`: `KahluaTableIterator actionIt = action.iterator();`
+- `zombie/core/BuildAction.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/BuildAction.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/core/BuildAction.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/BuildAction.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/core/BuildAction.java:27`: `import zombie.network.PZNetKahluaTableImpl;`
+- `zombie/core/BuildAction.java:44`: `public KahluaTable item;`
+- `zombie/core/BuildAction.java:48`: `private KahluaTable argTable;`
+- `zombie/core/BuildAction.java:50`: `public void set(IsoPlayer player, float x, float y, float z, boolean north, String spriteName, KahluaTable item) {`
+- `zombie/core/BuildAction.java:64`: `this.argTable = LuaManager.platform.newTable();`
+- `zombie/core/BuildAction.java:82`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.item.rawget("isValid"), this.item, this.square);`
+- `zombie/core/BuildAction.java:116`: `if (hammer != null && hammer.getType().equals("HammerStone") && LuaManager.GlobalObject.ZombRand(hammer.getConditionLowerChance()) == 0.0) {`
+- `zombie/core/BuildAction.java:120`: `LuaEventManager.triggerEvent("OnProcessAction", "build", this.playerId.getPlayer(), this.argTable);`
+- `zombie/core/BuildAction.java:133`: `PZNetKahluaTableImpl serializedItem = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/core/BuildAction.java:136`: `Object classObject = LuaManager.get(this.objectType);`
+- `zombie/core/BuildAction.java:137`: `Object functionObject = LuaManager.getFunctionObject(this.objectType + ".new");`
+- `zombie/core/BuildAction.java:138`: `PZNetKahluaTableImpl argumentTable = (PZNetKahluaTableImpl)serializedItem.rawget("Arguments");`
+- `zombie/core/BuildAction.java:146`: `KahluaTableIterator it = argumentTable.iterator();`
+- `zombie/core/BuildAction.java:150`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, arguments);`
+- `zombie/core/BuildAction.java:155`: `this.item = (KahluaTable)result.getFirst();`
+- `zombie/core/BuildAction.java:173`: `PZNetKahluaTableImpl serializedItem = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/core/BuildAction.java:174`: `PZNetKahluaTableImpl serializedItemArgs = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/core/Core.java:47`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/Core.java:52`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/Core.java:54`: `import zombie.Lua.LuaManager;`
+- `zombie/core/Core.java:912`: `if (LuaManager.thread.step) {`
+- `zombie/core/Core.java:923`: `if (LuaManager.thread.step) {`
+- `zombie/core/Core.java:953`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/Core.java:2117`: `public KahluaTable getScreenModes() {`
+- `zombie/core/Core.java:2119`: `KahluaTable t = LuaManager.platform.newTable();`
+- `zombie/core/Core.java:2120`: `File newFile = new File(LuaManager.getLuaCacheDir() + File.separator + "screenresolution.ini");`
+- `zombie/core/Core.java:2251`: `LuaEventManager.triggerEvent("SwitchChatStream");`
+- `zombie/core/Core.java:2476`: `LuaEventManager.triggerEvent("OnResolutionChange", oldWidth, oldHeight, width, height);`
+- `zombie/core/Core.java:2494`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/Core.java:2522`: `if (LuaManager.thread.step) {`
+- `zombie/core/Core.java:2913`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/Core.java:2928`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/Core.java:2936`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/Core.java:2941`: `if (UIManager.defaultthread == LuaManager.debugthread) {`
+- `zombie/core/Core.java:3930`: `LuaEventManager.triggerEvent("OptionControllerButtonStyleChanged", this.getOptionControllerButtonStyleString());`
+- `zombie/core/Core.java:3945`: `LuaEventManager.triggerEvent("OptionGamepadBindingPresetChanged", this.getOptionGamepadBindingPreset());`
+- `zombie/core/Core.java:4100`: `LuaEventManager.Reset();`
+- `zombie/core/Core.java:4120`: `LuaManager.init();`
+- `zombie/core/Core.java:4157`: `LuaManager.LoadDirBase();`
+- `zombie/core/Core.java:4171`: `LuaEventManager.triggerEvent("OnGameBoot");`
+- `zombie/core/Core.java:4172`: `LuaEventManager.triggerEvent("OnMainMenuEnter");`
+- `zombie/core/Core.java:4173`: `LuaEventManager.triggerEvent("OnResetLua", reason);`
+- `zombie/core/FishingAction.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/FishingAction.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/core/FishingAction.java:43`: `private final KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/core/FishingAction.java:44`: `private KahluaTable fishingRod;`
+- `zombie/core/FishingAction.java:45`: `private KahluaTable bobber;`
+- `zombie/core/FishingAction.java:46`: `private KahluaTable currentFish;`
+- `zombie/core/FishingAction.java:51`: `public void setStartFishing(IsoPlayer player, InventoryItem item, IsoGridSquare sq, KahluaTable bobber) {`
+- `zombie/core/FishingAction.java:68`: `KahluaTable fishingClass = (KahluaTable)LuaManager.env.rawget("Fishing");`
+- `zombie/core/FishingAction.java:69`: `KahluaTable fishingRodClass = (KahluaTable)fishingClass.rawget("FishingRod");`
+- `zombie/core/FishingAction.java:70`: `this.fishingRod = (KahluaTable)LuaManager.caller.pcall(LuaManager.thread, fishingRodClass.rawget("new"), fishingRodClass, this.playerId.getPlayer())[1];`
+- `zombie/core/FishingAction.java:73`: `LuaManager.caller.pcall(LuaManager.thread, this.fishingRod.rawget("cast"), (Object)this.fishingRod);`
+- `zombie/core/FishingAction.java:74`: `this.bobber = (KahluaTable)this.fishingRod.rawget("bobber");`
+- `zombie/core/FishingAction.java:81`: `LuaManager.caller.pcall(LuaManager.thread, this.bobber.rawget("destroy"), (Object)this.bobber);`
+- `zombie/core/FishingAction.java:119`: `LuaManager.caller.pcall(LuaManager.thread, this.fishingRod.rawget("update"), (Object)this.fishingRod);`
+- `zombie/core/FishingAction.java:121`: `this.bobber = (KahluaTable)this.fishingRod.rawget("bobber");`
+- `zombie/core/FishingAction.java:123`: `this.currentFish = (KahluaTable)this.bobber.rawget("fish");`
+- `zombie/core/FishingAction.java:158`: `this.currentFish = LuaManager.platform.newTable();`
+- `zombie/core/FishingAction.java:202`: `public KahluaTable getLuaTable() {`
+- `zombie/core/input/Input.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/input/Input.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/core/input/Input.java:202`: `if (LuaManager.env == null) {`
+- `zombie/core/input/Input.java:205`: `LuaEventManager.triggerEvent("OnGamepadConnect", controller.getID());`
+- `zombie/core/input/Input.java:210`: `if (LuaManager.env == null) {`
+- `zombie/core/input/Input.java:213`: `LuaEventManager.triggerEvent("OnGamepadDisconnect", controller.getID());`
+- `zombie/core/NetTimedAction.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/NetTimedAction.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/core/NetTimedAction.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/core/NetTimedAction.java:26`: `import zombie.network.PZNetKahluaNull;`
+- `zombie/core/NetTimedAction.java:27`: `import zombie.network.PZNetKahluaTableImpl;`
+- `zombie/core/NetTimedAction.java:36`: `public KahluaTable action;`
+- `zombie/core/NetTimedAction.java:38`: `PZNetKahluaTableImpl actionArgs;`
+- `zombie/core/NetTimedAction.java:42`: `public void set(IsoPlayer player, KahluaTable action) {`
+- `zombie/core/NetTimedAction.java:46`: `this.actionArgs = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/core/NetTimedAction.java:52`: `o = PZNetKahluaNull.instance;`
+- `zombie/core/NetTimedAction.java:56`: `this.isUsingTimeout = LuaManager.caller.protectedCallBoolean(LuaManager.thread, action.rawget("isUsingTimeout"), action);`
+- `zombie/core/NetTimedAction.java:78`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, this.action.rawget("getDuration"), this.action);`
+- `zombie/core/NetTimedAction.java:93`: `LuaReturn adjustResult = LuaManager.caller.protectedCall(LuaManager.thread, this.action.rawget("adjustMaxTime"), this.action, Float.valueOf(initialValue));`
+- `zombie/core/NetTimedAction.java:105`: `if (functionObject != null && !(result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, this.action)).isSuccess()) {`
+- `zombie/core/NetTimedAction.java:114`: `if (functionObject != null && !(result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, this.action)).isSuccess()) {`
+- `zombie/core/NetTimedAction.java:136`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.action.rawget("complete"), this.action);`
+- `zombie/core/NetTimedAction.java:150`: `this.actionArgs = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/core/NetTimedAction.java:152`: `Object classObject = LuaManager.get(this.type);`
+- `zombie/core/NetTimedAction.java:153`: `Object functionObject = LuaManager.getFunctionObject(this.type + ".new");`
+- `zombie/core/NetTimedAction.java:158`: `KahluaTableIterator it = this.actionArgs.iterator();`
+- `zombie/core/NetTimedAction.java:162`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, arguments);`
+- `zombie/core/NetTimedAction.java:167`: `this.action = (KahluaTable)result.getFirst();`
+- `zombie/core/NetTimedAction.java:190`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this.action, event, parameter);`
+- `zombie/core/opengl/RenderThread.java:15`: `import zombie.Lua.LuaManager;`
+- `zombie/core/opengl/RenderThread.java:241`: `if (!waitForRenderState || LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/core/raknet/RakNetPeerInterface.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/raknet/RakNetPeerInterface.java:166`: `LuaEventManager.triggerEvent("OnConnectionStateChanged", string, message);`
+- `zombie/core/raknet/UdpEngine.java:16`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/raknet/UdpEngine.java:228`: `LuaEventManager.triggerEvent("OnConnectionStateChanged", "ClientVersionMismatch", version);`
+- `zombie/core/raknet/UdpEngine.java:375`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_UnknownHost"));`
+- `zombie/core/raknet/UdpEngine.java:387`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_UnknownHost"));`
+- `zombie/core/raknet/VoiceManager.java:17`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/raknet/VoiceManager.java:343`: `public void LuaRegister(Platform platform, KahluaTable environment) {`
+- `zombie/core/raknet/VoiceManager.java:344`: `KahluaTable table = platform.newTable();`
+- `zombie/core/raknet/VoiceManager.java:377`: `KahluaTable recordDevices = callFrame.getPlatform().newTable();`
+- `zombie/core/raknet/VoiceManager.java:382`: `KahluaTable recordDevices = callFrame.getPlatform().newTable();`
+- `zombie/core/skinnedmodel/advancedanimation/AdvancedAnimator.java:15`: `import zombie.Lua.LuaManager;`
+- `zombie/core/skinnedmodel/advancedanimation/AdvancedAnimator.java:131`: `LuaManager.GlobalObject.refreshAnimSets(true);`
+- `zombie/core/skinnedmodel/advancedanimation/AdvancedAnimator.java:136`: `LuaManager.GlobalObject.reloadActionGroups();`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:32`: `Object object = LuaManager.env.rawget("DefaultClothing");`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:33`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:36`: `KahluaTable defaults = (KahluaTable)object;`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:43`: `private void initClothing(KahluaTable defaults, Clothing clothing, String key) {`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:45`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:48`: `KahluaTable table = (KahluaTable)object;`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:54`: `private void tableToArrayList(KahluaTable table, String key, ArrayList<String> list) {`
+- `zombie/core/skinnedmodel/population/DefaultClothing.java:55`: `KahluaTableImpl table2 = (KahluaTableImpl)table.rawget(key);`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:60`: `if (adef.bodyModelSkelNoHead != null && ((IsoObject)((Object)corpse)).getModData() != null && ((KahluaTableImpl)((IsoObject)((Object)corpse)).getModData()).rawgetBool("headless")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:76`: `if (adef.bodyModelFleece != null && ((KahluaTableImpl)corpse2.getModData()).rawgetBool("shouldBeBodyFleece")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:79`: `if (!StringUtils.isNullOrEmpty(adef.textureSkinned) && ((KahluaTableImpl)corpse2.getModData()).rawgetBool("skinned")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:82`: `if (adef.bodyModelHeadless != null && corpse2.getModData() != null && ((KahluaTableImpl)corpse2.getModData()).rawgetBool("headless")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:91`: `if (animal.adef.bodyModelSkelNoHead != null && animal.getModData() != null && ((KahluaTableImpl)animal.getModData()).rawgetBool("headless")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:98`: `if (!StringUtils.isNullOrEmpty(AnimalDefinitions.getDef((String)this.owner.getAnimalType()).textureSkinned) && ((KahluaTableImpl)animal.getModData()).rawgetBool("skinned")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:101`: `if (animal.adef.bodyModelHeadless != null && animal.getModData() != null && ((KahluaTableImpl)animal.getModData()).rawgetBool("headless")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:110`: `if (((KahluaTableImpl)animal.getModData()).rawgetBool("shouldBeBodyFleece") && animal.adef.bodyModelFleece != null) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:128`: `if (!StringUtils.isNullOrEmpty(adef.textureSkinned) && ((KahluaTableImpl)corpse.getModData()).rawgetBool("skinned")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:131`: `if (!StringUtils.isNullOrEmpty(adef.bodyModelHeadlessStr) && ((KahluaTableImpl)corpse.getModData()).rawgetBool("headless")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:134`: `if (!StringUtils.isNullOrEmpty(adef.bodyModelFleeceStr) && ((KahluaTableImpl)corpse.getModData()).rawgetBool("shouldBeBodyFleece")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:140`: `if (!StringUtils.isNullOrEmpty(animal.adef.textureSkinned) && ((KahluaTableImpl)animal.getModData()).rawgetBool("skinned")) {`
+- `zombie/core/skinnedmodel/visual/AnimalVisual.java:143`: `if (!StringUtils.isNullOrEmpty(animal.adef.bodyModelHeadlessStr) && animal.getModData() != null && ((KahluaTableImpl)animal.getModData()).rawgetBool("headless")) {`
+- `zombie/core/stash/Stash.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/core/stash/Stash.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/stash/Stash.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/core/stash/Stash.java:45`: `public void load(KahluaTableImpl stashDesc) {`
+- `zombie/core/stash/Stash.java:46`: `KahluaTableImpl luaAnnotations;`
+- `zombie/core/stash/Stash.java:47`: `KahluaTable luaContainers;`
+- `zombie/core/stash/Stash.java:79`: `if ((luaContainers = (KahluaTable)stashDesc.rawget("containers")) != null) {`
+- `zombie/core/stash/Stash.java:81`: `KahluaTableIterator it = luaContainers.iterator();`
+- `zombie/core/stash/Stash.java:83`: `KahluaTableImpl contDesc = (KahluaTableImpl)it.getValue();`
+- `zombie/core/stash/Stash.java:95`: `if ("Map".equals(this.type) && (luaAnnotations = (KahluaTableImpl)stashDesc.rawget("annotations")) != null) {`
+- `zombie/core/stash/Stash.java:97`: `KahluaTableIterator it = luaAnnotations.iterator();`
+- `zombie/core/stash/Stash.java:99`: `KahluaTable luaAnnotation = (KahluaTable)it.getValue();`
+- `zombie/core/stash/StashAnnotation.java:6`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/core/stash/StashAnnotation.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/stash/StashAnnotation.java:22`: `public void fromLua(KahluaTable lua) {`
+- `zombie/core/stash/StashAnnotation.java:23`: `KahluaTableImpl luai = (KahluaTableImpl)lua;`
+- `zombie/core/stash/StashSystem.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/core/stash/StashSystem.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/stash/StashSystem.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/core/stash/StashSystem.java:14`: `import zombie.Lua.LuaManager;`
+- `zombie/core/stash/StashSystem.java:75`: `KahluaTable stashTable = (KahluaTable)LuaManager.env.rawget("StashDescriptions");`
+- `zombie/core/stash/StashSystem.java:76`: `KahluaTableIterator it = stashTable.iterator();`
+- `zombie/core/stash/StashSystem.java:78`: `KahluaTableImpl stashDesc = (KahluaTableImpl)it.getValue();`
+- `zombie/core/Transaction.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/Transaction.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/Transaction.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/core/Transaction.java:119`: `LuaEventManager.triggerEvent("OnProcessTransaction", "scrapMoveable", this.playerId.getPlayer(), null, this.sourceId, this.destinationId, null);`
+- `zombie/core/Transaction.java:123`: `LuaEventManager.triggerEvent("OnProcessTransaction", "pickUpMoveable", this.playerId.getPlayer(), null, this.sourceId, this.destinationId, null);`
+- `zombie/core/Transaction.java:126`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/core/Transaction.java:128`: `LuaEventManager.triggerEvent("OnProcessTransaction", "rotateMoveable", this.playerId.getPlayer(), null, this.sourceId, this.destinationId, tbl);`
+- `zombie/core/Transaction.java:164`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/core/Transaction.java:166`: `LuaEventManager.triggerEvent("OnProcessTransaction", "placeMoveable", this.playerId.getPlayer(), item, this.sourceId, this.destinationId, tbl);`
+- `zombie/core/Transaction.java:175`: `LuaEventManager.triggerEvent("OnClothingUpdated", player);`
+- `zombie/core/Transaction.java:178`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/core/Transaction.java:180`: `LuaEventManager.triggerEvent("OnProcessTransaction", "dropOnFloor", this.playerId.getPlayer(), item, this.sourceId, this.destinationId, tbl);`
+- `zombie/core/Transaction.java:239`: `LuaEventManager.triggerEvent("OnClothingUpdated", player);`
+- `zombie/core/znet/CallbackManager.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/znet/CallbackManager.java:18`: `LuaEventManager.triggerEvent("OnAcceptInvite", connectionString);`
+- `zombie/core/znet/ServerBrowser.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/znet/ServerBrowser.java:9`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/znet/ServerBrowser.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/core/znet/ServerBrowser.java:175`: `LuaEventManager.triggerEvent("OnSteamServerResponded", serverIndex);`
+- `zombie/core/znet/ServerBrowser.java:191`: `LuaEventManager.triggerEvent("OnSteamRefreshInternetServers");`
+- `zombie/core/znet/ServerBrowser.java:207`: `LuaEventManager.triggerEvent("OnSteamServerResponded2", host, port, newServer);`
+- `zombie/core/znet/ServerBrowser.java:217`: `LuaEventManager.triggerEvent("OnSteamServerFailedToRespond2", host, port);`
+- `zombie/core/znet/ServerBrowser.java:224`: `KahluaTable rulesTable = LuaManager.platform.newTable();`
+- `zombie/core/znet/ServerBrowser.java:231`: `LuaEventManager.triggerEvent("OnSteamRulesRefreshComplete", host, port, rulesTable);`
+- `zombie/core/znet/SteamFriends.java:9`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/znet/SteamFriends.java:78`: `LuaEventManager.triggerEvent("OnSteamFriendStatusChanged", Long.toString(steamID));`
+- `zombie/core/znet/SteamUtils.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/znet/SteamUtils.java:230`: `LuaEventManager.triggerEvent("OnSteamGameJoin");`
+- `zombie/core/znet/SteamWorkshop.java:18`: `import zombie.Lua.LuaEventManager;`
+- `zombie/core/znet/SteamWorkshop.java:289`: `LuaEventManager.triggerEvent("OnSteamWorkshopItemCreated", SteamUtils.convertSteamIDToString(itemID), bUserNeedsToAcceptWorkshopLegalAgreement);`
+- `zombie/core/znet/SteamWorkshop.java:294`: `LuaEventManager.triggerEvent("OnSteamWorkshopItemNotCreated", result);`
+- `zombie/core/znet/SteamWorkshop.java:299`: `LuaEventManager.triggerEvent("OnSteamWorkshopItemUpdated", bUserNeedsToAcceptWorkshopLegalAgreement);`
+- `zombie/core/znet/SteamWorkshop.java:304`: `LuaEventManager.triggerEvent("OnSteamWorkshopItemNotUpdated", result);`
+- `zombie/core/znet/SteamWorkshopItem.java:24`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/core/znet/SteamWorkshopItem.java:216`: `public boolean getUpdateProgress(KahluaTable table) {`
+- `zombie/debug/debugWindows/LuaPanel.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/debug/debugWindows/LuaPanel.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/debug/debugWindows/LuaPanel.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/debug/debugWindows/LuaPanel.java:28`: `KahluaTableImpl lua = (KahluaTableImpl)LuaManager.env;`
+- `zombie/debug/debugWindows/LuaPanel.java:29`: `KahluaTableIterator it = lua.iterator();`
+- `zombie/debug/StackTraceContainer.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/debug/StackTraceContainer.java:83`: `return LuaManager.insertAnyLuaTraceElements(stackTraceElementsRaw);`
+- `zombie/debug/StackTraceContainer.java:93`: `return LuaManager.insertAnyLuaTraceElements(stackTraceElementsRaw);`
+- `zombie/debug/StackTraceContainer.java:103`: `StackTraceElement[] completeStackTraceElements = LuaManager.insertAnyLuaTraceElements(stackTraceElementsRaw);`
+- `zombie/debug/StackTraceContainer.java:138`: `return !(stackTraceElement.isNativeMethod() || stackTraceElement.getClassName().startsWith("jdk.internal.reflect.") || stackTraceElement.getClassName().startsWith("java.lang.reflect.") || stackTraceElement.getClassName().startsWith("se.krka`
+- `zombie/entity/components/build/BuildLogic.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/entity/components/build/BuildLogic.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/entity/components/build/BuildLogic.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/entity/components/build/BuildLogic.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/entity/components/build/BuildLogic.java:87`: `public KahluaTable getWallCoveringParams() {`
+- `zombie/entity/components/build/BuildLogic.java:97`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/entity/components/build/BuildLogic.java:120`: `KahluaTable paintTable;`
+- `zombie/entity/components/build/BuildLogic.java:122`: `Object object2 = LuaManager.env.rawget("ISPaintMenu");`
+- `zombie/entity/components/build/BuildLogic.java:123`: `if (object2 instanceof KahluaTable && (object = (paintTable = (KahluaTable)object2).rawget("PaintMenuItems")) instanceof KahluaTable) {`
+- `zombie/entity/components/build/BuildLogic.java:124`: `KahluaTable paintItems = (KahluaTable)object;`
+- `zombie/entity/components/build/BuildLogic.java:125`: `KahluaTableIterator iterator2 = paintItems.iterator();`
+- `zombie/entity/components/build/BuildLogic.java:127`: `KahluaTable color;`
+- `zombie/entity/components/build/BuildLogic.java:130`: `KahluaTable value;`
+- `zombie/entity/components/build/BuildLogic.java:132`: `if (!(object4 instanceof KahluaTable) || !((object4 = (value = (KahluaTable)object4).rawget("paint")) instanceof String) || !(type = (String)object4).equalsIgnoreCase(paintType) || !((object4 = value.rawget("color")) instanceof KahluaTable)`
+- `zombie/entity/components/build/BuildLogic.java:199`: `public void startCraftAction(KahluaTableImpl actionTable) {`
+- `zombie/entity/components/build/BuildLogic.java:210`: `this.triggerEvent("onStartCraft", actionTable);`
+- `zombie/entity/components/build/BuildLogic.java:231`: `this.triggerEvent("onStopCraft", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:14`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:15`: `import zombie.Lua.LuaManager;`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:130`: `protected void triggerEvent(String event, Object ... args2) {`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:140`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), handler.function, params);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:143`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), handler.function, args2);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:160`: `this.filterRecipeList(filter, categoryFilter, force, LuaManager.GlobalObject.getSpecificPlayer(0));`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:167`: `player = LuaManager.GlobalObject.getSpecificPlayer(0);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:186`: `this.triggerEvent("onUpdateRecipeList", this.filteredRecipeList);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:539`: `this.triggerEvent("onRecipeChanged", recipe);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:540`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:549`: `this.triggerEvent("onSetRecipeList", this.filteredRecipeList);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:583`: `this.triggerEvent("onUpdateContainers", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:584`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:689`: `public static KahluaTable callLuaObject(String func, Object params) {`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:692`: `Object functionObject = LuaManager.getFunctionObject(func);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:693`: `if (functionObject != null && (luaReturn = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, params)).isSuccess() && !luaReturn.isEmpty() && (obj = luaReturn.getFirst()) instanceof KahluaTable) {`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:694`: `KahluaTable kahluaTable = (KahluaTable)obj;`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:701`: `Object functionObject = LuaManager.getFunctionObject(func);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:703`: `Boolean luaResult = LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObject, params);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:710`: `Object functionObject = LuaManager.getFunctionObject(func);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:712`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, params);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:717`: `Object functionObject = LuaManager.getFunctionObject(func);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:719`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, params, params2);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:724`: `Object functionObject = LuaManager.getFunctionObject(func);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:726`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, params, params2, params3);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:892`: `this.triggerEvent("onManualSelectChanged", this.manualSelectInputs);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:903`: `this.triggerEvent("onShowManualSelectChanged", this.shouldShowManualSelectInputs());`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:913`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:979`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:1102`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/BaseCraftingLogic.java:1113`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:57`: `private KahluaTable manualSelectItemSlot;`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:106`: `this.triggerEvent("onRecipeChanged", recipe);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:107`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:145`: `protected void triggerEvent(String event, Object ... args2) {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:155`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), handler.function, params);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:158`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), handler.function, args2);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:222`: `this.filterRecipeList(filter, categoryFilter, force, LuaManager.GlobalObject.getSpecificPlayer(0));`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:229`: `player = LuaManager.GlobalObject.getSpecificPlayer(0);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:244`: `this.triggerEvent("onUpdateRecipeList", this.filteredRecipeList);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:263`: `public KahluaTable getItemsInProgress() {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:264`: `KahluaTable output = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:271`: `KahluaTable subTable = (KahluaTable)output.rawget(craftRecipeData);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:273`: `subTable = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:291`: `public KahluaTable getOutputItems() {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:292`: `KahluaTable output = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:312`: `this.triggerEvent("onShowManualSelectChanged", this.shouldShowManualSelectInputs());`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:320`: `public KahluaTable getManualSelectItemSlot() {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:324`: `public void setManualSelectInputScriptFilter(InputScript script, KahluaTable itemSlot) {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:333`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:361`: `this.triggerEvent("onResourceSlotContentsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:380`: `this.triggerEvent("onRebuildInputItemNodes", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:387`: `public void doProgressSlotTooltip(KahluaTable itemSlot, ObjectTooltip tooltipUI) {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:410`: `public void doPreviewSlotTooltip(KahluaTable itemSlot, ObjectTooltip tooltipUI) {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:434`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:443`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:454`: `this.triggerEvent("onInputsChanged", new Object[0]);`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:457`: `public KahluaTable getInventoryItemsToTransfer() {`
+- `zombie/entity/components/crafting/CraftLogicUILogic.java:458`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:14`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:89`: `private KahluaTable modData;`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:389`: `Object functionObject = LuaManager.getFunctionObject(this.recipe.getLuaCallString(luaCall), null);`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:409`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this, character);`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:419`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this);`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:433`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this, character);`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:443`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this);`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:1462`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:1484`: `public KahluaTable getModData() {`
+- `zombie/entity/components/crafting/recipe/CraftRecipeData.java:1486`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:10`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:40`: `private KahluaTableImpl craftActionTable;`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:85`: `public void startCraftAction(KahluaTableImpl actionTable) {`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:93`: `this.triggerEvent("onStartCraft", actionTable);`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:109`: `this.triggerEvent("onStopCraft", new Object[0]);`
+- `zombie/entity/components/crafting/recipe/HandcraftLogic.java:129`: `public KahluaTableImpl getCraftActionTable() {`
+- `zombie/erosion/ErosionMain.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/erosion/ErosionMain.java:387`: `LuaEventManager.triggerEvent("OnInitSeasons", this.season);`
+- `zombie/gameStates/AnimationViewerState.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/AnimationViewerState.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/AnimationViewerState.java:43`: `private KahluaTable table;`
+- `zombie/gameStates/AnimationViewerState.java:59`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/AnimationViewerState.java:148`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/AnimationViewerState.java:179`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/AttachmentEditorState.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/AttachmentEditorState.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/AttachmentEditorState.java:53`: `private KahluaTable table;`
+- `zombie/gameStates/AttachmentEditorState.java:60`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/AttachmentEditorState.java:143`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/AttachmentEditorState.java:160`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/ChooseGameInfo.java:17`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/ChooseGameInfo.java:535`: `if (LuaManager.isIndieStoneUrl(url)) {`
+- `zombie/gameStates/ConnectToServerState.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/ConnectToServerState.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/ConnectToServerState.java:121`: `LuaEventManager.triggerEvent("OnConnectionStateChanged", "Connected");`
+- `zombie/gameStates/ConnectToServerState.java:127`: `LuaManager.GlobalObject.createWorld(Core.gameSaveWorld);`
+- `zombie/gameStates/ConnectToServerState.java:178`: `LuaEventManager.triggerEvent("OnConnected");`
+- `zombie/gameStates/ConnectToServerState.java:202`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_DebugNotAllowed"));`
+- `zombie/gameStates/ConnectToServerState.java:250`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_CreateQueryUGCDetailsRequest"));`
+- `zombie/gameStates/ConnectToServerState.java:284`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Required", itemIDstr);`
+- `zombie/gameStates/ConnectToServerState.java:289`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Details", details);`
+- `zombie/gameStates/ConnectToServerState.java:310`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Error", "ItemQueryNotCompleted");`
+- `zombie/gameStates/ConnectToServerState.java:325`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Error", item.id, item.error);`
+- `zombie/gameStates/ConnectToServerState.java:332`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Success");`
+- `zombie/gameStates/ConnectToServerState.java:358`: `LuaEventManager.triggerEvent("OnConnectFailed", errorMessage);`
+- `zombie/gameStates/ConnectToServerState.java:437`: `LuaEventManager.triggerEvent("OnConnectFailed", "WorldDictionary error");`
+- `zombie/gameStates/ConnectToServerState.java:454`: `LuaEventManager.triggerEvent("OnConnectFailed", "ServerWorkshopItemsCancelled");`
+- `zombie/gameStates/ConnectToServerState.java:584`: `LuaEventManager.triggerEvent("OnServerWorkshopItems", "Progress", SteamUtils.convertSteamIDToString(this.id), progress[0], Math.max(progress[1], 1L));`
+- `zombie/gameStates/DebugChunkState.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/DebugChunkState.java:17`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/gameStates/DebugChunkState.java:22`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/DebugChunkState.java:23`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/DebugChunkState.java:119`: `private KahluaTable table;`
+- `zombie/gameStates/DebugChunkState.java:170`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/DebugChunkState.java:396`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/DebugChunkState.java:446`: `LuaEventManager.getEvents(this.eventList, this.eventMap);`
+- `zombie/gameStates/DebugChunkState.java:447`: `LuaEventManager.setEvents(new ArrayList<Event>(), new HashMap<String, Event>());`
+- `zombie/gameStates/DebugChunkState.java:457`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/DebugChunkState.java:458`: `LuaEventManager.setEvents(this.eventList, this.eventMap);`
+- `zombie/gameStates/DebugChunkState.java:916`: `KahluaTable table = sq.getModData();`
+- `zombie/gameStates/DebugChunkState.java:918`: `KahluaTableIterator it = table.iterator();`
+- `zombie/gameStates/DebugChunkState.java:921`: `if (!(it.getValue() instanceof KahluaTable)) continue;`
+- `zombie/gameStates/DebugChunkState.java:922`: `KahluaTableIterator it2 = ((KahluaTable)it.getValue()).iterator();`
+- `zombie/gameStates/DebugGlobalObjectState.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/DebugGlobalObjectState.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/DebugGlobalObjectState.java:47`: `private KahluaTable table;`
+- `zombie/gameStates/DebugGlobalObjectState.java:62`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/DebugGlobalObjectState.java:175`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/DebugGlobalObjectState.java:218`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/GameLoadingState.java:17`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/GameLoadingState.java:18`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/GameLoadingState.java:139`: `LuaManager.releaseAllVideoTextures();`
+- `zombie/gameStates/GameLoadingState.java:155`: `LuaManager.LoadDirBase("server");`
+- `zombie/gameStates/GameLoadingState.java:156`: `LuaManager.finishChecksum();`
+- `zombie/gameStates/GameLoadingState.java:173`: `LuaEventManager.RunQueuedEvents();`
+- `zombie/gameStates/GameLoadingState.java:182`: `LuaManager.GlobalObject.deleteSave("clienttest" + GameClient.instance.id);`
+- `zombie/gameStates/GameLoadingState.java:183`: `LuaManager.GlobalObject.createWorld("clienttest" + GameClient.instance.id);`
+- `zombie/gameStates/GameLoadingState.java:234`: `LuaEventManager.triggerEvent("OnPreMapLoad");`
+- `zombie/gameStates/GameLoadingState.java:268`: `LuaManager.thread.debugOwnerThread = Thread.currentThread();`
+- `zombie/gameStates/GameLoadingState.java:269`: `LuaManager.debugthread.debugOwnerThread = Thread.currentThread();`
+- `zombie/gameStates/GameLoadingState.java:278`: `LuaManager.thread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/gameStates/GameLoadingState.java:279`: `LuaManager.debugthread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/gameStates/GameLoadingState.java:321`: `DebugType.General.println("triggerEvent OnGameTimeLoaded");`
+- `zombie/gameStates/GameLoadingState.java:322`: `LuaEventManager.triggerEvent("OnGameTimeLoaded");`
+- `zombie/gameStates/GameLoadingState.java:431`: `LuaEventManager.triggerEvent("OnCreatePlayer", 0, IsoPlayer.players[0]);`
+- `zombie/gameStates/GameLoadingState.java:459`: `SandboxOptions options = LuaManager.GlobalObject.getSandboxOptions();`
+- `zombie/gameStates/GameLoadingState.java:801`: `LuaManager.thread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/gameStates/GameLoadingState.java:802`: `LuaManager.debugthread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/gameStates/GameLoadingState.java:803`: `LuaEventManager.Reset();`
+- `zombie/gameStates/GameLoadingState.java:804`: `LuaManager.call("ISGameLoadingUI_OnGameLoadingUI", "");`
+- `zombie/gameStates/IngameState.java:29`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/IngameState.java:31`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/IngameState.java:799`: `LuaManager.call("SadisticMusicDirectorTick", null);`
+- `zombie/gameStates/IngameState.java:833`: `LuaEventManager.triggerEvent("OnGameStart");`
+- `zombie/gameStates/IngameState.java:834`: `LuaEventManager.triggerEvent("OnLoad");`
+- `zombie/gameStates/IngameState.java:1009`: `LuaEventManager.Reset();`
+- `zombie/gameStates/IngameState.java:1040`: `LuaManager.init();`
+- `zombie/gameStates/IngameState.java:1107`: `LuaManager.LoadDirBase();`
+- `zombie/gameStates/IngameState.java:1114`: `LuaEventManager.triggerEvent("OnGameBoot");`
+- `zombie/gameStates/IngameState.java:1201`: `LuaEventManager.triggerEvent("OnPostRender");`
+- `zombie/gameStates/IngameState.java:1255`: `LuaEventManager.triggerEvent("OnSleepingTick", BoxedStaticValues.toDouble(i), BoxedStaticValues.toDouble(hours));`
+- `zombie/gameStates/IngameState.java:1331`: `LuaEventManager.triggerEvent("OnTickEvenPaused", BoxedStaticValues.toDouble(this.numberTicks));`
+- `zombie/gameStates/IngameState.java:1360`: `LuaEventManager.triggerEvent("OnPostSave");`
+- `zombie/gameStates/IngameState.java:1578`: `LuaEventManager.triggerEvent("OnPostSave");`
+- `zombie/gameStates/IngameState.java:1632`: `LuaEventManager.triggerEvent("OnTick", BoxedStaticValues.toDouble(this.numberTicks));`
+- `zombie/gameStates/MainScreenState.java:40`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/MainScreenState.java:41`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/MainScreenState.java:380`: `LuaEventManager.triggerEvent("OnMainMenuEnter");`
+- `zombie/gameStates/MainScreenState.java:644`: `LuaEventManager.triggerEvent("OnFETick", BoxedStaticValues.toDouble(0.0));`
+- `zombie/gameStates/MainScreenState.java:725`: `if (LuaManager.GlobalObject.isSystemWindows()) {`
+- `zombie/gameStates/SeamEditorState.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/SeamEditorState.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/SeamEditorState.java:35`: `private KahluaTable table;`
+- `zombie/gameStates/SeamEditorState.java:45`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/SeamEditorState.java:132`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/SeamEditorState.java:149`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/ServerDisconnectState.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/ServerDisconnectState.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/ServerDisconnectState.java:36`: `LuaEventManager.ResetCallbacks();`
+- `zombie/gameStates/ServerDisconnectState.java:37`: `LuaManager.call("ISServerDisconnectUI_OnServerDisconnectUI", GameWindow.kickReason);`
+- `zombie/gameStates/SpriteModelEditorState.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/SpriteModelEditorState.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/SpriteModelEditorState.java:44`: `private KahluaTable table;`
+- `zombie/gameStates/SpriteModelEditorState.java:57`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/SpriteModelEditorState.java:145`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/SpriteModelEditorState.java:162`: `public void setTable(KahluaTable table) {`
+- `zombie/gameStates/TermsOfServiceState.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/gameStates/TermsOfServiceState.java:21`: `LuaEventManager.triggerEvent("OnGameStateEnter", this);`
+- `zombie/gameStates/TileGeometryState.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gameStates/TileGeometryState.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/gameStates/TileGeometryState.java:37`: `private KahluaTable table;`
+- `zombie/gameStates/TileGeometryState.java:57`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/gameStates/TileGeometryState.java:144`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/gameStates/TileGeometryState.java:161`: `public void setTable(KahluaTable table) {`
+- `zombie/GameTime.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/GameTime.java:23`: `import zombie.Lua.LuaEventManager;`
+- `zombie/GameTime.java:24`: `import zombie.Lua.LuaManager;`
+- `zombie/GameTime.java:115`: `private KahluaTable table;`
+- `zombie/GameTime.java:530`: `LuaEventManager.triggerEvent("EveryDays");`
+- `zombie/GameTime.java:544`: `LuaEventManager.triggerEvent("EveryDays");`
+- `zombie/GameTime.java:558`: `LuaEventManager.triggerEvent("EveryHours");`
+- `zombie/GameTime.java:579`: `LuaEventManager.triggerEvent("EveryTenMinutes");`
+- `zombie/GameTime.java:584`: `LuaEventManager.triggerEvent("EveryOneMinute");`
+- `zombie/GameTime.java:1088`: `this.table = LuaManager.platform.newTable();`
+- `zombie/GameTime.java:1118`: `this.table = LuaManager.platform.newTable();`
+- `zombie/GameTime.java:1164`: `public KahluaTable getModData() {`
+- `zombie/GameTime.java:1166`: `this.table = LuaManager.platform.newTable();`
+- `zombie/GameTime.java:1180`: `KahluaTable modData = GameTime.getInstance().getModData();`
+- `zombie/GameWindow.java:42`: `import zombie.Lua.LuaEventManager;`
+- `zombie/GameWindow.java:43`: `import zombie.Lua.LuaManager;`
+- `zombie/GameWindow.java:363`: `LuaEventManager.triggerEvent("OnJoypadActivate", ((JoypadManager.Joypad)joypad).getID());`
+- `zombie/GameWindow.java:366`: `LuaEventManager.triggerEvent("OnJoypadActivateUI", ((JoypadManager.Joypad)joypad).getID());`
+- `zombie/GameWindow.java:387`: `LuaEventManager.triggerEvent("OnTickEvenPaused", BoxedStaticValues.toDouble(0.0));`
+- `zombie/GameWindow.java:699`: `LuaEventManager.triggerEvent("OnGameBoot");`
+- `zombie/GameWindow.java:759`: `LuaEventManager.RunQueuedEvents();`
+- `zombie/GameWindow.java:762`: `LuaEventManager.RunQueuedEvents();`
+- `zombie/GameWindow.java:769`: `LuaManager.thread.step = true;`
+- `zombie/GameWindow.java:770`: `LuaManager.thread.stepInto = true;`
+- `zombie/GameWindow.java:803`: `LuaEventManager.triggerEvent("OnRenderTick");`
+- `zombie/GameWindow.java:835`: `LuaEventManager.triggerEvent("OnPostSave");`
+- `zombie/GameWindow.java:843`: `LuaEventManager.triggerEvent("OnPostSave");`
+- `zombie/GameWindow.java:1013`: `LuaManager.init();`
+- `zombie/GameWindow.java:1016`: `LuaManager.LoadDirBase();`
+- `zombie/GameWindow.java:1018`: `LuaEventManager.triggerEvent("OnLoadSoundBanks");`
+- `zombie/GameWindow.java:1044`: `LuaEventManager.triggerEvent("OnSave");`
+- `zombie/GameWindow.java:1078`: `LuaEventManager.triggerEvent("OnSave");`
+- `zombie/gizmo/Gizmo.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/gizmo/Gizmo.java:40`: `KahluaTable table;`
+- `zombie/gizmo/Gizmo.java:95`: `public void setTable(KahluaTable table) {`
+- `zombie/gizmo/Gizmo.java:99`: `public KahluaTable getTable() {`
+- `zombie/gizmo/RotateGizmo.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/gizmo/RotateGizmo.java:191`: `LuaManager.caller.pcall(UIManager.getDefaultThread(), this.getTable().rawget("onRotateGizmo"), this.getTable(), rot);`
+- `zombie/gizmo/TranslateGizmo.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/gizmo/TranslateGizmo.java:204`: `LuaManager.caller.pcall(UIManager.getDefaultThread(), this.getTable().rawget("onTranslateGizmo"), this.getTable(), delta);`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:27`: `private static KahluaTable tempTable;`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:54`: `KahluaTable tbl = null;`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:56`: `tbl = LuaManager.platform.newTable();`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:74`: `tempTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:102`: `tempTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:129`: `public static void sendClientCommand(IsoPlayer player, String systemName, String command, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:135`: `private static void writeClientCommand(IsoPlayer player, String systemName, String command, KahluaTable args2, ByteBufferWriter b) {`
+- `zombie/globalObjects/CGlobalObjectNetwork.java:143`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/globalObjects/CGlobalObjects.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/CGlobalObjects.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/CGlobalObjects.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/globalObjects/CGlobalObjects.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/CGlobalObjects.java:26`: `protected static final HashMap<String, KahluaTable> initialState = new HashMap();`
+- `zombie/globalObjects/CGlobalObjects.java:38`: `KahluaTable tbl = initialState.get(name);`
+- `zombie/globalObjects/CGlobalObjects.java:40`: `KahluaTableIterator iterator2 = tbl.iterator();`
+- `zombie/globalObjects/CGlobalObjects.java:45`: `KahluaTable objectsTable = Type.tryCastTo(value, KahluaTable.class);`
+- `zombie/globalObjects/CGlobalObjects.java:48`: `KahluaTable objTable = Type.tryCastTo(objectsTable.rawget(i), KahluaTable.class);`
+- `zombie/globalObjects/CGlobalObjects.java:56`: `KahluaTableIterator it = objTable.iterator();`
+- `zombie/globalObjects/CGlobalObjects.java:102`: `LuaEventManager.triggerEvent("OnCGlobalObjectSystemInit");`
+- `zombie/globalObjects/CGlobalObjects.java:110`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/globalObjects/CGlobalObjects.java:116`: `public static boolean receiveServerCommand(String systemName, String command, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectSystem.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/CGlobalObjectSystem.java:7`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/CGlobalObjectSystem.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/CGlobalObjectSystem.java:29`: `public void sendCommand(String command, IsoPlayer player, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectSystem.java:33`: `public void receiveServerCommand(String command, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectSystem.java:38`: `LuaManager.caller.pcallvoid(LuaManager.thread, function, this.modData, command, args2);`
+- `zombie/globalObjects/CGlobalObjectSystem.java:41`: `public void receiveNewLuaObjectAt(int x, int y, int z, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectSystem.java:46`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, BoxedStaticValues.toDouble(x), BoxedStaticValues.toDouble(y), BoxedStaticValues.toDouble(z));`
+- `zombie/globalObjects/CGlobalObjectSystem.java:51`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/globalObjects/CGlobalObjectSystem.java:62`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, BoxedStaticValues.toDouble(x), BoxedStaticValues.toDouble(y), BoxedStaticValues.toDouble(z));`
+- `zombie/globalObjects/CGlobalObjectSystem.java:65`: `public void receiveUpdateLuaObjectAt(int x, int y, int z, KahluaTable args2) {`
+- `zombie/globalObjects/CGlobalObjectSystem.java:70`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/globalObjects/CGlobalObjectSystem.java:78`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, globalObject.getModData());`
+- `zombie/globalObjects/GlobalObject.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/GlobalObject.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/GlobalObject.java:20`: `protected final KahluaTable modData;`
+- `zombie/globalObjects/GlobalObject.java:27`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/globalObjects/GlobalObject.java:70`: `KahluaTable modData = obj.getModData();`
+- `zombie/globalObjects/GlobalObject.java:77`: `public KahluaTable getModData() {`
+- `zombie/globalObjects/GlobalObject.java:96`: `if ((functionObj2 = LuaManager.getFunctionObject(GameClient.client ? "CFarmingSystem.destroyPlant" : "SFarmingSystem.destroyPlant")) != null) {`
+- `zombie/globalObjects/GlobalObject.java:97`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj2, this.getSquare());`
+- `zombie/globalObjects/GlobalObject.java:99`: `} else if ("campfire".equals(this.system.getName()) && (functionObj = LuaManager.getFunctionObject("SCampfireSystem.putOut")) != null) {`
+- `zombie/globalObjects/GlobalObject.java:100`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this.getSquare());`
+- `zombie/globalObjects/GlobalObjectSystem.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/GlobalObjectSystem.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/GlobalObjectSystem.java:18`: `protected final KahluaTable modData;`
+- `zombie/globalObjects/GlobalObjectSystem.java:27`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/globalObjects/GlobalObjectSystem.java:34`: `public final KahluaTable getModData() {`
+- `zombie/globalObjects/SGlobalObject.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/SGlobalObject.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/SGlobalObject.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/SGlobalObject.java:18`: `private static KahluaTable tempTable;`
+- `zombie/globalObjects/SGlobalObject.java:35`: `tempTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObject.java:38`: `KahluaTableIterator iterator2 = this.modData.iterator();`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:70`: `private static void writeServerCommand(String systemName, String command, KahluaTable args2, ByteBufferWriter b) {`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:77`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:90`: `public static void sendServerCommand(String systemName, String command, KahluaTable args2) {`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:140`: `KahluaTable tbl = null;`
+- `zombie/globalObjects/SGlobalObjectNetwork.java:142`: `tbl = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObjects.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/SGlobalObjects.java:9`: `import zombie.Lua.LuaEventManager;`
+- `zombie/globalObjects/SGlobalObjects.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/SGlobalObjects.java:98`: `LuaEventManager.triggerEvent("OnSGlobalObjectSystemInit");`
+- `zombie/globalObjects/SGlobalObjects.java:121`: `KahluaTable tbl = system.getInitialStateForClient();`
+- `zombie/globalObjects/SGlobalObjects.java:123`: `tbl = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObjects.java:125`: `KahluaTable objectsTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObjects.java:129`: `KahluaTable objTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObjects.java:143`: `public static boolean receiveClientCommand(String systemName, String command, IsoPlayer playerObj, KahluaTable args2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/globalObjects/SGlobalObjectSystem.java:16`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/globalObjects/SGlobalObjectSystem.java:17`: `import zombie.Lua.LuaManager;`
+- `zombie/globalObjects/SGlobalObjectSystem.java:36`: `private static KahluaTable tempTable;`
+- `zombie/globalObjects/SGlobalObjectSystem.java:51`: `public void setModDataKeys(KahluaTable keys2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:56`: `KahluaTableIterator iterator2 = keys2.iterator();`
+- `zombie/globalObjects/SGlobalObjectSystem.java:67`: `public void setObjectModDataKeys(KahluaTable keys2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:72`: `KahluaTableIterator iterator2 = keys2.iterator();`
+- `zombie/globalObjects/SGlobalObjectSystem.java:83`: `public void setObjectSyncKeys(KahluaTable keys2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:88`: `KahluaTableIterator iterator2 = keys2.iterator();`
+- `zombie/globalObjects/SGlobalObjectSystem.java:112`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, dwx, dwy);`
+- `zombie/globalObjects/SGlobalObjectSystem.java:115`: `public void sendCommand(String command, KahluaTable args2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:119`: `public void receiveClientCommand(String command, IsoPlayer playerObj, KahluaTable args2) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:124`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, command, playerObj, args2);`
+- `zombie/globalObjects/SGlobalObjectSystem.java:161`: `public KahluaTable getInitialStateForClient() {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:166`: `Object[] result = LuaManager.caller.pcall(LuaManager.thread, function, (Object)this.modData);`
+- `zombie/globalObjects/SGlobalObjectSystem.java:167`: `if (result != null && result[0].equals(Boolean.TRUE) && result[1] instanceof KahluaTable) {`
+- `zombie/globalObjects/SGlobalObjectSystem.java:168`: `return (KahluaTable)result[1];`
+- `zombie/globalObjects/SGlobalObjectSystem.java:182`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, isoObject);`
+- `zombie/globalObjects/SGlobalObjectSystem.java:194`: `LuaManager.caller.pcall(LuaManager.thread, function, this.modData, isoObject);`
+- `zombie/globalObjects/SGlobalObjectSystem.java:218`: `tempTable = LuaManager.platform.newTable();`
+- `zombie/globalObjects/SGlobalObjectSystem.java:221`: `KahluaTableIterator iterator2 = this.modData.iterator();`
+- `zombie/input/GameKeyboard.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/input/GameKeyboard.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/input/GameKeyboard.java:46`: `if (noEventsWhileLoading || bDoingTextEntry || LuaManager.thread == UIManager.defaultthread && UIManager.onKeyRelease(n)) continue;`
+- `zombie/input/GameKeyboard.java:50`: `if (LuaManager.thread == UIManager.defaultthread && doLuaKeyPressed) {`
+- `zombie/input/GameKeyboard.java:51`: `LuaEventManager.triggerEvent("OnKeyPressed", n);`
+- `zombie/input/GameKeyboard.java:53`: `if (LuaManager.thread == UIManager.defaultthread) {`
+- `zombie/input/GameKeyboard.java:54`: `LuaEventManager.triggerEvent("OnCustomUIKey", n);`
+- `zombie/input/GameKeyboard.java:55`: `LuaEventManager.triggerEvent("OnCustomUIKeyReleased", n);`
+- `zombie/input/GameKeyboard.java:59`: `if (noEventsWhileLoading || bDoingTextEntry || LuaManager.thread == UIManager.defaultthread && UIManager.onKeyRepeat(n)) continue;`
+- `zombie/input/GameKeyboard.java:60`: `if (LuaManager.thread == UIManager.defaultthread && doLuaKeyPressed) {`
+- `zombie/input/GameKeyboard.java:61`: `LuaEventManager.triggerEvent("OnKeyKeepPressed", n);`
+- `zombie/input/GameKeyboard.java:64`: `if (!down[n] || lastDown[n] || noEventsWhileLoading || bDoingTextEntry || eatKey[n] || LuaManager.thread == UIManager.defaultthread && UIManager.onKeyPress(n) || eatKey[n]) continue;`
+- `zombie/input/GameKeyboard.java:65`: `if (LuaManager.thread == UIManager.defaultthread && doLuaKeyPressed) {`
+- `zombie/input/GameKeyboard.java:66`: `LuaEventManager.triggerEvent("OnKeyStartPressed", n);`
+- `zombie/input/GameKeyboard.java:68`: `if (LuaManager.thread != UIManager.defaultthread) continue;`
+- `zombie/input/GameKeyboard.java:69`: `LuaEventManager.triggerEvent("OnCustomUIKeyPressed", n);`
+- `zombie/input/JoypadManager.java:20`: `import zombie.Lua.LuaEventManager;`
+- `zombie/input/JoypadManager.java:610`: `LuaEventManager.triggerEvent("OnJoypadBeforeReactivate", BoxedStaticValues.toDouble(joypad.getID()));`
+- `zombie/input/JoypadManager.java:612`: `LuaEventManager.triggerEvent("OnJoypadReactivate", BoxedStaticValues.toDouble(joypad.getID()));`
+- `zombie/input/JoypadManager.java:620`: `LuaEventManager.triggerEvent("OnJoypadBeforeDeactivate", BoxedStaticValues.toDouble(joypad.getID()));`
+- `zombie/input/JoypadManager.java:622`: `LuaEventManager.triggerEvent("OnJoypadDeactivate", BoxedStaticValues.toDouble(joypad.getID()));`
+- `zombie/input/JoypadManager.java:659`: `LuaEventManager.triggerEvent("OnJoypadDebugRenderUIOptionSet", debugDrawUI, debugDrawNavigation);`
+- `zombie/input/JoypadManager.java:660`: `LuaEventManager.triggerEvent("OnJoypadRenderUI");`
+- `zombie/inventory/InventoryItem.java:17`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/inventory/InventoryItem.java:18`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/inventory/InventoryItem.java:21`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/InventoryItem.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/InventoryItem.java:191`: `private KahluaTable table;`
+- `zombie/inventory/InventoryItem.java:422`: `public KahluaTable getModData() {`
+- `zombie/inventory/InventoryItem.java:424`: `this.table = LuaManager.platform.newTable();`
+- `zombie/inventory/InventoryItem.java:688`: `KahluaTable t = item.getModData();`
+- `zombie/inventory/InventoryItem.java:689`: `KahluaTable t2 = item.getModData();`
+- `zombie/inventory/InventoryItem.java:702`: `KahluaTableIterator it = t.iterator();`
+- `zombie/inventory/InventoryItem.java:889`: `if (Core.debug && DebugOptions.instance.tooltipInfo.getValue() || LuaManager.GlobalObject.isAdmin()) {`
+- `zombie/inventory/InventoryItem.java:1233`: `if (LuaManager.GlobalObject.ZombRandFloat(0.0f, 1.0f) >= RainManager.getRainIntensity()) {`
+- `zombie/inventory/InventoryItem.java:1292`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/inventory/InventoryItem.java:1808`: `this.table = LuaManager.platform.newTable();`
+- `zombie/inventory/InventoryItem.java:2713`: `public void CopyModData(KahluaTable defaultModData) {`
+- `zombie/inventory/InventoryItem.java:2717`: `public void copyModData(KahluaTable modData) {`
+- `zombie/inventory/InventoryItem.java:2724`: `LuaManager.copyTable(this.getModData(), modData);`
+- `zombie/inventory/InventoryItem.java:2984`: `KahluaTableIterator it = other.getModData().iterator();`
+- `zombie/inventory/InventoryItem.java:4011`: `if (this.getLuaCreate() != null && (functionObject = LuaManager.getFunctionObject(this.getLuaCreate())) != null) {`
+- `zombie/inventory/InventoryItem.java:4012`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, this);`
+- `zombie/inventory/InventoryItem.java:4648`: `Object functionObj = LuaManager.getFunctionObject(this.getOnBreak());`
+- `zombie/inventory/InventoryItem.java:4655`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this, user);`
+- `zombie/inventory/InventoryItem.java:4811`: `Object functionObj = LuaManager.getFunctionObject("copyClothingItem");`
+- `zombie/inventory/InventoryItem.java:4813`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, otherItem, this);`
+- `zombie/inventory/InventoryItem.java:5048`: `LuaManager.GlobalObject.sendAddItemToContainer(this.getContainer(), this);`
+- `zombie/inventory/InventoryItem.java:5198`: `return LuaManager.GlobalObject.getZomboidRadio().getRecordedMedia().hasListenedToAll(player, this.getMediaData());`
+- `zombie/inventory/InventoryItem.java:5211`: `return LuaManager.GlobalObject.getZomboidRadio().getRecordedMedia().hasListenedToAll(player, this.getMediaData());`
+- `zombie/inventory/InventoryItem.java:5225`: `InventoryItem newItem = LuaManager.GlobalObject.instanceItem(this.getReplaceOnExtinguish());`
+- `zombie/inventory/ItemContainer.java:18`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/ItemContainer.java:293`: `if (functionName != null && (functionObj = LuaManager.getFunctionObject(functionName)) != null && (accept = LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObj, this, item)) != Boolean.TRUE) {`
+- `zombie/inventory/ItemContainer.java:3613`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, (Object)this.functionObj, item) == Boolean.TRUE;`
+- `zombie/inventory/ItemContainer.java:3640`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, this.functionObj, o1, o2);`
+- `zombie/inventory/ItemContainer.java:3665`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.functionObj, item, this.arg) == Boolean.TRUE;`
+- `zombie/inventory/ItemContainer.java:3685`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, this.functionObj, o1, o2, this.arg);`
+- `zombie/inventory/ItemContainer.java:3739`: `return item.hasTag(this.itemTag) && LuaManager.caller.protectedCallBoolean(LuaManager.thread, (Object)this.functionObj, item) == Boolean.TRUE;`
+- `zombie/inventory/ItemContainer.java:3761`: `return item.hasTag(this.itemTag) && LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.functionObj, item, this.arg) == Boolean.TRUE;`
+- `zombie/inventory/ItemContainer.java:3781`: `return ItemContainer.compareType(this.type, item) && LuaManager.caller.protectedCallBoolean(LuaManager.thread, (Object)this.functionObj, item) == Boolean.TRUE;`
+- `zombie/inventory/ItemContainer.java:3803`: `return ItemContainer.compareType(this.type, item) && LuaManager.caller.protectedCallBoolean(LuaManager.thread, this.functionObj, item, this.arg) == Boolean.TRUE;`
+- `zombie/inventory/ItemPickerJava.java:16`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/inventory/ItemPickerJava.java:17`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/inventory/ItemPickerJava.java:18`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/inventory/ItemPickerJava.java:19`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/ItemPickerJava.java:20`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/ItemPickerJava.java:151`: `KahluaTableImpl noContainerFillRooms = (KahluaTableImpl)LuaManager.env.rawget("NoContainerFillRooms");`
+- `zombie/inventory/ItemPickerJava.java:156`: `KahluaTableImpl weaponUpgrades = (KahluaTableImpl)LuaManager.env.rawget("WeaponUpgrades");`
+- `zombie/inventory/ItemPickerJava.java:163`: `KahluaTableImpl upgrades = (KahluaTableImpl)objectObjectEntry.getValue();`
+- `zombie/inventory/ItemPickerJava.java:176`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.env.rawget("SuburbsDistributions");`
+- `zombie/inventory/ItemPickerJava.java:179`: `KahluaTableImpl containers = (KahluaTableImpl)objectObjectEntry.getValue();`
+- `zombie/inventory/ItemPickerJava.java:269`: `KahluaTableImpl con = null;`
+- `zombie/inventory/ItemPickerJava.java:271`: `con = (KahluaTableImpl)containerSet.getValue();`
+- `zombie/inventory/ItemPickerJava.java:289`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.env.rawget("VehicleDistributions");`
+- `zombie/inventory/ItemPickerJava.java:290`: `if (table == null || !(table.rawget(1) instanceof KahluaTableImpl)) {`
+- `zombie/inventory/ItemPickerJava.java:293`: `table = (KahluaTableImpl)table.rawget(1);`
+- `zombie/inventory/ItemPickerJava.java:297`: `if (!(entry.getKey() instanceof String) || !((object = entry.getValue()) instanceof KahluaTableImpl)) continue;`
+- `zombie/inventory/ItemPickerJava.java:298`: `KahluaTableImpl tableEntry = (KahluaTableImpl)object;`
+- `zombie/inventory/ItemPickerJava.java:301`: `if (object2 instanceof KahluaTableImpl) {`
+- `zombie/inventory/ItemPickerJava.java:302`: `KahluaTableImpl normal = (KahluaTableImpl)object2;`
+- `zombie/inventory/ItemPickerJava.java:307`: `((ItemPickerRoom)room).containers.put(containerName, ItemPickerJava.ExtractContainersFromLua((KahluaTableImpl)containerSet.getValue()));`
+- `zombie/inventory/ItemPickerJava.java:311`: `if ((room = tableEntry.rawget("Specific")) instanceof KahluaTableImpl) {`
+- `zombie/inventory/ItemPickerJava.java:312`: `KahluaTableImpl specific = (KahluaTableImpl)room;`
+- `zombie/inventory/ItemPickerJava.java:314`: `KahluaTableImpl table3 = (KahluaTableImpl)specific.rawget(i);`
+- `zombie/inventory/ItemPickerJava.java:322`: `room2.containers.put(containerName, ItemPickerJava.ExtractContainersFromLua((KahluaTableImpl)containerSet.getValue()));`
+- `zombie/inventory/ItemPickerJava.java:335`: `Object object = LuaManager.env.rawget("ProceduralDistributions");`
+- `zombie/inventory/ItemPickerJava.java:336`: `if (!(object instanceof KahluaTableImpl)) {`
+- `zombie/inventory/ItemPickerJava.java:339`: `KahluaTableImpl t1 = (KahluaTableImpl)object;`
+- `zombie/inventory/ItemPickerJava.java:341`: `if (!(iterator2 instanceof KahluaTableImpl)) {`
+- `zombie/inventory/ItemPickerJava.java:344`: `KahluaTableImpl t2 = (KahluaTableImpl)((Object)iterator2);`
+- `zombie/inventory/ItemPickerJava.java:347`: `KahluaTableImpl t3 = (KahluaTableImpl)entry.getValue();`
+- `zombie/inventory/ItemPickerJava.java:353`: `private static ItemPickerContainer ExtractContainersFromLua(KahluaTableImpl con) {`
+- `zombie/inventory/ItemPickerJava.java:404`: `c.junk = ItemPickerJava.ExtractContainersFromLua((KahluaTableImpl)con.rawget("junk"));`
+- `zombie/inventory/ItemPickerJava.java:407`: `c.bags = ItemPickerJava.ExtractContainersFromLua((KahluaTableImpl)con.rawget("bags"));`
+- `zombie/inventory/ItemPickerJava.java:413`: `KahluaTableImpl itemListT = (KahluaTableImpl)con.delegate.get("items");`
+- `zombie/inventory/ItemPickerJava.java:418`: `String name = Type.tryCastTo(itemListT.delegate.get(KahluaUtil.toDouble(i + 1)), String.class);`
+- `zombie/inventory/ItemPickerJava.java:419`: `Double chance = Type.tryCastTo(itemListT.delegate.get(KahluaUtil.toDouble(i + 2)), Double.class);`
+- `zombie/inventory/ItemPickerJava.java:441`: `private static ArrayList<ProceduralItem> ExtractProcList(KahluaTableImpl table) {`
+- `zombie/inventory/ItemPickerJava.java:443`: `KahluaTableImpl procList = (KahluaTableImpl)table.rawget("procList");`
+- `zombie/inventory/ItemPickerJava.java:444`: `KahluaTableIterator it = procList.iterator();`
+- `zombie/inventory/ItemPickerJava.java:446`: `KahluaTableImpl entry = (KahluaTableImpl)it.getValue();`
+- `zombie/inventory/ItemPickerJava.java:602`: `LuaEventManager.triggerEvent("OnFillContainer", "Zombie Bag", item.getType(), containerDist.bags);`
+- `zombie/inventory/ItemPickerJava.java:607`: `LuaEventManager.triggerEvent("OnFillContainer", "Zombie Bag", item.getType(), inventoryContainer.getItemContainer());`
+- `zombie/inventory/ItemPickerJava.java:621`: `LuaEventManager.triggerEvent("OnFillContainer", "Zombie", containerType, container);`
+- `zombie/inventory/ItemPickerJava.java:644`: `LuaEventManager.triggerEvent("OnFillContainer", roomName, container.getType(), container);`
+- `zombie/inventory/ItemPickerJava.java:650`: `LuaEventManager.triggerEvent("OnFillContainer", roomName, container.getType(), container);`
+- `zombie/inventory/ItemPickerJava.java:658`: `LuaEventManager.triggerEvent("OnFillContainer", room.getName(), container.getType(), container);`
+- `zombie/inventory/ItemPickerJava.java:1029`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", spawnItem.getType(), containerDist.bags);`
+- `zombie/inventory/ItemPickerJava.java:1040`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", spawnItem.getType(), inventoryContainer.getItemContainer());`
+- `zombie/inventory/ItemPickerJava.java:1243`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", spawnItem.getType(), containerDist.bags);`
+- `zombie/inventory/ItemPickerJava.java:1253`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", spawnItem.getType(), inventoryContainer.getItemContainer());`
+- `zombie/inventory/ItemPickerJava.java:1477`: `LuaManager.GlobalObject.sendItemsInContainer(obj, obj.getContainer());`
+- `zombie/inventory/ItemPickerJava.java:1874`: `ArrayList<Zone> zones = LuaManager.GlobalObject.getZones(square.x, square.y, 0);`
+- `zombie/inventory/ItemPickerJava.java:1968`: `if (!StringUtils.isNullOrEmpty(((Food)spawnItem).getOnCooked()) && (functionObj = LuaManager.getFunctionObject(((Food)spawnItem).getOnCooked())) != null) {`
+- `zombie/inventory/ItemPickerJava.java:1969`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, spawnItem);`
+- `zombie/inventory/ItemSpawner.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/ItemSpawner.java:52`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", item.getType(), inventoryContainer.getItemContainer());`
+- `zombie/inventory/ItemSpawner.java:89`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", item.getType(), inventoryContainer.getItemContainer());`
+- `zombie/inventory/RecipeManager.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/RecipeManager.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/RecipeManager.java:109`: `Object functionObject = LuaManager.getFunctionObject(functionName);`
+- `zombie/inventory/RecipeManager.java:140`: `LuaEventManager.triggerEvent("OnDynamicMovableRecipe", moveable.getWorldSprite(), recipe, item, chr);`
+- `zombie/inventory/types/Clothing.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/types/Clothing.java:138`: `LuaEventManager.triggerEvent("OnClothingUpdated", c);`
+- `zombie/inventory/types/Clothing.java:143`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/inventory/types/DrainableComboItem.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/types/DrainableComboItem.java:207`: `LuaManager.caller.protectedCall(LuaManager.thread, LuaManager.env.rawget(this.getOnCooked()), this);`
+- `zombie/inventory/types/Food.java:12`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/inventory/types/Food.java:15`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/types/Food.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/types/Food.java:426`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, ((KahluaTableImpl)LuaManager.env.rawget(split[0])).rawget(split[1]), this);`
+- `zombie/inventory/types/Food.java:428`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, LuaManager.env.rawget(this.getOnCooked()), this);`
+- `zombie/inventory/types/Food.java:622`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/inventory/types/Food.java:715`: `LuaEventManager.triggerEvent("OnContainerUpdate", this);`
+- `zombie/inventory/types/Food.java:2173`: `LuaManager.updateOverlaySprite(parent);`
+- `zombie/inventory/types/Food.java:2176`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/inventory/types/Literature.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/inventory/types/Literature.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/types/Literature.java:111`: `KahluaTable modData = this.getModData();`
+- `zombie/inventory/types/Literature.java:493`: `KahluaTable modData = this.getModData();`
+- `zombie/inventory/types/Literature.java:566`: `if (!LuaManager.caller.protectedCallBoolean(LuaManager.thread, LuaManager.getFunctionObject("doesSeasonRecipeExist"), recipe).booleanValue()) continue;`
+- `zombie/inventory/types/Literature.java:579`: `if (!LuaManager.caller.protectedCallBoolean(LuaManager.thread, LuaManager.getFunctionObject("doesMiscRecipeExist"), recipe).booleanValue()) continue;`
+- `zombie/inventory/types/Literature.java:589`: `if (!LuaManager.caller.protectedCallBoolean(LuaManager.thread, LuaManager.getFunctionObject("doesMiscRecipeExist"), recipe).booleanValue() || !chr.getKnownRecipes().contains(recipe)) continue;`
+- `zombie/inventory/types/Radio.java:9`: `import zombie.Lua.LuaEventManager;`
+- `zombie/inventory/types/Radio.java:86`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, -1, -1, -1, line, this);`
+- `zombie/inventory/types/Radio.java:99`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, -1, -1, -1, msg, this);`
+- `zombie/inventory/types/WeaponPart.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/inventory/types/WeaponPart.java:245`: `Object functionObject = LuaManager.getFunctionObject(this.canAttachCallback, null);`
+- `zombie/inventory/types/WeaponPart.java:247`: `Boolean aBoolean = LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObject, character, weapon, this);`
+- `zombie/inventory/types/WeaponPart.java:261`: `Object functionObject = LuaManager.getFunctionObject(this.canDetachCallback, null);`
+- `zombie/inventory/types/WeaponPart.java:263`: `Boolean aBoolean = LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObject, character, weapon, this);`
+- `zombie/inventory/types/WeaponPart.java:277`: `Object functionObject = LuaManager.getFunctionObject(this.onAttachCallback, null);`
+- `zombie/inventory/types/WeaponPart.java:279`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, character, weapon, this);`
+- `zombie/inventory/types/WeaponPart.java:291`: `Object functionObject = LuaManager.getFunctionObject(this.onDetachCallback, null);`
+- `zombie/inventory/types/WeaponPart.java:293`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObject, character, weapon, this);`
+- `zombie/iso/areas/SafeHouse.java:12`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/areas/SafeHouse.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/areas/SafeHouse.java:14`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/areas/SafeHouse.java:16`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/areas/SafeHouse.java:85`: `LuaEventManager.triggerEvent("OnSafehousesChanged");`
+- `zombie/iso/areas/SafeHouse.java:302`: `LuaEventManager.triggerEvent("OnSafehousesChanged");`
+- `zombie/iso/areas/SafeHouse.java:376`: `KahluaTableIterator it = GameClient.instance.getServerSpawnRegions().iterator();`
+- `zombie/iso/areas/SafeHouse.java:378`: `KahluaTable spawnRegion = (KahluaTable)it.getValue();`
+- `zombie/iso/areas/SafeHouse.java:379`: `KahluaTableIterator mapIt = ((KahluaTableImpl)spawnRegion.rawget("points")).iterator();`
+- `zombie/iso/areas/SafeHouse.java:381`: `KahluaTable spawnPoint = (KahluaTable)mapIt.getValue();`
+- `zombie/iso/areas/SafeHouse.java:382`: `KahluaTableIterator pointIt = spawnPoint.iterator();`
+- `zombie/iso/areas/SafeHouse.java:385`: `KahluaTable point = (KahluaTable)pointIt.getValue();`
+- `zombie/iso/areas/SafeHouse.java:629`: `KahluaTable spawnRegions = SpawnPoints.instance.getSpawnRegions();`
+- `zombie/iso/areas/SafeHouse.java:632`: `KahluaTableIterator it = spawnRegions.iterator();`
+- `zombie/iso/areas/SafeHouse.java:635`: `KahluaTable spawnRegion = (KahluaTable)it.getValue();`
+- `zombie/iso/BentFences.java:10`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/BentFences.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/BentFences.java:12`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/BentFences.java:54`: `private ArrayList<String> tableToTiles(KahluaTableImpl tiles, ArrayList<String> result) {`
+- `zombie/iso/BentFences.java:58`: `KahluaTableIterator it = tiles.iterator();`
+- `zombie/iso/BentFences.java:65`: `private ArrayList<String> tableToTiles(KahluaTable table, String key) {`
+- `zombie/iso/BentFences.java:67`: `return this.tableToTiles((KahluaTableImpl)table.rawget(key), tiles);`
+- `zombie/iso/BentFences.java:70`: `public void addFenceTiles(int version, KahluaTableImpl tiles) {`
+- `zombie/iso/BentFences.java:71`: `KahluaTableIterator it = tiles.iterator();`
+- `zombie/iso/BentFences.java:73`: `KahluaTableImpl value = (KahluaTableImpl)it.getValue();`
+- `zombie/iso/BentFences.java:81`: `KahluaTableImpl stageTable = (KahluaTableImpl)value.rawget("stages");`
+- `zombie/iso/BentFences.java:82`: `KahluaTableImpl collapsedTable = (KahluaTableImpl)value.rawget("collapsed");`
+- `zombie/iso/BentFences.java:83`: `KahluaTableImpl debrisTable = (KahluaTableImpl)value.rawget("debris");`
+- `zombie/iso/BentFences.java:85`: `KahluaTableIterator stageit = stageTable.iterator();`
+- `zombie/iso/BentFences.java:87`: `KahluaTableImpl nextStage = (KahluaTableImpl)stageit.getValue();`
+- `zombie/iso/BentFences.java:88`: `entry.stages.put(nextStage.rawgetInt("stage"), this.tableToTiles((KahluaTable)nextStage, "tiles"));`
+- `zombie/iso/BentFences.java:91`: `PZArrayUtil.addAll(entry.collapsed, this.tableToTiles((KahluaTable)value, "collapsed"));`
+- `zombie/iso/BentFences.java:96`: `PZArrayUtil.addAll(entry.debris, this.tableToTiles((KahluaTable)value, "debris"));`
+- `zombie/iso/BrokenFences.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/BrokenFences.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/BrokenFences.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/BrokenFences.java:44`: `private ArrayList<String> tableToTiles(KahluaTableImpl tiles) {`
+- `zombie/iso/BrokenFences.java:49`: `KahluaTableIterator it = tiles.iterator();`
+- `zombie/iso/BrokenFences.java:59`: `private ArrayList<String> tableToTiles(KahluaTable table, String key) {`
+- `zombie/iso/BrokenFences.java:60`: `return this.tableToTiles((KahluaTableImpl)table.rawget(key));`
+- `zombie/iso/BrokenFences.java:63`: `public void addBrokenTiles(KahluaTableImpl tiles) {`
+- `zombie/iso/BrokenFences.java:64`: `KahluaTableIterator it = tiles.iterator();`
+- `zombie/iso/BrokenFences.java:68`: `KahluaTableImpl value = (KahluaTableImpl)it.getValue();`
+- `zombie/iso/BrokenFences.java:84`: `public void addDebrisTiles(KahluaTableImpl tiles) {`
+- `zombie/iso/BrokenFences.java:85`: `KahluaTableIterator it = tiles.iterator();`
+- `zombie/iso/BrokenFences.java:89`: `KahluaTableImpl value = (KahluaTableImpl)it.getValue();`
+- `zombie/iso/BuildingDef.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/BuildingDef.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/BuildingDef.java:42`: `public KahluaTable table;`
+- `zombie/iso/BuildingDef.java:73`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/BuildingDef.java:102`: `public KahluaTable getTable() {`
+- `zombie/iso/CellLoader.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/CellLoader.java:473`: `LuaEventManager.triggerEvent("OnPostMapLoad", cell, wx, wy);`
+- `zombie/iso/ContainerOverlays.java:10`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/ContainerOverlays.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/ContainerOverlays.java:30`: `private void parseContainerOverlayMapV0(KahluaTableImpl overlayMapTable) {`
+- `zombie/iso/ContainerOverlays.java:36`: `KahluaTableImpl entries = (KahluaTableImpl)overlaySet.getValue();`
+- `zombie/iso/ContainerOverlays.java:39`: `KahluaTableImpl tiles = (KahluaTableImpl)entrySet.getValue();`
+- `zombie/iso/ContainerOverlays.java:57`: `private void parseContainerOverlayMapV1(KahluaTableImpl overlaysTable) {`
+- `zombie/iso/ContainerOverlays.java:58`: `KahluaTableIterator overlaysIter = overlaysTable.iterator();`
+- `zombie/iso/ContainerOverlays.java:64`: `KahluaTableImpl overlayTable = (KahluaTableImpl)overlaysIter.getValue();`
+- `zombie/iso/ContainerOverlays.java:65`: `KahluaTableIterator roomIter = overlayTable.iterator();`
+- `zombie/iso/ContainerOverlays.java:67`: `KahluaTableImpl roomTable = (KahluaTableImpl)roomIter.getValue();`
+- `zombie/iso/ContainerOverlays.java:69`: `KahluaTableImpl tileTable = (KahluaTableImpl)roomTable.rawget("tiles");`
+- `zombie/iso/ContainerOverlays.java:108`: `public void addOverlays(KahluaTableImpl overlayMap) {`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:13`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:21`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:3257`: `LuaEventManager.triggerEvent("RenderOpaqueObjectsInWorld", playerIndex, buildX, buildY, buildZ, square);`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:4064`: `KahluaTable buildingObject = IsoCell.getInstance().getDrag(playerIndex);`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:4085`: `buildX = ((KahluaTableImpl)buildingObject).rawgetInt("xJoypad");`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:4086`: `buildY = ((KahluaTableImpl)buildingObject).rawgetInt("yJoypad");`
+- `zombie/iso/fboRenderChunk/FBORenderCell.java:4093`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, args2);`
+- `zombie/iso/FishSchoolManager.java:19`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/FishSchoolManager.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/FishSchoolManager.java:220`: `KahluaTable tbl = (KahluaTable)LuaManager.getTableObject("Fishing.NoFishZones");`
+- `zombie/iso/FishSchoolManager.java:223`: `KahluaTable zoneTbl = (KahluaTable)tbl.rawget(i);`
+- `zombie/iso/IsoButcherHook.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/IsoButcherHook.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoButcherHook.java:38`: `private KahluaTableImpl luaHook;`
+- `zombie/iso/IsoButcherHook.java:69`: `Object functionObj = LuaManager.getFunctionObject("ISButcherHookUI.onStopBleedingAnimal");`
+- `zombie/iso/IsoButcherHook.java:71`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, this.luaHook);`
+- `zombie/iso/IsoButcherHook.java:78`: `public void startRemovingBlood(KahluaTableImpl luaHook) {`
+- `zombie/iso/IsoButcherHook.java:80`: `this.bloodAtStart = ((KahluaTableImpl)this.getAnimal().getModData()).rawgetFloat("BloodQty");`
+- `zombie/iso/IsoButcherHook.java:104`: `this.currentBlood = ((KahluaTableImpl)this.getAnimal().getModData()).rawgetFloat("BloodQty");`
+- `zombie/iso/IsoButcherHook.java:248`: `Object functionObj = LuaManager.getFunctionObject("ISButcherHookUI.onReattachAnimal");`
+- `zombie/iso/IsoButcherHook.java:250`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, this, animal);`
+- `zombie/iso/IsoButcherHook.java:254`: `public void setLuaHook(KahluaTableImpl luaHook) {`
+- `zombie/iso/IsoButcherHook.java:297`: `Object functionObj = LuaManager.getFunctionObject("ISButcherHookUI.onHookReceivedNetUpdate");`
+- `zombie/iso/IsoButcherHook.java:299`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, this.luaHook);`
+- `zombie/iso/IsoCell.java:32`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoCell.java:38`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoCell.java:40`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoCell.java:239`: `final KahluaTable[] drag = new KahluaTable[4];`
+- `zombie/iso/IsoCell.java:850`: `LuaEventManager.triggerEvent("OnPostFloorLayerDraw", zza);`
+- `zombie/iso/IsoCell.java:2191`: `public void setDrag(KahluaTable item, int player) {`
+- `zombie/iso/IsoCell.java:2193`: `LuaEventManager.triggerEvent("SetDragItem", item, player);`
+- `zombie/iso/IsoCell.java:2198`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this.drag[player]);`
+- `zombie/iso/IsoCell.java:2203`: `public KahluaTable getDrag(int player) {`
+- `zombie/iso/IsoCell.java:2232`: `LuaEventManager.triggerEvent("OnDoTileBuilding2", this.drag[player], bRender, buildX, buildY, buildZ, square);`
+- `zombie/iso/IsoCell.java:2235`: `LuaEventManager.triggerEvent("OnDoTileBuilding3", this.drag[player], bRender, PZMath.fastfloor(IsoPlayer.players[player].getX()), PZMath.fastfloor(IsoPlayer.players[player].getY()), PZMath.fastfloor(IsoCamera.getCameraCharacterZ()));`
+- `zombie/iso/IsoCell.java:2664`: `LuaEventManager.clear();`
+- `zombie/iso/IsoCell.java:2794`: `public KahluaTable getLuaObjectList() {`
+- `zombie/iso/IsoCell.java:2795`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoCell.java:2796`: `LuaManager.env.rawset("Objects", (Object)table);`
+- `zombie/iso/IsoCell.java:3659`: `LuaEventManager.triggerEvent("OnSeeNewRoom", room);`
+- `zombie/iso/IsoCell.java:3960`: `LuaEventManager.triggerEvent("OnEnterVehicle", chr);`
+- `zombie/iso/IsoChunk.java:40`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoChunk.java:3052`: `LuaEventManager.triggerEvent("ReuseGridsquare", sq);`
+- `zombie/iso/IsoChunk.java:3453`: `LuaEventManager.triggerEvent("LoadGridsquare", square);`
+- `zombie/iso/IsoChunk.java:3563`: `LuaEventManager.triggerEvent("LoadChunk", this);`
+- `zombie/iso/IsoChunk.java:4888`: `LuaEventManager.triggerEvent("OnFillContainer", "Container", item.getType(), inventoryContainer.getItemContainer());`
+- `zombie/iso/IsoGridSquare.java:27`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoGridSquare.java:31`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoGridSquare.java:32`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoGridSquare.java:365`: `private KahluaTable table;`
+- `zombie/iso/IsoGridSquare.java:2042`: `public KahluaTable getLuaMovingObjectList() {`
+- `zombie/iso/IsoGridSquare.java:2043`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoGridSquare.java:2044`: `LuaManager.env.rawset("Objects", (Object)table);`
+- `zombie/iso/IsoGridSquare.java:2099`: `public KahluaTable getLuaTileObjectList() {`
+- `zombie/iso/IsoGridSquare.java:2100`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoGridSquare.java:2101`: `LuaManager.env.rawset("Objects", (Object)table);`
+- `zombie/iso/IsoGridSquare.java:2559`: `LuaEventManager.triggerEvent("OnContainerUpdate", this);`
+- `zombie/iso/IsoGridSquare.java:2782`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoGridSquare.java:4297`: `public IsoThumpable AddStairs(boolean north, int level, String sprite, String pillarSprite, KahluaTable table) {`
+- `zombie/iso/IsoGridSquare.java:5040`: `LuaEventManager.triggerEvent("OnObjectAboutToBeRemoved", obj);`
+- `zombie/iso/IsoGridSquare.java:5069`: `LuaEventManager.triggerEvent("OnTileRemoved", obj);`
+- `zombie/iso/IsoGridSquare.java:5472`: `LuaEventManager.triggerEvent("OnGridBurnt", this);`
+- `zombie/iso/IsoGridSquare.java:8247`: `public KahluaTable getModData() {`
+- `zombie/iso/IsoGridSquare.java:8249`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoLuaMover.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoLuaMover.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoLuaMover.java:23`: `public KahluaTable luaMoverTable;`
+- `zombie/iso/IsoLuaMover.java:25`: `public IsoLuaMover(KahluaTable table) {`
+- `zombie/iso/IsoLuaMover.java:52`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaMoverTable.rawget("update"), this.luaMoverTable);`
+- `zombie/iso/IsoLuaMover.java:67`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaMoverTable.rawget("postrender"), this.luaMoverTable, col, bDoAttached);`
+- `zombie/iso/IsoMarkers.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoMarkers.java:91`: `public IsoMarker addIsoMarker(KahluaTable textureTable, IsoGridSquare gs, float r, float g, float b, float alpha) {`
+- `zombie/iso/IsoMarkers.java:182`: `public void init(KahluaTable textureTable, int x, int y, int z, IsoGridSquare gs) {`
+- `zombie/iso/IsoMetaCell.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoMetaCell.java:81`: `LuaEventManager.triggerEvent("OnTriggerNPCEvent", tr.type, tr.data, tr.def);`
+- `zombie/iso/IsoMetaCell.java:83`: `LuaEventManager.triggerEvent("OnMultiTriggerNPCEvent", tr.type, tr.data, tr.def);`
+- `zombie/iso/IsoMetaGrid.java:30`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoMetaGrid.java:511`: `public Zone registerGeometryZone(String name, String type, int z, String geometry, KahluaTable pointsTable, KahluaTable properties) {`
+- `zombie/iso/IsoMetaGrid.java:728`: `public Zone registerVehiclesZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoMetaGrid.java:747`: `public Zone registerWorldGenZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoMetaGrid.java:789`: `public Zone registerAnimalZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoMetaGrid.java:818`: `public Zone registerMannequinZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoMetaGrid.java:836`: `public void registerRoomTone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoMovingObject.java:19`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoMovingObject.java:20`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoMovingObject.java:283`: `LuaEventManager.triggerEvent("OnCharacterCollide", this, obj);`
+- `zombie/iso/IsoMovingObject.java:285`: `LuaEventManager.triggerEvent("OnObjectCollide", this, obj);`
+- `zombie/iso/IsoMovingObject.java:661`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoObject.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoObject.java:24`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoObject.java:25`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoObject.java:253`: `public KahluaTable table;`
+- `zombie/iso/IsoObject.java:1112`: `public KahluaTable getModData() {`
+- `zombie/iso/IsoObject.java:1114`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoObject.java:1119`: `public void setModData(KahluaTable newDatas) {`
+- `zombie/iso/IsoObject.java:1333`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/IsoObject.java:1741`: `public KahluaTable getTable() {`
+- `zombie/iso/IsoObject.java:1745`: `public void setTable(KahluaTable table) {`
+- `zombie/iso/IsoObject.java:2310`: `LuaEventManager.triggerEvent("DoSpecialTooltip", tooltipUI, square);`
+- `zombie/iso/IsoObject.java:2611`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/IsoObject.java:2677`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(oldAvail));`
+- `zombie/iso/IsoObject.java:2707`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/IsoObject.java:2781`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(sourceAvail));`
+- `zombie/iso/IsoObject.java:2808`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(sourceAvail));`
+- `zombie/iso/IsoObject.java:2848`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/IsoObject.java:4283`: `public void sendObjectChange(IsoObjectChange change, KahluaTable tbl) {`
+- `zombie/iso/IsoObject.java:4303`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/IsoObject.java:4402`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/IsoObject.java:5549`: `if (!StringUtils.isNullOrEmpty(((Food)itemNew).getOnCooked()) && (functionObj = LuaManager.getFunctionObject(((Food)itemNew).getOnCooked())) != null) {`
+- `zombie/iso/IsoObject.java:5550`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, itemNew);`
+- `zombie/iso/IsoObject.java:5670`: `KahluaTable luaObject = this.getModData();`
+- `zombie/iso/IsoWorld.java:33`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/IsoWorld.java:40`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/IsoWorld.java:41`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/IsoWorld.java:504`: `public Zone registerVehiclesZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoWorld.java:508`: `public Zone registerMannequinZone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoWorld.java:512`: `public void registerRoomTone(String name, String type, int x, int y, int z, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoWorld.java:516`: `public void registerSpawnOrigin(int x, int y, int width, int height, KahluaTable properties) {`
+- `zombie/iso/IsoWorld.java:1605`: `LuaManager.GlobalObject.createWorld(Core.gameSaveWorld);`
+- `zombie/iso/IsoWorld.java:1694`: `LuaEventManager.triggerEvent("OnPreDistributionMerge");`
+- `zombie/iso/IsoWorld.java:1695`: `LuaEventManager.triggerEvent("OnDistributionMerge");`
+- `zombie/iso/IsoWorld.java:1696`: `LuaEventManager.triggerEvent("OnPostDistributionMerge");`
+- `zombie/iso/IsoWorld.java:1700`: `DebugType.General.println("triggerEvent OnInitWorld");`
+- `zombie/iso/IsoWorld.java:1701`: `LuaEventManager.triggerEvent("OnInitWorld");`
+- `zombie/iso/IsoWorld.java:1774`: `DebugType.General.println("triggerEvent OnLoadedTileDefinitions");`
+- `zombie/iso/IsoWorld.java:1775`: `LuaEventManager.triggerEvent("OnLoadedTileDefinitions", spriteManager);`
+- `zombie/iso/IsoWorld.java:1847`: `LuaEventManager.triggerEvent("OnLoadMapZones");`
+- `zombie/iso/IsoWorld.java:1860`: `DebugType.General.println("triggerEvent OnLoadedMapZones");`
+- `zombie/iso/IsoWorld.java:1861`: `LuaEventManager.triggerEvent("OnLoadedMapZones");`
+- `zombie/iso/IsoWorld.java:1932`: `KahluaTable selectedDebugScenario2 = (KahluaTable)LuaManager.env.rawget("selectedDebugScenario");`
+- `zombie/iso/IsoWorld.java:1934`: `KahluaTable loc = (KahluaTable)selectedDebugScenario2.rawget("startLoc");`
+- `zombie/iso/IsoWorld.java:2004`: `LuaManager.thread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/iso/IsoWorld.java:2005`: `LuaManager.debugthread.debugOwnerThread = GameWindow.gameThread;`
+- `zombie/iso/IsoWorld.java:2025`: `LuaManager.thread.debugOwnerThread = GameLoadingState.loader;`
+- `zombie/iso/IsoWorld.java:2026`: `LuaManager.debugthread.debugOwnerThread = GameLoadingState.loader;`
+- `zombie/iso/IsoWorld.java:2045`: `LuaEventManager.triggerEvent("OnNewGame", playerObj, sq);`
+- `zombie/iso/IsoWorld.java:2136`: `LuaEventManager.triggerEvent("OnNewGame", player, sq);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:16`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:18`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:19`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:129`: `public static void fetch(KahluaTable fetch, IsoObject v, double player, boolean doSquare) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:130`: `KahluaTable fluidcontainer;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:131`: `KahluaTable clickedAnimals;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:139`: `KahluaTable worldObjectContextMenu = (KahluaTable)LuaManager.env.rawget("ISWorldObjectContextMenu");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:140`: `KahluaTable fetchSquares = (KahluaTable)worldObjectContextMenu.rawget("fetchSquares");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:152`: `KahluaTable storeWater = (KahluaTable)fetch.rawget("storeWater");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:357`: `KahluaTable groundType = ISWorldObjectContextMenuLogic.getDirtGravelSand(v.getSquare());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:426`: `if (v instanceof IsoAnimal && !LuaHelpers.tableContainsValue(clickedAnimals = (KahluaTable)fetch.rawget("clickedAnimals"), v)) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:440`: `if ((feedingTrough = feedingTrough.getMasterTrough()) != null && feedingTrough.hasComponent(ComponentType.FluidContainer) && !LuaHelpers.tableContainsValue(fluidcontainer = (KahluaTable)fetch.rawget("fluidcontainer"), feedingTrough)) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:443`: `} else if (v.hasComponent(ComponentType.FluidContainer) && !LuaHelpers.tableContainsValue(fluidcontainer = (KahluaTable)fetch.rawget("fluidcontainer"), v)) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:474`: `KahluaTable clickedAnimals2 = (KahluaTable)fetch.rawget("clickedAnimals");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:496`: `private static KahluaTable getAllObjects(KahluaTable worldobjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:497`: `KahluaTable copy = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:500`: `KahluaTableIterator it = worldobjects.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:513`: `private static void getAllObjectOnSquare(IsoGridSquare square, Set<IsoGridSquare> doneSquares, Set<IsoObject> doneObjects, KahluaTable worldobjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:524`: `public static boolean createMenuEntries(KahluaTable fetch, KahluaTable context, double player, KahluaTable worldobjects, int x, int y, boolean test) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:529`: `KahluaTable inventoryPaneContextMenu = (KahluaTable)LuaManager.env.rawget("ISInventoryPaneContextMenu");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:549`: `KahluaTable allObjects = ISWorldObjectContextMenuLogic.getAllObjects(worldobjects);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:550`: `KahluaTable worldobjectsCopy = LuaManager.copyTable(worldobjects);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:572`: `KahluaTable newTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:624`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_PickupBrokenGlass"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPickupBrokenGlass"), brokenGlass, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:646`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_ButcherHook"), butcherHook, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onButcherHook"), playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:672`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Clear_Ashes"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClearAshes"), player, ashes);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:678`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Remove_Ore"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveGroundCoverItemHammerOrPickAxe"), player, ore);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:698`: `KahluaTable groundType = (KahluaTable)fetch.rawget("groundType");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:706`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Climb_Sheet_Rope"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClimbSheetRope"), sheetRopeSquare, false, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:708`: `KahluaTableIterator iterator2 = ((KahluaTable)fetch.rawget("fluidcontainer")).iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:723`: `KahluaTable fluidcontainer = (KahluaTable)fetch.rawget("fluidcontainer");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:724`: `KahluaTable fetchStoreWater = (KahluaTable)fetch.rawget("storeWater");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:774`: `contextWrapper.addOption(Translator.getText("ContextMenu_ViewSafehouse"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onViewSafeHouse"), safehouse, playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:777`: `KahluaTable nope = contextWrapper.addOption(Translator.getText("ContextMenu_NoSafehousePermissionObjects"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:785`: `KahluaTable option = contextWrapper.addOption(Translator.getText("ContextMenu_SafehouseClaim"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeSafeHouse"), clickedSquare, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:796`: `KahluaTable clickedAnimals = (KahluaTable)fetch.rawget("clickedAnimals");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:798`: `LuaEventManager.triggerEvent("OnClickedAnimalForContext", player, context, clickedAnimals, test);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:805`: `contextWrapper.addOption(Translator.getText("ContextMenu_WarClaim"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClaimWar"), safehouse.getOnlineID(), playerObj.getUsername());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:830`: `KahluaTable rakeOption = contextWrapper.addOption(Translator.getText("ContextMenu_Rake"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:836`: `rakeMenu.addGetUpOption(Translator.getText("ContextMenu_RakeDung"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRakeDung"), rakedung);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:846`: `contextWrapper.addOption(Translator.getText("ContextMenu_SitGround"), player, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onSitOnGround"), new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:852`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Walk_to"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWalkTo"), fetch.rawget("item"), player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:857`: `private static void doDestroyMenu(KahluaTable worldobjects, ItemContainer playerInv, ISContextMenuWrapper contextWrapper, IsoPlayer playerObj) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:863`: `KahluaTable option = contextWrapper.addOption(Translator.getText("ContextMenu_Destroy"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onDestroy"), playerObj, sledgehammer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:868`: `private static boolean doClickedPlayerMenu(KahluaTable worldobjects, boolean test, IsoPlayer playerObj, IsoPlayer clickedPlayer, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:869`: `KahluaTable option;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:874`: `option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Medical_Check"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onMedicalCheck"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:886`: `option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Wake_Other", clickedPlayer.getDisplayName()), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWakeOther"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:892`: `contextWrapper.addGetUpOption("Check Stats", worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCheckStats"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:895`: `KahluaTable tradingUiInstance;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:896`: `KahluaTable tradingUi = (KahluaTable)LuaManager.env.rawget("ISTradingUI");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:897`: `KahluaTable kahluaTable = tradingUiInstance = tradingUi != null ? (KahluaTable)tradingUi.rawget("instance") : null;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:899`: `KahluaTable option2 = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Trade", clickedPlayer.getDisguisedDisplayName()), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTrade"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:911`: `private static boolean doBurnBodyMenu(double player, KahluaTable worldobjects, boolean test, ItemContainer playerInv, ISContextMenuWrapper contextWrapper, IsoDeadBody body) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:921`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Burn_Corpse"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onBurnCorpse"), player, body);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:926`: `private static boolean doExtinguishFireMenu(KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper, IsoGridSquare firetile, InventoryItem extinguisher, IsoPlayer playerObj) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:930`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_ExtinguishFire"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveFire"), firetile, extinguisher, playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:939`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_BuryCorpse", corpseCount.intValue()), graves, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onBuryCorpse"), player, playerObj.getPrimaryHandItem());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:951`: `private static boolean doWashClothingOrYourselfMenu(KahluaTable fetch, double player, KahluaTable worldobjects, KahluaTable fetchStoreWater, KahluaTable fluidcontainer, ISContextMenuWrapper contextWrapper, IsoClothingWasher clothingWasher, `
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:952`: `KahluaTableIterator iterator2 = fetchStoreWater.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:964`: `KahluaTable mainOption = contextWrapper.addOption(source2, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:989`: `private static boolean doShovelAndRackMenu(double player, KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper, InventoryItem shovel, InventoryItem rakedung, IsoPlayer playerObj, IsoObject graves) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:990`: `KahluaTable shovelOption = contextWrapper.addOption(Translator.getText("ContextMenu_Shovel"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:998`: `shovelMenu.addGetUpOption(Translator.getText("ContextMenu_RakeDung"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRakeDung"), rakedung);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1004`: `shovelMenu.addGetUpOption(Translator.getText("ContextMenu_DigGraves"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onDigGraves"), player, shovel);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1010`: `shovelMenu.addGetUpOption(Translator.getText("ContextMenu_FillGrave", LuaHelpers.castDouble(graves.getModData().rawget("corpses")).intValue()), graves, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFillGrave"), player, shovel);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1015`: `private static boolean doTrapMenu(double player, KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1019`: `KahluaTable doneSquare = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1020`: `KahluaTableIterator iterator2 = worldobjects.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1028`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_TrapTake", trap.getItem().getName()), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeTrap"), trap, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1034`: `private static boolean doPadLockMenu(KahluaTable fetch, double player, KahluaTable worldobjects, boolean test, ItemContainer playerInv, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1045`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_PutPadlock"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPutPadlock"), player, padlockThump, padlock);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1051`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_PutCombinationPadlock"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPutDigitalPadlock"), player, padlockThump, digitalPadlock);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1058`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_RemovePadlock"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemovePadlock"), player, padlockedThump);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1064`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_RemoveCombinationPadlock"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveDigitalPadlock"), player, digitalPadlockedThump);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1069`: `private static boolean doWaterPipeMenu(double player, KahluaTable worldobjects, boolean test, IsoObject canBeWaterPiped, ISContextMenuWrapper contextWrapper, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1077`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_PlumbItem", name), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPlumbItem"), player, canBeWaterPiped);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1083`: `tooltip.getTable().rawset("description", (Object)Translator.getText("Tooltip_NeedWrench", LuaManager.GlobalObject.getItemName("Base.PipeWrench")));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1089`: `private static boolean doFishingMenu(KahluaTable fetch, KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper, IsoPlayer playerObj, IsoGridSquare clickedSquare, double player, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1152`: `KahluaTable opt = contextWrapper.addOption(Translator.getText("ContextMenu_Fishing"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.openFishWindow"), new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1168`: `KahluaTable bedOption = contextWrapper.getContextFromOption(bed.getTileName());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1186`: `bedSubmenu.addGetUpOption(Translator.getText("ContextMenu_Rest"), bed, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRest"), player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1220`: `private static boolean doThumpableWindowFrameMenu(KahluaTable fetch, KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper, double player, boolean hasRemoveBarricadeTool) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1232`: `KahluaTable windowOption = contextWrapper.addOption(windowOptionTxt, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1240`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_sheet"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheet"), thumpableWindow, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1247`: `KahluaTable climboption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Climb_through"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClimbThroughWindow"), thumpableWindow, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1261`: `Object functionObj = LuaManager.getFunctionObject("ISWorldObjectContextMenu.onThrowCorpseThroughWindow");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1273`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricade"), thumpableWindow, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1285`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetal"), thumpableWindow, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1291`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetalBar"), thumpableWindow, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1297`: `private static boolean doThumpableMenu(IsoThumpable thump, double player, KahluaTable worldobjects, boolean test, boolean invincibleWindow, IsoPlayer playerObj, boolean hasRemoveBarricadeTool, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1304`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricade"), thump, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1310`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetal"), thump, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1316`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetalBar"), thump, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1322`: `private static boolean doTreeMenu(KahluaTable fetch, KahluaTable context, KahluaTable worldobjects, boolean test, IsoPlayer playerObj, ItemContainer playerInv, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1330`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Chop_Tree"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onChopTree"), playerObj, tree);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1336`: `private static boolean doFuelMenu(KahluaTable fetch, KahluaTable context, double player, boolean test, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1346`: `KahluaTable option = contextWrapper.addOption(Translator.getText("ContextMenu_FuelPumpNoPower"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1349`: `KahluaTable option = contextWrapper.addOption(Translator.getText("ContextMenu_FuelPumpEmpty"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1352`: `KahluaTable option = contextWrapper.addOption(Translator.getText("ContextMenu_FuelPumpNoContainer"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1358`: `private static boolean doPlayerMenu(KahluaTable fetch, KahluaTable worldobjects, boolean test, IsoPlayer playerObj, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1365`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Medical_Check"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onMedicalCheck"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1377`: `contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Wake_Other", clickedPlayer.getDisplayName()), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWakeOther"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1383`: `contextWrapper.addGetUpOption("Check Stats", worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCheckStats"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1386`: `KahluaTable ISTradingUI_instance;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1387`: `KahluaTable ISTradingUI = (KahluaTable)LuaManager.env.rawget("ISTradingUI");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1388`: `KahluaTable kahluaTable = ISTradingUI_instance = ISTradingUI != null ? (KahluaTable)ISTradingUI.rawget("instance") : null;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1390`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_Trade", clickedPlayer.getDisplayName()), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTrade"), playerObj, clickedPlayer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1403`: `private static boolean doCarBatteryMenu(KahluaTable fetch, KahluaTable context, KahluaTable worldobjects, boolean test, IsoPlayer playerObj, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1408`: `private static boolean doCleaningMenu(KahluaTable fetch, double player, KahluaTable worldobjects, boolean test, IsoPlayer playerObj, ISContextMenuWrapper contextWrapper) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1415`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_CleanStains"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCleanBlood"), haveBlood, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1424`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText("ContextMenu_CleanGraffiti"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCleanGraffiti"), haveGraffiti, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1432`: `private static boolean doGeneratorMenu(KahluaTable fetch, double player, KahluaTable worldobjects, boolean test, IsoPlayer playerObj, ISContextMenuWrapper contextWrapper, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1441`: `KahluaTable generatorOption = contextWrapper.addOption(Translator.getText("ContextMenu_Generator"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1445`: `KahluaTable option = generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_GeneratorInfo"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onInfoGenerator"), generator, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1454`: `generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_Turn_Off"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onActivateGenerator"), false, generator, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1456`: `option = generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_GeneratorUnplug"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPlugGenerator"), generator, player, false);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1458`: `option = generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_Turn_On"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onActivateGenerator"), true, generator, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1470`: `option = generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_GeneratorPlug"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPlugGenerator"), generator, player, true);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1488`: `option = generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_GeneratorFix"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFixGenerator"), generator, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1503`: `generatorSubmenu.addGetUpOption(Translator.getText("ContextMenu_GeneratorTake"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeGenerator"), generator, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1509`: `private static ISContextMenuWrapper doDoorMenu(KahluaTable fetch, KahluaTable context, KahluaTable worldobjects, boolean test, ISContextMenuWrapper contextWrapper, IsoPlayer playerObj, boolean hasRemoveBarricadeTool) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1512`: `KahluaTable doorOption = contextWrapper.addOption(doorOptionTxt, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1515`: `KahluaTable doorContext = contextWrapper.getContextFromOption(doorOptionTxt);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1522`: `KahluaTable option;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1532`: `doorContextWrapper.addGetUpOption(text, worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseCurtain"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1538`: `KahluaTable addSheetOption = doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_sheet"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheet"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1548`: `KahluaTable opendooroption = doorContextWrapper.addGetUpOption(text, worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseDoor"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1562`: `option = doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Climb_over"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClimbOverFence"), door, null, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1574`: `option = !door.isLockedByKey() ? doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_LockDoor"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onLockDoor"), playerObj.getIndex(), door) : doorContextWrapp`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1592`: `doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricade"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1598`: `doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetal"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1604`: `doorContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetalBar"), door, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1633`: `Object functionObj = LuaManager.getFunctionObject("ISWorldObjectContextMenu.onThrowCorpseOverFence");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1634`: `KahluaTable kahluaTable = contextWrapper.addOption(optionTxt, playerObj, functionObj, new Object[]{hoppable, dir});`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1639`: `private static ISContextMenuWrapper doWindowMenu(KahluaTable fetch, KahluaTable worldObjects, boolean test, ISContextMenuWrapper contextWrapper, IsoWindow window, boolean invincibleWindow, IsoPlayer playerObj, boolean hasRemoveBarricadeTool`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1649`: `KahluaTable windowOption = contextWrapper.addOption(windowOptionTxt, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1653`: `KahluaTable windowContext = contextWrapper.getContextFromOption(windowOptionTxt);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1655`: `KahluaTable opencloseoption;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1671`: `KahluaTable option = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_RemoveBrokenGlass"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveBrokenGlass"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1683`: `KahluaTable addSheetOption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_sheet"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheet"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1691`: `KahluaTable climboption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Climb_through"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClimbThroughWindow"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1709`: `functionObj = LuaManager.getFunctionObject("ISWorldObjectContextMenu.onThrowCorpseThroughWindow");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1718`: `opencloseoption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Close_window"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseWindow"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1731`: `opencloseoption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Open_window"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseWindow"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1739`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Smash_window"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onSmashWindow"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1771`: `KahluaTable option = windowContextWrapper.addGetUpOption(text, worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseCurtain"), curtain, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1782`: `windowContextWrapper.addGetUpOption(text, worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onOpenCloseCurtain"), curtain, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1793`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricade"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1799`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetal"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1805`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetalBar"), window, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1813`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_sheet"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheet"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1821`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_escape_rope_sheet"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheetRope"), windowFrame, playerObj.getIndex(), true);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1826`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Add_escape_rope"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddSheetRope"), windowFrame, playerObj.getIndex(), false);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1833`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Remove_escape_rope"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveSheetRope"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1842`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricade"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1854`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetal"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1860`: `windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Unbarricade"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onUnbarricadeMetalBar"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1868`: `KahluaTable climboption = windowContextWrapper.addGetUpOption(Translator.getText("ContextMenu_Climb_through"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onClimbThroughWindow"), windowFrame, playerObj.getIndex());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1882`: `functionObj = LuaManager.getFunctionObject("ISWorldObjectContextMenu.onThrowCorpseThroughWindow");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1909`: `KahluaTable option = contextWrapper.addGetUpOption(Translator.getText(optionName), tile, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onBarricade"), playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1919`: `private static void doGardeningSubmenu(ISContextMenuWrapper contextWrapper, KahluaTable worldObjects, IsoPlayer playerObj, KahluaTable fetch, boolean test) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1926`: `KahluaTable gardeningOption = contextWrapper.addOption(Translator.getText("ContextMenu_Gardening"), worldObjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1933`: `KahluaTable option = gardeningSubMenu.addGetUpOption(Translator.getText("ContextMenu_ScytheGrass"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onScytheGrass"), scythe);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1937`: `gardeningSubMenu.addGetUpOption(Translator.getText("ContextMenu_RemoveGrass"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveGrass"), canBeRemoved, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1943`: `gardeningSubMenu.addGetUpOption(Translator.getText("ContextMenu_RemoveBush"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemovePlant"), canBeCut, false, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1946`: `gardeningSubMenu.addGetUpOption(Translator.getText("ContextMenu_RemoveWallVine"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemovePlant"), wallVine, true, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:1949`: `KahluaTable option = gardeningSubMenu.addGetUpOption(Translator.getText("ContextMenu_Remove_Stump"), worldObjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveGroundCoverItemPickAxe"), playerNum, stump);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2007`: `private static KahluaTable farmingSystem_getLuaObjectOnSquare(IsoGridSquare square) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2014`: `KahluaTable luaObject = globalObject.getModData();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2015`: `LuaManager.call("CGlobalObject:updateFromIsoObject", luaObject);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2030`: `private static KahluaTable getDirtGravelSand(IsoGridSquare square) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2038`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2043`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2048`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2053`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2095`: `private static void fetchPickupItems(KahluaTable fetch, IsoObject v, PropertyContainer props, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2110`: `KahluaTable groundCoverItems = (KahluaTable)LuaManager.env.rawget("GroundCoverItems");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2136`: `private static void fetchThrowCorpseOver(IsoPlayer playerObj, KahluaTable fetch, String key) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2188`: `KahluaTable tooltip;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2189`: `KahluaTable worldObjectContextMenu = (KahluaTable)LuaManager.env.rawget("ISWorldObjectContextMenu");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2190`: `KahluaTable pool = (KahluaTable)worldObjectContextMenu.rawget("tooltipPool");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2191`: `KahluaTable tooltipsUsed = (KahluaTable)worldObjectContextMenu.rawget("tooltipsUsed");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2193`: `tooltip = (KahluaTable)pool.rawget(pool.size());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2209`: `private static void getSquaresInRadius(float worldX, float worldY, float worldZ, float radius, KahluaTable doneSquares, KahluaTable squares) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2224`: `private static void getWorldObjectsInRadius(int playerNum, int screenX, int screenY, KahluaTable squares, float radius, KahluaTable worldObjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2226`: `KahluaTableIterator iterator2 = squares.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2240`: `private static boolean handleInteraction(int x, int y, boolean test, ISContextMenuWrapper context, KahluaTable worldobjects, IsoPlayer playerObj, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2248`: `KahluaTable squares = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2249`: `KahluaTable doneSquare = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2250`: `KahluaTableIterator iterator2 = worldobjects.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2260`: `KahluaTable worldObjects = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2272`: `KahluaTable squares2 = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2283`: `float worldX = LuaManager.GlobalObject.screenToIsoX(playerNum, x, y, square.getZ());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2284`: `float worldY = LuaManager.GlobalObject.screenToIsoY(playerNum, x, y, square.getZ());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2292`: `KahluaTable itemList = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2295`: `KahluaTable table;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2306`: `if ((table = (KahluaTable)itemList.rawget(itemName)) == null) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2307`: `table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2315`: `KahluaTable items = (KahluaTable)iterator2.getValue();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2335`: `KahluaTable option = context.addGetUpOption(Translator.getText("IGUI_DeviceOptions"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.activateRadio"), obj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2341`: `private static boolean handleGrabWorldItem(KahluaTable fetch, int x, int y, boolean test, ISContextMenuWrapper context, KahluaTable worldobjects, IsoPlayer playerObj, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2355`: `KahluaTable dropCorpseOption = context.addOption(Translator.getText("ContextMenu_Drop_Corpse"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onDropCorpse"), new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2360`: `KahluaTable squares = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2361`: `KahluaTable doneSquare = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2362`: `KahluaTableIterator iterator2 = worldobjects.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2372`: `KahluaTable worldObjects = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2384`: `KahluaTable squares2 = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2395`: `float worldX = LuaManager.GlobalObject.screenToIsoX((int)player, x, y, square.getZ());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2396`: `float worldY = LuaManager.GlobalObject.screenToIsoY((int)player, x, y, square.getZ());`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2405`: `KahluaTable itemList = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2408`: `KahluaTable table;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2422`: `if ((table = (KahluaTable)itemList.rawget(itemName)) == null) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2423`: `table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2428`: `KahluaTable expendedPlacementItems = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2430`: `KahluaTable grabOption = context.addOption(Translator.getText("ContextMenu_Grab"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2435`: `KahluaTable itemsTable;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2436`: `KahluaTable itemOption;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2438`: `KahluaTable items = (KahluaTable)iterator2.getValue();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2455`: `itemsTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2458`: `itemOption.rawset("onHighlight", LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onHighlightMultiple"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2461`: `subMenuItem.addOption(Translator.getText("ContextMenu_Grab_one"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabWItem"), itemOne, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2462`: `subMenuItem.addOption(Translator.getText("ContextMenu_Grab_half"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabHalfWItems"), items, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2463`: `subMenuItem.addOption(Translator.getText("ContextMenu_Grab_all"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabAllWItems"), items, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2470`: `subMenuItem.addOption(Translator.getText("ContextMenu_Grab_one"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabWItem"), itemOne, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2471`: `subMenuItem.addOption(Translator.getText("ContextMenu_Grab_all"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabAllWItems"), items, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2474`: `KahluaTable option = subMenuGrab.addOption(name, worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabAllWItems"), items, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2476`: `itemsTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2479`: `option.rawset("onHighlight", LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onHighlight"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2485`: `KahluaTable extendedPlacementOption = context.addOption(Translator.getText("ContextMenu_ExtendedPlacement"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2488`: `KahluaTable namesSorted = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2502`: `KahluaTable items = (KahluaTable)expendedPlacementItems.rawget(name);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2506`: `KahluaTable subMenuOption = subMenuPlacement.addOption(name, worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2508`: `KahluaTable itemsTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2511`: `subMenuOption.rawset("onHighlight", LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onHighlightMultiple"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2515`: `KahluaTableIterator iterator22 = items.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2519`: `KahluaTable option = subMenu.addOption(name, item, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onExtendedPlacement"), playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2521`: `KahluaTable itemsTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2524`: `option.rawset("onHighlight", LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onHighlight"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2531`: `private static boolean handleGrabCorpseSubmenu(KahluaTable fetch, IsoPlayer playerObj, KahluaTable worldobjects, ISContextMenuWrapper subMenuGrab, boolean test) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2551`: `KahluaTable corpses = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2571`: `KahluaTableIterator iterator2 = corpses.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2582`: `private static void addGrabCorpseSubmenuOption(KahluaTable worldobjects, ISContextMenuWrapper subMenuGrab, IsoDeadBody corpse, double player) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2583`: `KahluaTable opt = subMenuGrab.addGetUpOption(Translator.getText("IGUI_ItemCat_Corpse"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onGrabCorpseItem"), corpse, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2584`: `KahluaTable containerButtonIcons = (KahluaTable)LuaManager.env.rawget("ContainerButtonIcons");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2598`: `private static void prePickupGroundCoverItem(ISContextMenuWrapper context, KahluaTable worldobjects, double player, IsoObject pickupItem) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2600`: `KahluaTable groundCoverItems;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2610`: `if (customName != null && (groundCoverItemName = (String)(groundCoverItems = (KahluaTable)LuaManager.env.rawget("GroundCoverItems")).rawget(customName)) != null && (groundCoverItem = ScriptManager.instance.getItem(groundCoverItemName)) != n`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2617`: `KahluaTable option = context.addGetUpOption(text, worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onPickupGroundCoverItem"), player, pickupItem);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2621`: `private static boolean ISEmptyGraves_canDigHere(KahluaTable worldObjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2622`: `KahluaTable squares = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2623`: `KahluaTable didSquare = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2624`: `KahluaTableIterator iterator2 = worldObjects.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2673`: `KahluaTable fishNetOption = context.addOption(Translator.getText("ContextMenu_Place_Fishing_Net"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2683`: `KahluaTable option = subMenuFishNet.addGetUpOption(nets.get(k).getDisplayName(), null, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFishingNet"), playerObj, nets.get(k));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2690`: `KahluaTable subOptionFishingNet = context.addOption(Translator.getText("ContextMenu_FishingNet"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2699`: `KahluaTable kahluaTable = context.addGetUpOption(Translator.getText("ContextMenu_Check_Trap"), null, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCheckFishingNet"), playerObj, trapFish, hourElapsed);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2702`: `KahluaTable suboption = context.addGetUpOption(Translator.getText("ContextMenu_Remove_Trap"), null, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onRemoveFishingNet"), playerObj, trapFish);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2711`: `KahluaTable opt2 = subMenu.addGetUpOption(item2.getName(), null, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddBaitToFishingNet"), playerObj, trapFish, item2);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2724`: `KahluaTable option = context.addOption(Translator.getText("ContextMenu_AddChum"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2730`: `submenu.addGetUpOption(item.getDisplayName(), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddBaitToWater"), item, square);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2735`: `context.addGetUpOption(Translator.getText("ContextMenu_MakeChum"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.doCreateChumOptions_makeChum"), square);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2771`: `KahluaTable sleepOption = isOnBed ? context.addOption(text, bed, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onSleep"), player) : context.addGetUpOption(text, bed, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onSleep"),`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2874`: `private static ISContextMenuWrapper doFluidContainerMenu(ISContextMenuWrapper context, IsoObject object, double player, IsoPlayer playerObj, KahluaTable worldObjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2882`: `KahluaTable option = context.addOption(containerName, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2891`: `KahluaTable itemsTable = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2894`: `option.rawset("onHighlight", LuaManager.getFunctionObject("ISWorldObjectContextMenu.handleGrabWorldItem_onHighlight"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2908`: `mainSubMenu.addOption(Translator.getText("Fluid_Show_Info"), player, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFluidInfo"), fluidContainer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2911`: `KahluaTable addFluidOption;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2912`: `mainSubMenu.addOption(Translator.getText("Fluid_Transfer_Fluids"), player, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFluidTransfer"), fluidContainer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2921`: `addFluidSubmenu.addOption(fluidType.toString(), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.addFluidDebug"), fluidContainer, fluid);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2932`: `mainSubMenu.addOption(Translator.getText("Fluid_Empty"), player, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onFluidEmpty"), fluidContainer);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2938`: `private static void addFluidFromItem(KahluaTable fetch, boolean test, ISContextMenuWrapper context, IsoObject pourFluidInto, KahluaTable worldobjects, IsoPlayer playerObj, ItemContainer playerInv) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2945`: `KahluaTable pourOut = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2952`: `KahluaTable subMenuOption = context.addOption(Translator.getText("ContextMenu_AddFluidFromItem"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2955`: `KahluaTableIterator iterator2 = pourOut.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2958`: `KahluaTable subOption = subMenu.addOption(item.getName(), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onAddFluidFromItem"), pourFluidInto, item, playerObj);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2983`: `private static void doDrinkWaterMenu(IsoObject object, double player, IsoPlayer playerObj, KahluaTable worldobjects, ISContextMenuWrapper context) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:2998`: `KahluaTable option = context.addGetUpOption(Translator.getText("ContextMenu_Drink"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onDrink"), object, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3017`: `private static void doFillFluidMenu(IsoObject sink2, double playerNum, IsoPlayer playerObj, KahluaTable worldobjects, ISContextMenuWrapper context) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3018`: `KahluaTable containerOption;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3019`: `KahluaTable tooltipTable;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3024`: `KahluaTable allContainers = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3025`: `KahluaTable allContainerTypes = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3026`: `KahluaTable allContainersOfType = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3031`: `KahluaTable fillOption = context.addOption(Translator.getText("ContextMenu_Fill"), worldobjects, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3051`: `KahluaTableIterator iterator2 = allContainers.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3057`: `allContainersOfType = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3066`: `KahluaTable kahluaTable = tooltipTable = tooltip != null ? tooltip.getTable() : null;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3068`: `containerOption = containerMenu.addGetUpOption(Translator.getText("ContextMenu_FillAll"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeWater"), sink2, allContainers, null, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3076`: `KahluaTable containerType = (KahluaTable)iterator2.getValue();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3085`: `KahluaTable containerTypeOption = null;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3086`: `containerTypeOption = containerTypeMenu.addGetUpOption(Translator.getText("ContextMenu_FillOne"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeWater"), sink2, LuaManager.platform.newTable(), destItem, playerNum`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3089`: `containerTypeOption = containerTypeMenu.addGetUpOption(Translator.getText("ContextMenu_FillAll"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeWater"), sink2, containerType, null, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3093`: `containerOption = containerMenu.addOption(destItem.getName(), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onTakeWater"), sink2, null, destItem, playerNum);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3105`: `Object functionObj = LuaManager.getFunctionObject("ISWorldObjectContextMenu.addToolTipInv");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3106`: `if (functionObj == null || (result = LuaManager.caller.pcall(LuaManager.thread, functionObj, (Object)destItem)) == null || result.length != 2 || !((object = result[0]) instanceof Boolean) || !(success = (Boolean)object).booleanValue() || !(`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3107`: `KahluaTable tooltipInv = (KahluaTable)object;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3131`: `private static void setWashClothingTooltip(double soapRemaining, double waterRemaining, double soapRequired, double waterRequired, KahluaTable washList, KahluaTable option) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3149`: `KahluaTable washList = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3152`: `KahluaTable washClothing = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3163`: `KahluaTable washOther = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3174`: `KahluaTable washWeapon = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3185`: `KahluaTable washContainer = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3209`: `KahluaTable mainOption = context.addOption(Translator.getText("ContextMenu_Wash"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3222`: `KahluaTable option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_Yourself"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashYourself"), sink2, barSoapsList);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3250`: `KahluaTable option;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3256`: `option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_WashAllClothing"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashClothing"), sink2, soapList, washClothing, null);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3263`: `option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_WashAllContainer"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashClothing"), sink2, soapList, washContainer, null);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3270`: `option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_WashAllWeapon"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashClothing"), sink2, soapList, washWeapon, null);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3277`: `option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_WashAllBandage"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashClothing"), sink2, soapList, washOther, null);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3281`: `KahluaTableIterator iterator2 = washList.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3298`: `KahluaTable option = mainSubMenu.addGetUpOption(Translator.getText("ContextMenu_WashClothing", item.getDisplayName()), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onWashClothing"), sink2, soapList, null, item);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3308`: `private static void CleanBandages_getAvailableItems(KahluaTable items, IsoPlayer playerObj, String recipeName, String itemType) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3315`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3328`: `KahluaTable items = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3342`: `KahluaTable subOption = context.addOption(Translator.getText("ContextMenu_CleanBandageEtc"), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3345`: `KahluaTableIterator iterator2 = items.iterator();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3347`: `KahluaTable item = (KahluaTable)iterator2.getValue();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3351`: `KahluaTable option = subMenu.addActionsOption(Translator.getText("ContextMenu_AllWithCount", Math.min(numItems, (double)waterRemaining)), LuaManager.getFunctionObject("CleanBandages.onCleanAll"), waterObject, items);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3367`: `private static boolean toggleClothingWasher(ISContextMenuWrapper context, KahluaTable worldobjects, double playerId, IsoPlayer playerObj, IsoClothingWasher object) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3377`: `KahluaTable option = object.isActivated() ? context.addGetUpOption(Translator.getText("ContextMenu_Turn_Off"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onToggleClothingWasher"), object, playerId) : context.addGet`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3417`: `KahluaTable subOption = context.addOption(objectName, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3421`: `KahluaTable option = object.isActivated() ? subMenu.addGetUpOption(Translator.getText("ContextMenu_Turn_Off"), playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onToggleComboWasherDryer"), object) : subMenu.addGetUpOption(Tr`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3438`: `option = subMenu.addGetUpOption(label, playerObj, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onSetComboWasherDryerMode"), object, object.isModeWasher() ? "dryer" : "washer");`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3442`: `private static boolean toggleClothingDryer(ISContextMenuWrapper context, double playerId, IsoPlayer playerObj, KahluaTable worldobjects, IsoClothingDryer object) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3452`: `KahluaTable option = object.isActivated() ? context.addGetUpOption(Translator.getText("ContextMenu_Turn_Off"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onToggleClothingDryer"), object, playerId) : context.addGetU`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3464`: `private static boolean onWashingDryer(String source2, ISContextMenuWrapper context, IsoClothingDryer object, IsoPlayer player, KahluaTable worldobjects) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3465`: `KahluaTable mainOption = context.addOption(source2, null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3471`: `private static boolean doStoveOption(KahluaTable fetch, boolean test, ISContextMenuWrapper context, double player, IsoPlayer playerObj) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3478`: `KahluaTable stoveOption = context.addOption(stove.getTileName(), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3484`: `stoveOption.rawset("iconTexture", ((KahluaTable)LuaManager.env.rawget("ContainerButtonIcons")).rawget(stove.isMicrowave() ? "microwave" : "stove"));`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3489`: `stoveMenu.addGetUpOption(Translator.getText(key), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onToggleStove"), stove, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3494`: `stoveMenu.addGetUpOption(Translator.getText("ContextMenu_StoveSetting"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onMicrowaveSetting"), stove, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3496`: `stoveMenu.addGetUpOption(Translator.getText("ContextMenu_StoveSetting"), worldobjects, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onStoveSetting"), stove, player);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3507`: `private static void addTileDebugInfo(ISContextMenuWrapper context, KahluaTable fetch) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3511`: `KahluaTable option = context.addDebugOption(Translator.getText("Tile Report") + ": " + LuaHelpers.castString(fetch.rawget("tilename")), null, null, new Object[0]);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3555`: `private static void doContextConfigOptionsFromFetch(ISContextMenuWrapper context, KahluaTable fetch, IsoPlayer playerObj) {`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3565`: `KahluaTable option;`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3573`: `Object functionObject = LuaManager.getFunctionObject(customSubmenu);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3574`: `KahluaTable arguments = LuaManager.platform.newTable();`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3579`: `LuaManager.caller.protectedCall(LuaManager.thread, functionObject, context.getTable(), arguments);`
+- `zombie/iso/ISWorldObjectContextMenuLogic.java:3582`: `option = context.addGetUpOption(textRef, context, LuaManager.getFunctionObject("ISWorldObjectContextMenu.onCustomFunction"), entity, playerObj, customFunction, entry.getExtraParam());`
+- `zombie/iso/objects/ClothingDryerLogic.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/ClothingDryerLogic.java:116`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/ClothingWasherLogic.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/ClothingWasherLogic.java:175`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/interfaces/IClothingWasherDryerLogic.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/interfaces/IClothingWasherDryerLogic.java:16`: `public void saveChange(IsoObjectChange var1, KahluaTable var2, ByteBufferWriter var3);`
+- `zombie/iso/objects/IsoBarbecue.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoBarbecue.java:437`: `public void saveChange(IsoObjectChange change, KahluaTable kahluaTable, ByteBufferWriter byteBuffer) {`
+- `zombie/iso/objects/IsoBarricade.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoBarricade.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoBarricade.java:420`: `LuaEventManager.triggerEvent("OnWeaponHitThumpable", owner, weapon, this);`
+- `zombie/iso/objects/IsoBarricade.java:630`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoClothingDryer.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoClothingDryer.java:63`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoClothingWasher.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoClothingWasher.java:63`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoCombinationWasherDryer.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoCombinationWasherDryer.java:9`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoCombinationWasherDryer.java:72`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoCombinationWasherDryer.java:133`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoCombinationWasherDryer.java:144`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoCompost.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoCompost.java:316`: `LuaEventManager.triggerEvent("OnWeaponHitThumpable", owner, weapon, this);`
+- `zombie/iso/objects/IsoCurtain.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoCurtain.java:411`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDeadBody.java:17`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/objects/IsoDeadBody.java:18`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoDeadBody.java:23`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoDeadBody.java:24`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/objects/IsoDeadBody.java:372`: `LuaManager.copyTable(this.getModData(), died.getModData());`
+- `zombie/iso/objects/IsoDeadBody.java:397`: `LuaEventManager.triggerEvent("OnContainerUpdate", this);`
+- `zombie/iso/objects/IsoDeadBody.java:400`: `LuaEventManager.triggerEvent("OnDeadBodySpawn", this);`
+- `zombie/iso/objects/IsoDeadBody.java:979`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoDeadBody.java:1851`: `LuaManager.copyTable(zombie.getModData(), this.getModData());`
+- `zombie/iso/objects/IsoDeadBody.java:1904`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDeadBody.java:1947`: `LuaManager.copyTable(animal.getModData(), this.getModData());`
+- `zombie/iso/objects/IsoDeadBody.java:2164`: `Object functionObj = LuaManager.getFunctionObject("setAnimalBodyData");`
+- `zombie/iso/objects/IsoDeadBody.java:2166`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, died, this.getModData());`
+- `zombie/iso/objects/IsoDeadBody.java:2253`: `return "true".equals(this.getModData().rawget("skeleton")) || ((KahluaTableImpl)this.getModData()).rawgetBool("skeleton");`
+- `zombie/iso/objects/IsoDoor.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoDoor.java:13`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoDoor.java:123`: `KahluaTable table;`
+- `zombie/iso/objects/IsoDoor.java:705`: `public IsoDoor(IsoCell cell, IsoGridSquare gridSquare, String gid, boolean north, KahluaTable table) {`
+- `zombie/iso/objects/IsoDoor.java:1057`: `LuaEventManager.triggerEvent("OnWeaponHitThumpable", owner, weapon, this);`
+- `zombie/iso/objects/IsoDoor.java:1161`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:1417`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:1630`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:2230`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoDoor.java:2343`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:2723`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:2922`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoDoor.java:3029`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoFallingClothing.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoFallingClothing.java:118`: `LuaEventManager.triggerEvent("OnContainerUpdate", square);`
+- `zombie/iso/objects/IsoFeedingTrough.java:12`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/objects/IsoFeedingTrough.java:13`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoFeedingTrough.java:14`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/objects/IsoFeedingTrough.java:16`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoFeedingTrough.java:17`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/objects/IsoFeedingTrough.java:53`: `private KahluaTableImpl def;`
+- `zombie/iso/objects/IsoFeedingTrough.java:205`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoFeedingTrough.java:232`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("FeedingTroughDef");`
+- `zombie/iso/objects/IsoFeedingTrough.java:236`: `KahluaTableIterator iterator2 = definitions.iterator();`
+- `zombie/iso/objects/IsoFeedingTrough.java:238`: `KahluaTableImpl def = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/iso/objects/IsoFeedingTrough.java:239`: `KahluaTableIterator it2 = def.iterator();`
+- `zombie/iso/objects/IsoFeedingTrough.java:244`: `KahluaTable spriteTable = (KahluaTable)value;`
+- `zombie/iso/objects/IsoFeedingTrough.java:245`: `KahluaTableIterator it3 = spriteTable.iterator();`
+- `zombie/iso/objects/IsoFeedingTrough.java:255`: `public void doDef(KahluaTableImpl def) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:298`: `private void checkOverlay(KahluaTableImpl def, float feedAmount, float maxFeed, boolean isWater, boolean checkOtherTile, boolean deletePrevious, boolean transmit) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:323`: `if (object instanceof KahluaTableImpl) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:324`: `KahluaTableImpl table1 = (KahluaTableImpl)object;`
+- `zombie/iso/objects/IsoFeedingTrough.java:327`: `} else if (feedAmount >= maxFeed / 2.0f && (object = def.rawget("spriteWaterOverlay2")) instanceof KahluaTableImpl) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:328`: `KahluaTableImpl table1 = (KahluaTableImpl)object;`
+- `zombie/iso/objects/IsoFeedingTrough.java:333`: `if (object instanceof KahluaTableImpl) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:334`: `KahluaTableImpl table1 = (KahluaTableImpl)object;`
+- `zombie/iso/objects/IsoFeedingTrough.java:337`: `} else if (feedAmount >= maxFeed / 2.0f && (object = def.rawget("spriteFoodOverlay2")) instanceof KahluaTableImpl) {`
+- `zombie/iso/objects/IsoFeedingTrough.java:338`: `KahluaTableImpl table1 = (KahluaTableImpl)object;`
+- `zombie/iso/objects/IsoFeedingTrough.java:462`: `public void setDef(KahluaTableImpl def) {`
+- `zombie/iso/objects/IsoFire.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoFire.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoFire.java:251`: `LuaEventManager.triggerEvent("OnNewFire", this);`
+- `zombie/iso/objects/IsoFire.java:700`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoFireplace.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoFireplace.java:459`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoHutch.java:15`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/objects/IsoHutch.java:16`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/objects/IsoHutch.java:19`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/objects/IsoHutch.java:56`: `KahluaTableImpl def;`
+- `zombie/iso/objects/IsoHutch.java:81`: `public IsoHutch(IsoGridSquare sq, boolean north, String mainSprite, KahluaTableImpl def, IsoGridSquare linkedSq) {`
+- `zombie/iso/objects/IsoHutch.java:97`: `KahluaTableImpl extraSprites = (KahluaTableImpl)def.rawget("extraSprites");`
+- `zombie/iso/objects/IsoHutch.java:110`: `KahluaTableIterator iterator2 = extraSprites.iterator();`
+- `zombie/iso/objects/IsoHutch.java:112`: `KahluaTableImpl spriteDef = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/iso/objects/IsoHutch.java:165`: `KahluaTableImpl extraSprites = (KahluaTableImpl)this.def.rawget("extraSprites");`
+- `zombie/iso/objects/IsoHutch.java:168`: `KahluaTableIterator iterator2 = extraSprites.iterator();`
+- `zombie/iso/objects/IsoHutch.java:170`: `KahluaTableImpl spriteDef = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/iso/objects/IsoHutch.java:546`: `KahluaTableImpl doors = (KahluaTableImpl)this.def.rawget("eggHatchDoors");`
+- `zombie/iso/objects/IsoHutch.java:547`: `KahluaTableIterator it = doors.iterator();`
+- `zombie/iso/objects/IsoHutch.java:550`: `KahluaTableImpl info = (KahluaTableImpl)it.getValue();`
+- `zombie/iso/objects/IsoHutch.java:578`: `KahluaTableImpl extraSprites;`
+- `zombie/iso/objects/IsoHutch.java:586`: `if ((extraSprites = (KahluaTableImpl)this.def.rawget("extraSprites")) == null) {`
+- `zombie/iso/objects/IsoHutch.java:589`: `KahluaTableIterator iterator2 = extraSprites.iterator();`
+- `zombie/iso/objects/IsoHutch.java:592`: `KahluaTableImpl spriteDef = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/iso/objects/IsoHutch.java:625`: `private KahluaTableImpl getDefFromSprite() {`
+- `zombie/iso/objects/IsoHutch.java:630`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("HutchDefinitions");`
+- `zombie/iso/objects/IsoHutch.java:634`: `KahluaTableImpl hutchs = (KahluaTableImpl)definitions.rawget("hutchs");`
+- `zombie/iso/objects/IsoHutch.java:635`: `KahluaTableIterator iterator2 = hutchs.iterator();`
+- `zombie/iso/objects/IsoHutch.java:637`: `KahluaTableImpl value = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/iso/objects/IsoHutch.java:642`: `KahluaTableImpl extraSprites = (KahluaTableImpl)value.rawget("extraSprites");`
+- `zombie/iso/objects/IsoHutch.java:643`: `KahluaTableIterator iterator22 = extraSprites.iterator();`
+- `zombie/iso/objects/IsoHutch.java:645`: `KahluaTableImpl spriteDef = (KahluaTableImpl)iterator22.getValue();`
+- `zombie/iso/objects/IsoHutch.java:649`: `KahluaTableImpl eggHatchDoors = (KahluaTableImpl)value.rawget("eggHatchDoors");`
+- `zombie/iso/objects/IsoHutch.java:651`: `KahluaTableIterator iterator3 = eggHatchDoors.iterator();`
+- `zombie/iso/objects/IsoHutch.java:653`: `KahluaTableImpl spriteDef = (KahluaTableImpl)iterator3.getValue();`
+- `zombie/iso/objects/IsoMannequin.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoMannequin.java:232`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoMannequin.java:992`: `public MannequinZone(String name, String type, int x, int y, int z, int w, int h, KahluaTable properties) {`
+- `zombie/iso/objects/IsoStackedWasherDryer.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoStackedWasherDryer.java:103`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoThumpable.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoThumpable.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoThumpable.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/objects/IsoThumpable.java:92`: `private KahluaTable table;`
+- `zombie/iso/objects/IsoThumpable.java:93`: `private KahluaTable modData;`
+- `zombie/iso/objects/IsoThumpable.java:147`: `public KahluaTable getModData() {`
+- `zombie/iso/objects/IsoThumpable.java:149`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/iso/objects/IsoThumpable.java:155`: `public void setModData(KahluaTable modData) {`
+- `zombie/iso/objects/IsoThumpable.java:356`: `public IsoThumpable(IsoCell cell, IsoGridSquare gridSquare, String closedSprite, String openSprite, boolean north, KahluaTable table) {`
+- `zombie/iso/objects/IsoThumpable.java:368`: `public IsoThumpable(IsoCell cell, IsoGridSquare gridSquare, String sprite, boolean north, KahluaTable table) {`
+- `zombie/iso/objects/IsoThumpable.java:428`: `this.table = LuaManager.platform.newTable();`
+- `zombie/iso/objects/IsoThumpable.java:434`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/iso/objects/IsoThumpable.java:976`: `LuaEventManager.triggerEvent("OnWeaponHitThumpable", owner, weapon, this);`
+- `zombie/iso/objects/IsoThumpable.java:999`: `LuaEventManager.triggerEvent("OnDestroyIsoThumpable", this, null);`
+- `zombie/iso/objects/IsoThumpable.java:1127`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoThumpable.java:1382`: `LuaEventManager.triggerEvent("OnDestroyIsoThumpable", this, null);`
+- `zombie/iso/objects/IsoThumpable.java:1429`: `public KahluaTable getTable() {`
+- `zombie/iso/objects/IsoThumpable.java:1434`: `public void setTable(KahluaTable table) {`
+- `zombie/iso/objects/IsoThumpable.java:1676`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoThumpable.java:1695`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoTrap.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoTrap.java:383`: `LuaEventManager.triggerEvent("OnThrowableExplode", this, this.square);`
+- `zombie/iso/objects/IsoTree.java:13`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoTree.java:619`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoWaveSignal.java:13`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoWaveSignal.java:204`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, Float.valueOf(this.getX()), Float.valueOf(this.getY()), Float.valueOf(this.getZ()), line, this);`
+- `zombie/iso/objects/IsoWindow.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoWindow.java:239`: `LuaEventManager.triggerEvent("OnWeaponHitThumpable", owner, weapon, this);`
+- `zombie/iso/objects/IsoWindow.java:737`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoWindow.java:769`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:145`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:152`: `public void saveChange(IsoObjectChange change, KahluaTable tbl, ByteBufferWriter bb) {`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:232`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:246`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(avail));`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:262`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:299`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(sourceAvail));`
+- `zombie/iso/objects/IsoWorldInventoryObject.java:323`: `LuaEventManager.triggerEvent("OnWaterAmountChange", this, Float.valueOf(old));`
+- `zombie/iso/objects/RainManager.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/objects/RainManager.java:231`: `LuaEventManager.triggerEvent("OnRainStop");`
+- `zombie/iso/RoomDef.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/RoomDef.java:414`: `IsoGridSquare sq = LuaManager.GlobalObject.getCell().getGridSquare(x, y, this.level);`
+- `zombie/iso/SpawnPoints.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/SpawnPoints.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/SpawnPoints.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/SpawnPoints.java:23`: `private KahluaTable spawnRegions;`
+- `zombie/iso/SpawnPoints.java:29`: `this.spawnRegions = LuaManager.platform.newTable();`
+- `zombie/iso/SpawnPoints.java:55`: `KahluaTable spawnRegionMgr = (KahluaTable)LuaManager.env.rawget("SpawnRegionMgr");`
+- `zombie/iso/SpawnPoints.java:60`: `Object[] o = LuaManager.caller.pcall(LuaManager.thread, spawnRegionMgr.rawget("getSpawnRegions"), new Object[0]);`
+- `zombie/iso/SpawnPoints.java:61`: `if (o.length > 1 && o[1] instanceof KahluaTable) {`
+- `zombie/iso/SpawnPoints.java:62`: `this.spawnRegions = (KahluaTable)o[1];`
+- `zombie/iso/SpawnPoints.java:94`: `KahluaTableIterator itRegion = this.spawnRegions.iterator();`
+- `zombie/iso/SpawnPoints.java:97`: `if (!(object instanceof KahluaTable)) continue;`
+- `zombie/iso/SpawnPoints.java:98`: `KahluaTable region = (KahluaTable)object;`
+- `zombie/iso/SpawnPoints.java:103`: `private void parseRegion(KahluaTable region, IsoMetaGrid metaGrid) {`
+- `zombie/iso/SpawnPoints.java:105`: `if (object instanceof KahluaTable) {`
+- `zombie/iso/SpawnPoints.java:106`: `KahluaTable points = (KahluaTable)object;`
+- `zombie/iso/SpawnPoints.java:107`: `KahluaTableIterator itPoints = points.iterator();`
+- `zombie/iso/SpawnPoints.java:110`: `if (!(object2 instanceof KahluaTable)) continue;`
+- `zombie/iso/SpawnPoints.java:111`: `KahluaTable profession = (KahluaTable)object2;`
+- `zombie/iso/SpawnPoints.java:117`: `private void parseProfession(KahluaTable profession, IsoMetaGrid metaGrid) {`
+- `zombie/iso/SpawnPoints.java:118`: `KahluaTableIterator itPoints = profession.iterator();`
+- `zombie/iso/SpawnPoints.java:121`: `if (!(object instanceof KahluaTable)) continue;`
+- `zombie/iso/SpawnPoints.java:122`: `KahluaTable point = (KahluaTable)object;`
+- `zombie/iso/SpawnPoints.java:127`: `private void parsePoint(KahluaTable point, IsoMetaGrid metaGrid) {`
+- `zombie/iso/SpawnPoints.java:188`: `public KahluaTable getSpawnRegions() {`
+- `zombie/iso/TileOverlays.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/iso/TileOverlays.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/TileOverlays.java:31`: `public void addOverlays(KahluaTableImpl overlayMap) {`
+- `zombie/iso/TileOverlays.java:32`: `KahluaTableIterator overlayIter = overlayMap.iterator();`
+- `zombie/iso/TileOverlays.java:38`: `KahluaTableImpl overlayTable = (KahluaTableImpl)overlayIter.getValue();`
+- `zombie/iso/TileOverlays.java:39`: `KahluaTableIterator roomIter = overlayTable.iterator();`
+- `zombie/iso/TileOverlays.java:41`: `KahluaTableImpl roomTable = (KahluaTableImpl)roomIter.getValue();`
+- `zombie/iso/TileOverlays.java:46`: `KahluaTableImpl tilesTable = (KahluaTableImpl)roomTable.rawget("tiles");`
+- `zombie/iso/TileOverlays.java:47`: `KahluaTableIterator tileIter = tilesTable.iterator();`
+- `zombie/iso/weather/ClimateManager.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/weather/ClimateManager.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/weather/ClimateManager.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/weather/ClimateManager.java:73`: `private KahluaTable modDataTable;`
+- `zombie/iso/weather/ClimateManager.java:257`: `LuaEventManager.triggerEvent("OnClimateManagerInit", this);`
+- `zombie/iso/weather/ClimateManager.java:658`: `public KahluaTable getModData() {`
+- `zombie/iso/weather/ClimateManager.java:660`: `this.modDataTable = LuaManager.platform.newTable();`
+- `zombie/iso/weather/ClimateManager.java:833`: `LuaEventManager.triggerEvent("OnClimateTick", this);`
+- `zombie/iso/weather/ClimateManager.java:857`: `LuaEventManager.triggerEvent("OnClimateTickDebug", this);`
+- `zombie/iso/weather/ClimateManager.java:1007`: `LuaEventManager.triggerEvent("OnClimateTick", this);`
+- `zombie/iso/weather/ClimateManager.java:1029`: `LuaEventManager.triggerEvent("OnClimateTick", this);`
+- `zombie/iso/weather/ClimateManager.java:1581`: `this.modDataTable = LuaManager.platform.newTable();`
+- `zombie/iso/weather/fx/WeatherFxMask.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/weather/fx/WeatherFxMask.java:563`: `if (LuaManager.thread != null && LuaManager.thread.step) {`
+- `zombie/iso/weather/ThunderStorm.java:15`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/weather/ThunderStorm.java:354`: `LuaEventManager.triggerEvent("OnThunderEvent", x, y, doStrike, doLightning, doRumble);`
+- `zombie/iso/weather/WeatherPeriod.java:16`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/weather/WeatherPeriod.java:299`: `LuaEventManager.triggerEvent("OnWeatherPeriodStart", this);`
+- `zombie/iso/weather/WeatherPeriod.java:411`: `LuaEventManager.triggerEvent("OnWeatherPeriodStop", this);`
+- `zombie/iso/weather/WeatherPeriod.java:799`: `LuaEventManager.triggerEvent("OnInitModdedWeatherStage", this, stage, Float.valueOf(this.frontCache.getStrength()));`
+- `zombie/iso/weather/WeatherPeriod.java:938`: `LuaEventManager.triggerEvent("OnUpdateModdedWeatherStage", this, this.currentStage, Float.valueOf(this.frontCache.getStrength()));`
+- `zombie/iso/weather/WeatherPeriod.java:959`: `LuaEventManager.triggerEvent("OnWeatherPeriodComplete", this);`
+- `zombie/iso/weather/WeatherPeriod.java:968`: `LuaEventManager.triggerEvent("OnWeatherPeriodStage", this);`
+- `zombie/iso/WorldConverter.java:20`: `import zombie.Lua.LuaEventManager;`
+- `zombie/iso/WorldConverter.java:21`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/WorldConverter.java:232`: `Core.gameSaveWorld = worldName = LuaManager.GlobalObject.sanitizeWorldName(GameServer.serverName);`
+- `zombie/iso/WorldConverter.java:253`: `LuaEventManager.triggerEvent("OnSGlobalObjectSystemInit");`
+- `zombie/iso/worldgen/maps/BiomeMap.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/maps/BiomeMap.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/worldgen/maps/BiomeMap.java:28`: `this.zoneMap = reader.loadBiomeMapConfig((KahluaTable)LuaManager.env.rawget("biome_map_config"));`
+- `zombie/iso/worldgen/WorldGenChunk.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/WorldGenChunk.java:17`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/worldgen/WorldGenChunk.java:84`: `KahluaTable worldgenTable = (KahluaTable)LuaManager.env.rawget("worldgen");`
+- `zombie/iso/worldgen/WorldGenChunk.java:118`: `LuaManager.RunLua(filename);`
+- `zombie/iso/worldgen/WorldGenReader.java:14`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/WorldGenReader.java:15`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/worldgen/WorldGenReader.java:33`: `public Map<String, Biome> loadBiomes(KahluaTable worldgenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:34`: `KahluaTable mainTable = (KahluaTable)worldgenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:36`: `KahluaTableIterator iterMainTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:39`: `KahluaTable biomeTable = (KahluaTable)iterMainTable.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:120`: `public Biome loadBiome(String biomeName, KahluaTable biomeTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:126`: `KahluaTable featuresTable = (KahluaTable)biomeTable.rawget("features");`
+- `zombie/iso/worldgen/WorldGenReader.java:128`: `KahluaTable replacementsTable = (KahluaTable)biomeTable.rawget("replacements");`
+- `zombie/iso/worldgen/WorldGenReader.java:130`: `KahluaTable paramsTable = (KahluaTable)biomeTable.rawget("params");`
+- `zombie/iso/worldgen/WorldGenReader.java:137`: `Map<FeatureType, List<String>> placements = this.loadPlacements((KahluaTable)paramsTable.rawget("placements"));`
+- `zombie/iso/worldgen/WorldGenReader.java:138`: `List<String> protectedBiomes = this.loadList((KahluaTable)paramsTable.rawget("protected"));`
+- `zombie/iso/worldgen/WorldGenReader.java:139`: `KahluaTable grassTable = (KahluaTable)paramsTable.rawget("grass");`
+- `zombie/iso/worldgen/WorldGenReader.java:143`: `List<Double> noGrassStages = this.loadList((KahluaTable)grassTable.rawget("noGrassStages")).isEmpty() ? List.of(Double.valueOf(0.4)) : this.loadList((KahluaTable)grassTable.rawget("noGrassStages"));`
+- `zombie/iso/worldgen/WorldGenReader.java:144`: `List<Double> grassStages = this.loadList((KahluaTable)grassTable.rawget("grassStages")).isEmpty() ? List.of(Double.valueOf(0.33), Double.valueOf(0.5)) : this.loadList((KahluaTable)grassTable.rawget("grassStages"));`
+- `zombie/iso/worldgen/WorldGenReader.java:154`: `public <T extends Enum<T>> Map<T, List<Double>> loadSelection(T biomeType, KahluaTable worldgenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:155`: `KahluaTable mainTable = (KahluaTable)worldgenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:156`: `KahluaTableIterator iterTable = ((KahluaTable)mainTable.rawget(BiomeType.keys.get(biomeType.getDeclaringClass()))).iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:160`: `List<T> values2 = this.loadList((KahluaTable)iterTable.getValue());`
+- `zombie/iso/worldgen/WorldGenReader.java:166`: `private Map<FeatureType, List<Feature>> loadBiomeFeatures(KahluaTable mainTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:171`: `KahluaTableIterator iterTypesTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:174`: `KahluaTable typeTable = (KahluaTable)iterTypesTable.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:176`: `KahluaTableIterator iterTypeTable = typeTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:179`: `Object featuresObj = ((KahluaTable)iterTypeTable.getValue()).rawget("f");`
+- `zombie/iso/worldgen/WorldGenReader.java:180`: `Object probaObj = ((KahluaTable)iterTypeTable.getValue()).rawget("p");`
+- `zombie/iso/worldgen/WorldGenReader.java:184`: `List<TileGroup> tileGroups = this.loadFeatures((KahluaTable)((KahluaTable)featuresObj).rawget("main"));`
+- `zombie/iso/worldgen/WorldGenReader.java:207`: `private List<TileGroup> loadFeatures(KahluaTable mainTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:209`: `KahluaTableIterator iterMainTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:217`: `if (value instanceof KahluaTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:218`: `KahluaTable kahluaTable = (KahluaTable)value;`
+- `zombie/iso/worldgen/WorldGenReader.java:222`: `KahluaTableIterator iterOuter = kahluaTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:225`: `List t = this.loadList((KahluaTable)iterOuter.getValue());`
+- `zombie/iso/worldgen/WorldGenReader.java:237`: `public Map<String, List<Feature>> loadReplacements(KahluaTable replacementsTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:240`: `KahluaTableIterator iterReplacementsTable = replacementsTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:243`: `KahluaTable value = (KahluaTable)iterReplacementsTable.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:245`: `KahluaTableIterator iterFeaturesTable = value.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:248`: `Object featuresObj = ((KahluaTable)iterFeaturesTable.getValue()).rawget("f");`
+- `zombie/iso/worldgen/WorldGenReader.java:249`: `Object probaObj = ((KahluaTable)iterFeaturesTable.getValue()).rawget("p");`
+- `zombie/iso/worldgen/WorldGenReader.java:253`: `List<TileGroup> tileGroups = this.loadFeatures((KahluaTable)((KahluaTable)featuresObj).rawget("main"));`
+- `zombie/iso/worldgen/WorldGenReader.java:277`: `private Map<FeatureType, List<String>> loadPlacements(KahluaTable placementsTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:282`: `KahluaTableIterator iter = placementsTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:286`: `List placement = this.loadList((KahluaTable)iter.getValue());`
+- `zombie/iso/worldgen/WorldGenReader.java:302`: `public Map<String, Double> loadPriorities(KahluaTable worldgenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:304`: `KahluaTable priorityTable = (KahluaTable)worldgenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:305`: `KahluaTableIterator iterPriorityTable = priorityTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:314`: `KahluaTable landscapeTable = (KahluaTable)object;`
+- `zombie/iso/worldgen/WorldGenReader.java:315`: `KahluaTableIterator iterLandscapeTable = landscapeTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:328`: `public List<StaticModule> loadStaticModules(KahluaTable worldGenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:329`: `KahluaTable mainTable = (KahluaTable)worldGenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:334`: `KahluaTableIterator mainTableIter = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:336`: `KahluaTable staticModuleTable = (KahluaTable)mainTableIter.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:337`: `KahluaTable positionTable = (KahluaTable)staticModuleTable.rawget("position");`
+- `zombie/iso/worldgen/WorldGenReader.java:342`: `Biome biome = this.loadBiome("", (KahluaTable)staticModuleTable.rawget("biome"));`
+- `zombie/iso/worldgen/WorldGenReader.java:343`: `PrefabStructure structure = this.loadPrefab((KahluaTable)staticModuleTable.rawget("prefab"));`
+- `zombie/iso/worldgen/WorldGenReader.java:352`: `private PrefabStructure loadPrefab(KahluaTable prefabTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:356`: `KahluaTable dimensionTable = (KahluaTable)prefabTable.rawget("dimensions");`
+- `zombie/iso/worldgen/WorldGenReader.java:357`: `KahluaTableIterator dimensionTableIter = dimensionTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:363`: `List<String> tiles = this.loadList((KahluaTable)prefabTable.rawget("tiles"));`
+- `zombie/iso/worldgen/WorldGenReader.java:364`: `KahluaTable schematicTable = (KahluaTable)prefabTable.rawget("schematic");`
+- `zombie/iso/worldgen/WorldGenReader.java:365`: `KahluaTableIterator schematicTableIter = schematicTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:369`: `KahluaTable valueTable = (KahluaTable)schematicTableIter.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:370`: `KahluaTableIterator valueTableIter = valueTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:382`: `public Map<String, OreVeinConfig> loadVeinsConfig(KahluaTable worldGenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:383`: `KahluaTable mainTable = (KahluaTable)worldGenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:388`: `KahluaTableIterator iterMainTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:391`: `KahluaTable subTable = (KahluaTable)iterMainTable.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:392`: `KahluaTable featureTable = (KahluaTable)subTable.rawget("feature");`
+- `zombie/iso/worldgen/WorldGenReader.java:393`: `List<TileGroup> tiles = this.loadFeatures((KahluaTable)((KahluaTable)featureTable.rawget("f")).rawget("main"));`
+- `zombie/iso/worldgen/WorldGenReader.java:394`: `KahluaTable armsTable = (KahluaTable)subTable.rawget("arms");`
+- `zombie/iso/worldgen/WorldGenReader.java:401`: `KahluaTable centerTable = (KahluaTable)subTable.rawget("center");`
+- `zombie/iso/worldgen/WorldGenReader.java:410`: `public Map<String, RoadConfig> loadRoadConfig(KahluaTable worldGenTable, String tableKey) {`
+- `zombie/iso/worldgen/WorldGenReader.java:411`: `KahluaTable mainTable = (KahluaTable)worldGenTable.rawget(tableKey);`
+- `zombie/iso/worldgen/WorldGenReader.java:416`: `KahluaTableIterator iterMainTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:419`: `KahluaTable subTable = (KahluaTable)iterMainTable.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:420`: `KahluaTable featureTable = (KahluaTable)subTable.rawget("feature");`
+- `zombie/iso/worldgen/WorldGenReader.java:421`: `List<TileGroup> tiles = this.loadFeatures((KahluaTable)((KahluaTable)featureTable.rawget("f")).rawget("main"));`
+- `zombie/iso/worldgen/WorldGenReader.java:430`: `public List<AnimalsPathConfig> loadAnimalsPath(KahluaTable animalsPathTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:432`: `KahluaTableIterator iterAnimalsPath = animalsPathTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:438`: `KahluaTable subTable = (KahluaTable)iterAnimalsPath.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:449`: `if (pointsObj instanceof KahluaTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:450`: `KahluaTable table = (KahluaTable)pointsObj;`
+- `zombie/iso/worldgen/WorldGenReader.java:455`: `if (radiusObj instanceof KahluaTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:456`: `KahluaTable table = (KahluaTable)radiusObj;`
+- `zombie/iso/worldgen/WorldGenReader.java:461`: `if (extensionObj instanceof KahluaTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:462`: `KahluaTable table = (KahluaTable)extensionObj;`
+- `zombie/iso/worldgen/WorldGenReader.java:478`: `public Map<Integer, BiomeMapEntry> loadBiomeMapConfig(KahluaTable biomeMapTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:480`: `KahluaTableIterator iterBiomeMapConfig = biomeMapTable.iterator();`
+- `zombie/iso/worldgen/WorldGenReader.java:482`: `KahluaTable subTable = (KahluaTable)iterBiomeMapConfig.getValue();`
+- `zombie/iso/worldgen/WorldGenReader.java:492`: `private <T> T[] loadArray(KahluaTable mainTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:496`: `private <T> List<T> loadList(KahluaTable mainTable) {`
+- `zombie/iso/worldgen/WorldGenReader.java:501`: `KahluaTableIterator iterFeaturesTable = mainTable.iterator();`
+- `zombie/iso/worldgen/WorldGenUtils.java:19`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/WorldGenUtils.java:20`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/worldgen/WorldGenUtils.java:21`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/iso/worldgen/WorldGenUtils.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/worldgen/WorldGenUtils.java:76`: `Object table = LuaManager.env.rawget(tableName);`
+- `zombie/iso/worldgen/WorldGenUtils.java:81`: `public String displayTable(KahluaTable table) {`
+- `zombie/iso/worldgen/WorldGenUtils.java:88`: `String type = KahluaUtil.type(value);`
+- `zombie/iso/worldgen/WorldGenUtils.java:106`: `KahluaTable table = (KahluaTable)value;`
+- `zombie/iso/worldgen/WorldGenUtils.java:107`: `KahluaTableIterator tableIter = table.iterator();`
+- `zombie/iso/worldgen/zombie/ZombieVoronoi.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/zombie/ZombieVoronoi.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/worldgen/zombie/ZombieVoronoi.java:32`: `KahluaTable voronoi = (KahluaTable)LuaManager.env.rawget("zombie_voronoi");`
+- `zombie/iso/worldgen/zombie/ZombieVoronoiReader.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/zombie/ZombieVoronoiReader.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/iso/worldgen/zombie/ZombieVoronoiReader.java:13`: `public List<ZombieVoronoiEntry> getEntries(KahluaTable mainTable) {`
+- `zombie/iso/worldgen/zombie/ZombieVoronoiReader.java:15`: `KahluaTableIterator iterZombieVoronoi = mainTable.iterator();`
+- `zombie/iso/worldgen/zombie/ZombieVoronoiReader.java:17`: `KahluaTable table = (KahluaTable)iterZombieVoronoi.getValue();`
+- `zombie/iso/worldgen/zones/WorldGenZone.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/zones/WorldGenZone.java:13`: `public WorldGenZone(String name, String type, int x, int y, int z, int w, int h, KahluaTable properties) {`
+- `zombie/iso/worldgen/zones/ZoneGenerator.java:19`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/worldgen/zones/ZoneGenerator.java:21`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/worldgen/zones/ZoneGenerator.java:56`: `this.animalsPathConfig = reader.loadAnimalsPath((KahluaTable)LuaManager.env.rawget("animals_path_config"));`
+- `zombie/iso/zones/Trigger.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/zones/Trigger.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/iso/zones/Trigger.java:18`: `public KahluaTable data;`
+- `zombie/iso/zones/Trigger.java:25`: `this.data = LuaManager.platform.newTable();`
+- `zombie/iso/zones/Trigger.java:28`: `public KahluaTable getModData() {`
+- `zombie/iso/zones/VehicleZone.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/iso/zones/VehicleZone.java:18`: `public VehicleZone(String name, String type, int x, int y, int z, int w, int h, KahluaTable properties) {`
+- `zombie/Lua/Event.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/Event.java:15`: `import zombie.Lua.LuaManager;`
+- `zombie/Lua/Event.java:29`: `public boolean trigger(KahluaTable env, LuaCaller caller, Object[] params) {`
+- `zombie/Lua/Event.java:39`: `caller.protectedCallVoid(LuaManager.thread, (Object)closure, params);`
+- `zombie/Lua/Event.java:56`: `caller.protectedCallVoid(LuaManager.thread, (Object)closure, params);`
+- `zombie/Lua/Event.java:74`: `public void register(Platform platform, KahluaTable environment) {`
+- `zombie/Lua/Event.java:75`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/KahluaArrayConverter.java:9`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `zombie/Lua/KahluaArrayConverter.java:12`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/KahluaArrayConverter.java:14`: `public class KahluaArrayConverter {`
+- `zombie/Lua/KahluaArrayConverter.java:16`: `private final KahluaConverterManager manager;`
+- `zombie/Lua/KahluaArrayConverter.java:18`: `public KahluaArrayConverter(J2SEPlatform platform, KahluaConverterManager manager) {`
+- `zombie/Lua/KahluaArrayConverter.java:25`: `final /* synthetic */ KahluaArrayConverter this$0;`
+- `zombie/Lua/KahluaArrayConverter.java:27`: `KahluaArrayConverter kahluaArrayConverter = this$0;`
+- `zombie/Lua/KahluaArrayConverter.java:35`: `KahluaTable t = this.this$0.platform.newTable();`
+- `zombie/Lua/KahluaArrayConverter.java:51`: `this.manager.addLuaConverter(new LuaToJavaConverter<KahluaTable, Object>(this){`
+- `zombie/Lua/KahluaArrayConverter.java:57`: `public Object fromLuaToJava(KahluaTable luaObject, Class<Object> javaClass) throws IllegalArgumentException {`
+- `zombie/Lua/KahluaArrayConverter.java:88`: `public Class<KahluaTable> getLuaType() {`
+- `zombie/Lua/KahluaArrayConverter.java:89`: `return KahluaTable.class;`
+- `zombie/Lua/KahluaNumberConverter.java:7`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `zombie/Lua/KahluaNumberConverter.java:11`: `public final class KahluaNumberConverter {`
+- `zombie/Lua/KahluaNumberConverter.java:12`: `private KahluaNumberConverter() {`
+- `zombie/Lua/KahluaNumberConverter.java:15`: `public static void install(KahluaConverterManager manager) {`
+- `zombie/Lua/LuaBackendClass.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/LuaBackendClass.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/Lua/LuaBackendClass.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/Lua/LuaBackendClass.java:15`: `implements KahluaTable {`
+- `zombie/Lua/LuaBackendClass.java:16`: `KahluaTable table;`
+- `zombie/Lua/LuaBackendClass.java:17`: `KahluaTable typeTable;`
+- `zombie/Lua/LuaBackendClass.java:25`: `this.typeTable = (KahluaTable)LuaManager.env.rawget(type);`
+- `zombie/Lua/LuaBackendClass.java:29`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), this.table);`
+- `zombie/Lua/LuaBackendClass.java:33`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), new Object[]{this.table, param1});`
+- `zombie/Lua/LuaBackendClass.java:37`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), new Object[]{this.table, param1, param2});`
+- `zombie/Lua/LuaBackendClass.java:41`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), new Object[]{this.table, param1, param2, param3});`
+- `zombie/Lua/LuaBackendClass.java:45`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), new Object[]{this.table, param1, param2, param3, param4});`
+- `zombie/Lua/LuaBackendClass.java:49`: `LuaManager.caller.pcallvoid(LuaManager.thread, this.typeTable.rawget(func), new Object[]{this.table, param1, param2, param3, param4, param5});`
+- `zombie/Lua/LuaBackendClass.java:53`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), (Object)this.table)[1];`
+- `zombie/Lua/LuaBackendClass.java:57`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1)[1];`
+- `zombie/Lua/LuaBackendClass.java:61`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2)[1];`
+- `zombie/Lua/LuaBackendClass.java:65`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3)[1];`
+- `zombie/Lua/LuaBackendClass.java:69`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4)[1];`
+- `zombie/Lua/LuaBackendClass.java:73`: `return LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4, param5)[1];`
+- `zombie/Lua/LuaBackendClass.java:77`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), (Object)this.table)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:81`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:85`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:89`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:93`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:97`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4, param5)[1]).intValue();`
+- `zombie/Lua/LuaBackendClass.java:101`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), (Object)this.table)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:105`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:109`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:113`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:117`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:121`: `return ((Double)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4, param5)[1]).floatValue();`
+- `zombie/Lua/LuaBackendClass.java:125`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), (Object)this.table)[1];`
+- `zombie/Lua/LuaBackendClass.java:129`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1)[1];`
+- `zombie/Lua/LuaBackendClass.java:133`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2)[1];`
+- `zombie/Lua/LuaBackendClass.java:137`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3)[1];`
+- `zombie/Lua/LuaBackendClass.java:141`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4)[1];`
+- `zombie/Lua/LuaBackendClass.java:145`: `return (Boolean)LuaManager.caller.pcall(LuaManager.thread, this.typeTable.rawget(func), this.table, param1, param2, param3, param4, param5)[1];`
+- `zombie/Lua/LuaBackendClass.java:149`: `public void setMetatable(KahluaTable metatable) {`
+- `zombie/Lua/LuaBackendClass.java:154`: `public KahluaTable getMetatable() {`
+- `zombie/Lua/LuaBackendClass.java:189`: `public KahluaTableIterator iterator() {`
+- `zombie/Lua/LuaEventManager.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/LuaEventManager.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/Lua/LuaEventManager.java:23`: `public final class LuaEventManager`
+- `zombie/Lua/LuaEventManager.java:47`: `return LuaManager.thread.debugOwnerThread == Thread.currentThread();`
+- `zombie/Lua/LuaEventManager.java:63`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:70`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:78`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:87`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:97`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:108`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:120`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:133`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:147`: `LuaEventManager.AddQueuedEvent(qe);`
+- `zombie/Lua/LuaEventManager.java:156`: `LuaEventManager.RunQueuedEventsInternal();`
+- `zombie/Lua/LuaEventManager.java:165`: `qe.e.trigger(LuaManager.env, LuaManager.caller, null);`
+- `zombie/Lua/LuaEventManager.java:169`: `LuaEventManager.RunQueuedEvent(qe, a1index, a1);`
+- `zombie/Lua/LuaEventManager.java:173`: `LuaEventManager.RunQueuedEvent(qe, a2index, a2);`
+- `zombie/Lua/LuaEventManager.java:177`: `LuaEventManager.RunQueuedEvent(qe, a3index, a3);`
+- `zombie/Lua/LuaEventManager.java:181`: `LuaEventManager.RunQueuedEvent(qe, a4index, a4);`
+- `zombie/Lua/LuaEventManager.java:185`: `LuaEventManager.RunQueuedEvent(qe, a5index, a5);`
+- `zombie/Lua/LuaEventManager.java:189`: `LuaEventManager.RunQueuedEvent(qe, a6index, a6);`
+- `zombie/Lua/LuaEventManager.java:193`: `LuaEventManager.RunQueuedEvent(qe, a7index, a7);`
+- `zombie/Lua/LuaEventManager.java:197`: `LuaEventManager.RunQueuedEvent(qe, a8index, a8);`
+- `zombie/Lua/LuaEventManager.java:222`: `qe.e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:242`: `DebugType.Lua.println("LuaEventManager: adding unknown event \"" + event + "\"");`
+- `zombie/Lua/LuaEventManager.java:243`: `e = LuaEventManager.AddEvent(event);`
+- `zombie/Lua/LuaEventManager.java:254`: `public static void triggerEvent(String event) {`
+- `zombie/Lua/LuaEventManager.java:257`: `if (LuaManager.env == null) {`
+- `zombie/Lua/LuaEventManager.java:260`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:264`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:265`: `LuaEventManager.QueueEvent(e);`
+- `zombie/Lua/LuaEventManager.java:268`: `e.trigger(LuaManager.env, LuaManager.caller, null);`
+- `zombie/Lua/LuaEventManager.java:275`: `public static void triggerEvent(String event, Object param1) {`
+- `zombie/Lua/LuaEventManager.java:278`: `if (LuaManager.env == null) {`
+- `zombie/Lua/LuaEventManager.java:281`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:285`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:286`: `LuaEventManager.QueueEvent(e, param1);`
+- `zombie/Lua/LuaEventManager.java:292`: `LuaEventManager.a1[n] = new Object[1];`
+- `zombie/Lua/LuaEventManager.java:299`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:308`: `public static void triggerEventGarbage(String event, Object param1) {`
+- `zombie/Lua/LuaEventManager.java:309`: `LuaEventManager.triggerEvent(event, param1);`
+- `zombie/Lua/LuaEventManager.java:312`: `public static void triggerEventUnique(String event, Object param1) {`
+- `zombie/Lua/LuaEventManager.java:313`: `LuaEventManager.triggerEvent(event, param1);`
+- `zombie/Lua/LuaEventManager.java:319`: `public static void triggerEvent(String event, Object param1, Object param2) {`
+- `zombie/Lua/LuaEventManager.java:322`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:326`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:327`: `LuaEventManager.QueueEvent(e, param1, param2);`
+- `zombie/Lua/LuaEventManager.java:333`: `LuaEventManager.a2[n] = new Object[2];`
+- `zombie/Lua/LuaEventManager.java:341`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:351`: `public static void triggerEventGarbage(String event, Object param1, Object param2) {`
+- `zombie/Lua/LuaEventManager.java:352`: `LuaEventManager.triggerEvent(event, param1, param2);`
+- `zombie/Lua/LuaEventManager.java:358`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3) {`
+- `zombie/Lua/LuaEventManager.java:361`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:365`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:366`: `LuaEventManager.QueueEvent(e, param1, param2, param3);`
+- `zombie/Lua/LuaEventManager.java:372`: `LuaEventManager.a3[n] = new Object[3];`
+- `zombie/Lua/LuaEventManager.java:381`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:392`: `public static void triggerEventGarbage(String event, Object param1, Object param2, Object param3) {`
+- `zombie/Lua/LuaEventManager.java:393`: `LuaEventManager.triggerEvent(event, param1, param2, param3);`
+- `zombie/Lua/LuaEventManager.java:399`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3, Object param4) {`
+- `zombie/Lua/LuaEventManager.java:402`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:406`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:407`: `LuaEventManager.QueueEvent(e, param1, param2, param3, param4);`
+- `zombie/Lua/LuaEventManager.java:413`: `LuaEventManager.a4[n] = new Object[4];`
+- `zombie/Lua/LuaEventManager.java:423`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:435`: `public static void triggerEventGarbage(String event, Object param1, Object param2, Object param3, Object param4) {`
+- `zombie/Lua/LuaEventManager.java:436`: `LuaEventManager.triggerEvent(event, param1, param2, param3, param4);`
+- `zombie/Lua/LuaEventManager.java:442`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3, Object param4, Object param5) {`
+- `zombie/Lua/LuaEventManager.java:445`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:449`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:450`: `LuaEventManager.QueueEvent(e, param1, param2, param3, param4, param5);`
+- `zombie/Lua/LuaEventManager.java:456`: `LuaEventManager.a5[n] = new Object[5];`
+- `zombie/Lua/LuaEventManager.java:467`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:483`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3, Object param4, Object param5, Object param6) {`
+- `zombie/Lua/LuaEventManager.java:486`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:490`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:491`: `LuaEventManager.QueueEvent(e, param1, param2, param3, param4, param5, param6);`
+- `zombie/Lua/LuaEventManager.java:497`: `LuaEventManager.a6[n] = new Object[6];`
+- `zombie/Lua/LuaEventManager.java:509`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:526`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3, Object param4, Object param5, Object param6, Object param7) {`
+- `zombie/Lua/LuaEventManager.java:529`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:533`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:534`: `LuaEventManager.QueueEvent(e, param1, param2, param3, param4, param5, param6, param7);`
+- `zombie/Lua/LuaEventManager.java:540`: `LuaEventManager.a7[n] = new Object[7];`
+- `zombie/Lua/LuaEventManager.java:553`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:571`: `public static void triggerEvent(String event, Object param1, Object param2, Object param3, Object param4, Object param5, Object param6, Object param7, Object param8) {`
+- `zombie/Lua/LuaEventManager.java:574`: `Event e = LuaEventManager.checkEvent(event);`
+- `zombie/Lua/LuaEventManager.java:578`: `if (!LuaEventManager.IsMainThread()) {`
+- `zombie/Lua/LuaEventManager.java:579`: `LuaEventManager.QueueEvent(e, param1, param2, param3, param4, param5, param6, param7, param8);`
+- `zombie/Lua/LuaEventManager.java:585`: `LuaEventManager.a8[n] = new Object[8];`
+- `zombie/Lua/LuaEventManager.java:599`: `e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaEventManager.java:623`: `Object o = LuaManager.env.rawget("Events");`
+- `zombie/Lua/LuaEventManager.java:624`: `if (o instanceof KahluaTable) {`
+- `zombie/Lua/LuaEventManager.java:625`: `KahluaTable table = (KahluaTable)o;`
+- `zombie/Lua/LuaEventManager.java:626`: `event.register(LuaManager.platform, table);`
+- `zombie/Lua/LuaEventManager.java:634`: `LuaEventManager.AddEvent("OnGameBoot");`
+- `zombie/Lua/LuaEventManager.java:635`: `LuaEventManager.AddEvent("OnPreGameStart");`
+- `zombie/Lua/LuaEventManager.java:636`: `LuaEventManager.AddEvent("OnTick");`
+- `zombie/Lua/LuaEventManager.java:637`: `LuaEventManager.AddEvent("OnTickEvenPaused");`
+- `zombie/Lua/LuaEventManager.java:638`: `LuaEventManager.AddEvent("OnRenderUpdate");`
+- `zombie/Lua/LuaEventManager.java:639`: `LuaEventManager.AddEvent("OnFETick");`
+- `zombie/Lua/LuaEventManager.java:640`: `LuaEventManager.AddEvent("OnGameStart");`
+- `zombie/Lua/LuaEventManager.java:641`: `LuaEventManager.AddEvent("OnPreUIDraw");`
+- `zombie/Lua/LuaEventManager.java:642`: `LuaEventManager.AddEvent("OnPostUIDraw");`
+- `zombie/Lua/LuaEventManager.java:643`: `LuaEventManager.AddEvent("OnCharacterCollide");`
+- `zombie/Lua/LuaEventManager.java:644`: `LuaEventManager.AddEvent("OnKeyStartPressed");`
+- `zombie/Lua/LuaEventManager.java:645`: `LuaEventManager.AddEvent("OnKeyPressed");`
+- `zombie/Lua/LuaEventManager.java:646`: `LuaEventManager.AddEvent("OnContextKey");`
+- `zombie/Lua/LuaEventManager.java:647`: `LuaEventManager.AddEvent("OnObjectCollide");`
+- `zombie/Lua/LuaEventManager.java:648`: `LuaEventManager.AddEvent("OnNPCSurvivorUpdate");`
+- `zombie/Lua/LuaEventManager.java:649`: `LuaEventManager.AddEvent("OnPlayerUpdate");`
+- `zombie/Lua/LuaEventManager.java:650`: `LuaEventManager.AddEvent("OnZombieUpdate");`
+- `zombie/Lua/LuaEventManager.java:651`: `LuaEventManager.AddEvent("OnZombieCreate");`
+- `zombie/Lua/LuaEventManager.java:652`: `LuaEventManager.AddEvent("OnTriggerNPCEvent");`
+- `zombie/Lua/LuaEventManager.java:653`: `LuaEventManager.AddEvent("OnMultiTriggerNPCEvent");`
+- `zombie/Lua/LuaEventManager.java:654`: `LuaEventManager.AddEvent("OnLoadMapZones");`
+- `zombie/Lua/LuaEventManager.java:655`: `LuaEventManager.AddEvent("OnLoadedMapZones");`
+- `zombie/Lua/LuaEventManager.java:656`: `LuaEventManager.AddEvent("OnAddBuilding");`
+- `zombie/Lua/LuaEventManager.java:657`: `LuaEventManager.AddEvent("OnCreateLivingCharacter");`
+- `zombie/Lua/LuaEventManager.java:658`: `LuaEventManager.AddEvent("OnChallengeQuery");`
+- `zombie/Lua/LuaEventManager.java:659`: `LuaEventManager.AddEvent("OnClickedAnimalForContext");`
+- `zombie/Lua/LuaEventManager.java:660`: `LuaEventManager.AddEvent("OnFillInventoryObjectContextMenu");`
+- `zombie/Lua/LuaEventManager.java:661`: `LuaEventManager.AddEvent("OnPreFillInventoryObjectContextMenu");`
+- `zombie/Lua/LuaEventManager.java:662`: `LuaEventManager.AddEvent("OnFillWorldObjectContextMenu");`
+- `zombie/Lua/LuaEventManager.java:663`: `LuaEventManager.AddEvent("OnPreFillWorldObjectContextMenu");`
+- `zombie/Lua/LuaEventManager.java:664`: `LuaEventManager.AddEvent("OnRefreshInventoryWindowContainers");`
+- `zombie/Lua/LuaEventManager.java:665`: `LuaEventManager.AddEvent("OnGamepadConnect");`
+- `zombie/Lua/LuaEventManager.java:666`: `LuaEventManager.AddEvent("OnGamepadDisconnect");`
+- `zombie/Lua/LuaEventManager.java:667`: `LuaEventManager.AddEvent("OnJoypadActivate");`
+- `zombie/Lua/LuaEventManager.java:668`: `LuaEventManager.AddEvent("OnJoypadActivateUI");`
+- `zombie/Lua/LuaEventManager.java:669`: `LuaEventManager.AddEvent("OnJoypadBeforeDeactivate");`
+- `zombie/Lua/LuaEventManager.java:670`: `LuaEventManager.AddEvent("OnJoypadDeactivate");`
+- `zombie/Lua/LuaEventManager.java:671`: `LuaEventManager.AddEvent("OnJoypadBeforeReactivate");`
+- `zombie/Lua/LuaEventManager.java:672`: `LuaEventManager.AddEvent("OnJoypadReactivate");`
+- `zombie/Lua/LuaEventManager.java:673`: `LuaEventManager.AddEvent("OnJoypadRenderUI");`
+- `zombie/Lua/LuaEventManager.java:674`: `LuaEventManager.AddEvent("OnJoypadDebugRenderUIOptionSet");`
+- `zombie/Lua/LuaEventManager.java:675`: `LuaEventManager.AddEvent("OnMakeItem");`
+- `zombie/Lua/LuaEventManager.java:676`: `LuaEventManager.AddEvent("OnWeaponHitCharacter");`
+- `zombie/Lua/LuaEventManager.java:677`: `LuaEventManager.AddEvent("OnWeaponSwing");`
+- `zombie/Lua/LuaEventManager.java:678`: `LuaEventManager.AddEvent("OnWeaponHitTree");`
+- `zombie/Lua/LuaEventManager.java:679`: `LuaEventManager.AddEvent("OnWeaponHitXp");`
+- `zombie/Lua/LuaEventManager.java:680`: `LuaEventManager.AddEvent("OnWeaponSwingHitPoint");`
+- `zombie/Lua/LuaEventManager.java:681`: `LuaEventManager.AddEvent("OnPlayerAttackFinished");`
+- `zombie/Lua/LuaEventManager.java:682`: `LuaEventManager.AddEvent("OnLoginState");`
+- `zombie/Lua/LuaEventManager.java:683`: `LuaEventManager.AddEvent("OnLoginStateSuccess");`
+- `zombie/Lua/LuaEventManager.java:684`: `LuaEventManager.AddEvent("OnCharacterCreateStats");`
+- `zombie/Lua/LuaEventManager.java:685`: `LuaEventManager.AddEvent("OnLoadSoundBanks");`
+- `zombie/Lua/LuaEventManager.java:686`: `LuaEventManager.AddEvent("OnObjectLeftMouseButtonDown");`
+- `zombie/Lua/LuaEventManager.java:687`: `LuaEventManager.AddEvent("OnObjectLeftMouseButtonUp");`
+- `zombie/Lua/LuaEventManager.java:688`: `LuaEventManager.AddEvent("OnObjectRightMouseButtonDown");`
+- `zombie/Lua/LuaEventManager.java:689`: `LuaEventManager.AddEvent("OnObjectRightMouseButtonUp");`
+- `zombie/Lua/LuaEventManager.java:690`: `LuaEventManager.AddEvent("OnDoTileBuilding");`
+- `zombie/Lua/LuaEventManager.java:691`: `LuaEventManager.AddEvent("OnDoTileBuilding2");`
+- `zombie/Lua/LuaEventManager.java:692`: `LuaEventManager.AddEvent("OnDoTileBuilding3");`
+- `zombie/Lua/LuaEventManager.java:693`: `LuaEventManager.AddEvent("RenderOpaqueObjectsInWorld");`
+- `zombie/Lua/LuaEventManager.java:694`: `LuaEventManager.AddEvent("OnConnectFailed");`
+- `zombie/Lua/LuaEventManager.java:695`: `LuaEventManager.AddEvent("OnConnected");`
+- `zombie/Lua/LuaEventManager.java:696`: `LuaEventManager.AddEvent("OnDisconnect");`
+- `zombie/Lua/LuaEventManager.java:697`: `LuaEventManager.AddEvent("OnConnectionStateChanged");`
+- `zombie/Lua/LuaEventManager.java:698`: `LuaEventManager.AddEvent("OnQRReceived");`
+- `zombie/Lua/LuaEventManager.java:699`: `LuaEventManager.AddEvent("OnGoogleAuthRequest");`
+- `zombie/Lua/LuaEventManager.java:700`: `LuaEventManager.AddEvent("OnScoreboardUpdate");`
+- `zombie/Lua/LuaEventManager.java:701`: `LuaEventManager.AddEvent("OnMouseMove");`
+- `zombie/Lua/LuaEventManager.java:702`: `LuaEventManager.AddEvent("OnMouseDown");`
+- `zombie/Lua/LuaEventManager.java:703`: `LuaEventManager.AddEvent("OnMouseUp");`
+- `zombie/Lua/LuaEventManager.java:704`: `LuaEventManager.AddEvent("OnRightMouseDown");`
+- `zombie/Lua/LuaEventManager.java:705`: `LuaEventManager.AddEvent("OnRightMouseUp");`
+- `zombie/Lua/LuaEventManager.java:706`: `LuaEventManager.AddEvent("OnMouseWheel");`
+- `zombie/Lua/LuaEventManager.java:707`: `LuaEventManager.AddEvent("OnNewSurvivorGroup");`
+- `zombie/Lua/LuaEventManager.java:708`: `LuaEventManager.AddEvent("OnPlayerSetSafehouse");`
+- `zombie/Lua/LuaEventManager.java:709`: `LuaEventManager.AddEvent("OnLoad");`
+- `zombie/Lua/LuaEventManager.java:710`: `LuaEventManager.AddEvent("AddXP");`
+- `zombie/Lua/LuaEventManager.java:711`: `LuaEventManager.AddEvent("LevelPerk");`
+- `zombie/Lua/LuaEventManager.java:712`: `LuaEventManager.AddEvent("OnSave");`
+- `zombie/Lua/LuaEventManager.java:713`: `LuaEventManager.AddEvent("OnMainMenuEnter");`
+- `zombie/Lua/LuaEventManager.java:714`: `LuaEventManager.AddEvent("OnGameStateEnter");`
+- `zombie/Lua/LuaEventManager.java:715`: `LuaEventManager.AddEvent("OnPreMapLoad");`
+- `zombie/Lua/LuaEventManager.java:716`: `LuaEventManager.AddEvent("OnPostFloorSquareDraw");`
+- `zombie/Lua/LuaEventManager.java:717`: `LuaEventManager.AddEvent("OnPostFloorLayerDraw");`
+- `zombie/Lua/LuaEventManager.java:718`: `LuaEventManager.AddEvent("OnPostTilesSquareDraw");`
+- `zombie/Lua/LuaEventManager.java:719`: `LuaEventManager.AddEvent("OnPostTileDraw");`
+- `zombie/Lua/LuaEventManager.java:720`: `LuaEventManager.AddEvent("OnPostWallSquareDraw");`
+- `zombie/Lua/LuaEventManager.java:721`: `LuaEventManager.AddEvent("OnPostCharactersSquareDraw");`
+- `zombie/Lua/LuaEventManager.java:722`: `LuaEventManager.AddEvent("OnCreateUI");`
+- `zombie/Lua/LuaEventManager.java:723`: `LuaEventManager.AddEvent("OnMapLoadCreateIsoObject");`
+- `zombie/Lua/LuaEventManager.java:724`: `LuaEventManager.AddEvent("OnCreateSurvivor");`
+- `zombie/Lua/LuaEventManager.java:725`: `LuaEventManager.AddEvent("OnCreatePlayer");`
+- `zombie/Lua/LuaEventManager.java:726`: `LuaEventManager.AddEvent("OnPlayerDeath");`
+- `zombie/Lua/LuaEventManager.java:727`: `LuaEventManager.AddEvent("OnZombieDead");`
+- `zombie/Lua/LuaEventManager.java:728`: `LuaEventManager.AddEvent("OnCharacterDeath");`
+- `zombie/Lua/LuaEventManager.java:729`: `LuaEventManager.AddEvent("OnCharacterMeet");`
+- `zombie/Lua/LuaEventManager.java:730`: `LuaEventManager.AddEvent("OnSpawnRegionsLoaded");`
+- `zombie/Lua/LuaEventManager.java:731`: `LuaEventManager.AddEvent("OnPostMapLoad");`
+- `zombie/Lua/LuaEventManager.java:732`: `LuaEventManager.AddEvent("OnAIStateExecute");`
+- `zombie/Lua/LuaEventManager.java:733`: `LuaEventManager.AddEvent("OnAIStateEnter");`
+- `zombie/Lua/LuaEventManager.java:734`: `LuaEventManager.AddEvent("OnAIStateExit");`
+- `zombie/Lua/LuaEventManager.java:735`: `LuaEventManager.AddEvent("OnAIStateChange");`
+- `zombie/Lua/LuaEventManager.java:736`: `LuaEventManager.AddEvent("OnPlayerMove");`
+- `zombie/Lua/LuaEventManager.java:737`: `LuaEventManager.AddEvent("OnInitWorld");`
+- `zombie/Lua/LuaEventManager.java:738`: `LuaEventManager.AddEvent("OnNewGame");`
+- `zombie/Lua/LuaEventManager.java:739`: `LuaEventManager.AddEvent("OnIsoThumpableLoad");`
+- `zombie/Lua/LuaEventManager.java:740`: `LuaEventManager.AddEvent("OnIsoThumpableSave");`
+- `zombie/Lua/LuaEventManager.java:741`: `LuaEventManager.AddEvent("ReuseGridsquare");`
+- `zombie/Lua/LuaEventManager.java:742`: `LuaEventManager.AddEvent("LoadGridsquare");`
+- `zombie/Lua/LuaEventManager.java:743`: `LuaEventManager.AddEvent("LoadChunk");`
+- `zombie/Lua/LuaEventManager.java:744`: `LuaEventManager.AddEvent("EveryOneMinute");`
+- `zombie/Lua/LuaEventManager.java:745`: `LuaEventManager.AddEvent("EveryTenMinutes");`
+- `zombie/Lua/LuaEventManager.java:746`: `LuaEventManager.AddEvent("EveryDays");`
+- `zombie/Lua/LuaEventManager.java:747`: `LuaEventManager.AddEvent("EveryHours");`
+- `zombie/Lua/LuaEventManager.java:748`: `LuaEventManager.AddEvent("OnDusk");`
+- `zombie/Lua/LuaEventManager.java:749`: `LuaEventManager.AddEvent("OnDawn");`
+- `zombie/Lua/LuaEventManager.java:750`: `LuaEventManager.AddEvent("OnEquipPrimary");`
+- `zombie/Lua/LuaEventManager.java:751`: `LuaEventManager.AddEvent("OnEquipSecondary");`
+- `zombie/Lua/LuaEventManager.java:752`: `LuaEventManager.AddEvent("OnClothingUpdated");`
+- `zombie/Lua/LuaEventManager.java:753`: `LuaEventManager.AddEvent("OnWeatherPeriodStart");`
+- `zombie/Lua/LuaEventManager.java:754`: `LuaEventManager.AddEvent("OnWeatherPeriodStage");`
+- `zombie/Lua/LuaEventManager.java:755`: `LuaEventManager.AddEvent("OnWeatherPeriodComplete");`
+- `zombie/Lua/LuaEventManager.java:756`: `LuaEventManager.AddEvent("OnWeatherPeriodStop");`
+- `zombie/Lua/LuaEventManager.java:757`: `LuaEventManager.AddEvent("OnRainStart");`
+- `zombie/Lua/LuaEventManager.java:758`: `LuaEventManager.AddEvent("OnRainStop");`
+- `zombie/Lua/LuaEventManager.java:759`: `LuaEventManager.AddEvent("OnAmbientSound");`
+- `zombie/Lua/LuaEventManager.java:760`: `LuaEventManager.AddEvent("OnWorldSound");`
+- `zombie/Lua/LuaEventManager.java:761`: `LuaEventManager.AddEvent("OnResetLua");`
+- `zombie/Lua/LuaEventManager.java:762`: `LuaEventManager.AddEvent("OnModsModified");`
+- `zombie/Lua/LuaEventManager.java:763`: `LuaEventManager.AddEvent("OnSeeNewRoom");`
+- `zombie/Lua/LuaEventManager.java:764`: `LuaEventManager.AddEvent("OnNewFire");`
+- `zombie/Lua/LuaEventManager.java:765`: `LuaEventManager.AddEvent("OnFillContainer");`
+- `zombie/Lua/LuaEventManager.java:766`: `LuaEventManager.AddEvent("OnChangeWeather");`
+- `zombie/Lua/LuaEventManager.java:767`: `LuaEventManager.AddEvent("OnRenderTick");`
+- `zombie/Lua/LuaEventManager.java:768`: `LuaEventManager.AddEvent("OnDestroyIsoThumpable");`
+- `zombie/Lua/LuaEventManager.java:769`: `LuaEventManager.AddEvent("OnPostSave");`
+- `zombie/Lua/LuaEventManager.java:770`: `LuaEventManager.AddEvent("OnResolutionChange");`
+- `zombie/Lua/LuaEventManager.java:771`: `LuaEventManager.AddEvent("OnWaterAmountChange");`
+- `zombie/Lua/LuaEventManager.java:772`: `LuaEventManager.AddEvent("OnClientCommand");`
+- `zombie/Lua/LuaEventManager.java:773`: `LuaEventManager.AddEvent("OnServerCommand");`
+- `zombie/Lua/LuaEventManager.java:774`: `LuaEventManager.AddEvent("OnProcessTransaction");`
+- `zombie/Lua/LuaEventManager.java:775`: `LuaEventManager.AddEvent("OnProcessAction");`
+- `zombie/Lua/LuaEventManager.java:776`: `LuaEventManager.AddEvent("OnContainerUpdate");`
+- `zombie/Lua/LuaEventManager.java:777`: `LuaEventManager.AddEvent("OnObjectAdded");`
+- `zombie/Lua/LuaEventManager.java:778`: `LuaEventManager.AddEvent("OnObjectAboutToBeRemoved");`
+- `zombie/Lua/LuaEventManager.java:779`: `LuaEventManager.AddEvent("onLoadModDataFromServer");`
+- `zombie/Lua/LuaEventManager.java:780`: `LuaEventManager.AddEvent("OnGameTimeLoaded");`
+- `zombie/Lua/LuaEventManager.java:781`: `LuaEventManager.AddEvent("OnCGlobalObjectSystemInit");`
+- `zombie/Lua/LuaEventManager.java:782`: `LuaEventManager.AddEvent("OnSGlobalObjectSystemInit");`
+- `zombie/Lua/LuaEventManager.java:783`: `LuaEventManager.AddEvent("OnWorldMessage");`
+- `zombie/Lua/LuaEventManager.java:784`: `LuaEventManager.AddEvent("OnKeyKeepPressed");`
+- `zombie/Lua/LuaEventManager.java:785`: `LuaEventManager.AddEvent("SendCustomModData");`
+- `zombie/Lua/LuaEventManager.java:786`: `LuaEventManager.AddEvent("ServerPinged");`
+- `zombie/Lua/LuaEventManager.java:787`: `LuaEventManager.AddEvent("OnServerStarted");`
+- `zombie/Lua/LuaEventManager.java:788`: `LuaEventManager.AddEvent("OnLoadedTileDefinitions");`
+- `zombie/Lua/LuaEventManager.java:789`: `LuaEventManager.AddEvent("OnPostRender");`
+- `zombie/Lua/LuaEventManager.java:790`: `LuaEventManager.AddEvent("DoSpecialTooltip");`
+- `zombie/Lua/LuaEventManager.java:791`: `LuaEventManager.AddEvent("OnCoopJoinFailed");`
+- `zombie/Lua/LuaEventManager.java:792`: `LuaEventManager.AddEvent("OnServerWorkshopItems");`
+- `zombie/Lua/LuaEventManager.java:793`: `LuaEventManager.AddEvent("OnVehicleDamageTexture");`
+- `zombie/Lua/LuaEventManager.java:794`: `LuaEventManager.AddEvent("OnCustomUIKey");`
+- `zombie/Lua/LuaEventManager.java:795`: `LuaEventManager.AddEvent("OnCustomUIKeyPressed");`
+- `zombie/Lua/LuaEventManager.java:796`: `LuaEventManager.AddEvent("OnCustomUIKeyReleased");`
+- `zombie/Lua/LuaEventManager.java:797`: `LuaEventManager.AddEvent("OnDeviceText");`
+- `zombie/Lua/LuaEventManager.java:798`: `LuaEventManager.AddEvent("OnRadioInteraction");`
+- `zombie/Lua/LuaEventManager.java:799`: `LuaEventManager.AddEvent("OnLoadRadioScripts");`
+- `zombie/Lua/LuaEventManager.java:800`: `LuaEventManager.AddEvent("OnAcceptInvite");`
+- `zombie/Lua/LuaEventManager.java:801`: `LuaEventManager.AddEvent("OnCoopServerMessage");`
+- `zombie/Lua/LuaEventManager.java:802`: `LuaEventManager.AddEvent("OnReceiveUserlog");`
+- `zombie/Lua/LuaEventManager.java:803`: `LuaEventManager.AddEvent("OnAdminMessage");`
+- `zombie/Lua/LuaEventManager.java:804`: `LuaEventManager.AddEvent("ReceiveFactionInvite");`
+- `zombie/Lua/LuaEventManager.java:805`: `LuaEventManager.AddEvent("AcceptedFactionInvite");`
+- `zombie/Lua/LuaEventManager.java:806`: `LuaEventManager.AddEvent("ReceiveSafehouseInvite");`
+- `zombie/Lua/LuaEventManager.java:807`: `LuaEventManager.AddEvent("AcceptedSafehouseInvite");`
+- `zombie/Lua/LuaEventManager.java:808`: `LuaEventManager.AddEvent("ViewTickets");`
+- `zombie/Lua/LuaEventManager.java:809`: `LuaEventManager.AddEvent("ViewBannedIPs");`
+- `zombie/Lua/LuaEventManager.java:810`: `LuaEventManager.AddEvent("ViewBannedSteamIDs");`
+- `zombie/Lua/LuaEventManager.java:811`: `LuaEventManager.AddEvent("SyncFaction");`
+- `zombie/Lua/LuaEventManager.java:812`: `LuaEventManager.AddEvent("SyncFactionServer");`
+- `zombie/Lua/LuaEventManager.java:813`: `LuaEventManager.AddEvent("RefreshCheats");`
+- `zombie/Lua/LuaEventManager.java:814`: `LuaEventManager.AddEvent("OnReceiveItemListNet");`
+- `zombie/Lua/LuaEventManager.java:815`: `LuaEventManager.AddEvent("OnMiniScoreboardUpdate");`
+- `zombie/Lua/LuaEventManager.java:816`: `LuaEventManager.AddEvent("OnSafehousesChanged");`
+- `zombie/Lua/LuaEventManager.java:817`: `LuaEventManager.AddEvent("OnWarUpdate");`
+- `zombie/Lua/LuaEventManager.java:818`: `LuaEventManager.AddEvent("RequestTrade");`
+- `zombie/Lua/LuaEventManager.java:819`: `LuaEventManager.AddEvent("AcceptedTrade");`
+- `zombie/Lua/LuaEventManager.java:820`: `LuaEventManager.AddEvent("RequestMedicalCheck");`
+- `zombie/Lua/LuaEventManager.java:821`: `LuaEventManager.AddEvent("AcceptedMedicalCheck");`
+- `zombie/Lua/LuaEventManager.java:822`: `LuaEventManager.AddEvent("TradingUIAddItem");`
+- `zombie/Lua/LuaEventManager.java:823`: `LuaEventManager.AddEvent("TradingUIRemoveItem");`
+- `zombie/Lua/LuaEventManager.java:824`: `LuaEventManager.AddEvent("TradingUIUpdateState");`
+- `zombie/Lua/LuaEventManager.java:825`: `LuaEventManager.AddEvent("OnGridBurnt");`
+- `zombie/Lua/LuaEventManager.java:826`: `LuaEventManager.AddEvent("OnPreDistributionMerge");`
+- `zombie/Lua/LuaEventManager.java:827`: `LuaEventManager.AddEvent("OnDistributionMerge");`
+- `zombie/Lua/LuaEventManager.java:828`: `LuaEventManager.AddEvent("OnPostDistributionMerge");`
+- `zombie/Lua/LuaEventManager.java:829`: `LuaEventManager.AddEvent("MngInvReceiveItems");`
+- `zombie/Lua/LuaEventManager.java:830`: `LuaEventManager.AddEvent("OnTileRemoved");`
+- `zombie/Lua/LuaEventManager.java:831`: `LuaEventManager.AddEvent("OnServerStartSaving");`
+- `zombie/Lua/LuaEventManager.java:832`: `LuaEventManager.AddEvent("OnServerFinishSaving");`
+- `zombie/Lua/LuaEventManager.java:833`: `LuaEventManager.AddEvent("OnMechanicActionDone");`
+- `zombie/Lua/LuaEventManager.java:834`: `LuaEventManager.AddEvent("OnClimateTick");`
+- `zombie/Lua/LuaEventManager.java:835`: `LuaEventManager.AddEvent("OnThunderEvent");`
+- `zombie/Lua/LuaEventManager.java:836`: `LuaEventManager.AddEvent("OnEnterVehicle");`
+- `zombie/Lua/LuaEventManager.java:837`: `LuaEventManager.AddEvent("OnSteamGameJoin");`
+- `zombie/Lua/LuaEventManager.java:838`: `LuaEventManager.AddEvent("OnTabAdded");`
+- `zombie/Lua/LuaEventManager.java:839`: `LuaEventManager.AddEvent("OnSetDefaultTab");`
+- `zombie/Lua/LuaEventManager.java:840`: `LuaEventManager.AddEvent("OnTabRemoved");`
+- `zombie/Lua/LuaEventManager.java:841`: `LuaEventManager.AddEvent("OnAddMessage");`
+- `zombie/Lua/LuaEventManager.java:842`: `LuaEventManager.AddEvent("SwitchChatStream");`
+- `zombie/Lua/LuaEventManager.java:843`: `LuaEventManager.AddEvent("OnChatWindowInit");`
+- `zombie/Lua/LuaEventManager.java:844`: `LuaEventManager.AddEvent("OnAlertMessage");`
+- `zombie/Lua/LuaEventManager.java:845`: `LuaEventManager.AddEvent("OnInitSeasons");`
+- `zombie/Lua/LuaEventManager.java:846`: `LuaEventManager.AddEvent("OnClimateTickDebug");`
+- `zombie/Lua/LuaEventManager.java:847`: `LuaEventManager.AddEvent("OnInitModdedWeatherStage");`
+- `zombie/Lua/LuaEventManager.java:848`: `LuaEventManager.AddEvent("OnUpdateModdedWeatherStage");`
+- `zombie/Lua/LuaEventManager.java:849`: `LuaEventManager.AddEvent("OnClimateManagerInit");`
+- `zombie/Lua/LuaEventManager.java:850`: `LuaEventManager.AddEvent("OnPressReloadButton");`
+- `zombie/Lua/LuaEventManager.java:851`: `LuaEventManager.AddEvent("OnPressRackButton");`
+- `zombie/Lua/LuaEventManager.java:852`: `LuaEventManager.AddEvent("OnPressWalkTo");`
+- `zombie/Lua/LuaEventManager.java:853`: `LuaEventManager.AddEvent("OnHitZombie");`
+- `zombie/Lua/LuaEventManager.java:854`: `LuaEventManager.AddEvent("OnBeingHitByZombie");`
+- `zombie/Lua/LuaEventManager.java:855`: `LuaEventManager.AddEvent("OnServerStatisticReceived");`
+- `zombie/Lua/LuaEventManager.java:856`: `LuaEventManager.AddEvent("OnDynamicMovableRecipe");`
+- `zombie/Lua/LuaEventManager.java:857`: `LuaEventManager.AddEvent("OnInitGlobalModData");`
+- `zombie/Lua/LuaEventManager.java:858`: `LuaEventManager.AddEvent("OnReceiveGlobalModData");`
+- `zombie/Lua/LuaEventManager.java:859`: `LuaEventManager.AddEvent("OnInitRecordedMedia");`
+- `zombie/Lua/LuaEventManager.java:860`: `LuaEventManager.AddEvent("onUpdateIcon");`
+- `zombie/Lua/LuaEventManager.java:861`: `LuaEventManager.AddEvent("preAddForageDefs");`
+- `zombie/Lua/LuaEventManager.java:862`: `LuaEventManager.AddEvent("preAddSkillDefs");`
+- `zombie/Lua/LuaEventManager.java:863`: `LuaEventManager.AddEvent("preAddZoneDefs");`
+- `zombie/Lua/LuaEventManager.java:864`: `LuaEventManager.AddEvent("preAddCatDefs");`
+- `zombie/Lua/LuaEventManager.java:865`: `LuaEventManager.AddEvent("preAddItemDefs");`
+- `zombie/Lua/LuaEventManager.java:866`: `LuaEventManager.AddEvent("onAddForageDefs");`
+- `zombie/Lua/LuaEventManager.java:867`: `LuaEventManager.AddEvent("onFillSearchIconContextMenu");`
+- `zombie/Lua/LuaEventManager.java:868`: `LuaEventManager.AddEvent("onItemFall");`
+- `zombie/Lua/LuaEventManager.java:869`: `LuaEventManager.AddEvent("OnTemplateTextInit");`
+- `zombie/Lua/LuaEventManager.java:870`: `LuaEventManager.AddEvent("OnPlayerGetDamage");`
+- `zombie/Lua/LuaEventManager.java:871`: `LuaEventManager.AddEvent("OnWeaponHitThumpable");`
+- `zombie/Lua/LuaEventManager.java:872`: `LuaEventManager.AddEvent("OnFishingActionMPUpdate");`
+- `zombie/Lua/LuaEventManager.java:873`: `LuaEventManager.AddEvent("OnThrowableExplode");`
+- `zombie/Lua/LuaEventManager.java:874`: `LuaEventManager.AddEvent("OnSourceWindowFileReload");`
+- `zombie/Lua/LuaEventManager.java:875`: `LuaEventManager.AddEvent("OnSpawnVehicleStart");`
+- `zombie/Lua/LuaEventManager.java:876`: `LuaEventManager.AddEvent("OnSpawnVehicleEnd");`
+- `zombie/Lua/LuaEventManager.java:877`: `LuaEventManager.AddEvent("OnMovingObjectCrop");`
+- `zombie/Lua/LuaEventManager.java:878`: `LuaEventManager.AddEvent("OnOverrideSearchManager");`
+- `zombie/Lua/LuaEventManager.java:879`: `LuaEventManager.AddEvent("OnSleepingTick");`
+- `zombie/Lua/LuaEventManager.java:880`: `LuaEventManager.AddEvent("OnRolesReceived");`
+- `zombie/Lua/LuaEventManager.java:881`: `LuaEventManager.AddEvent("OnNetworkUsersReceived");`
+- `zombie/Lua/LuaEventManager.java:882`: `LuaEventManager.AddEvent("OnServerCustomizationDataReceived");`
+- `zombie/Lua/LuaEventManager.java:883`: `LuaEventManager.AddEvent("OnDeadBodySpawn");`
+- `zombie/Lua/LuaEventManager.java:884`: `LuaEventManager.AddEvent("OnAnimalTracks");`
+- `zombie/Lua/LuaEventManager.java:885`: `LuaEventManager.AddEvent("OnItemFound");`
+- `zombie/Lua/LuaEventManager.java:886`: `LuaEventManager.AddEvent("SetDragItem");`
+- `zombie/Lua/LuaEventManager.java:887`: `LuaEventManager.AddEvent("OnSteamServerResponded");`
+- `zombie/Lua/LuaEventManager.java:888`: `LuaEventManager.AddEvent("OnSteamServerResponded2");`
+- `zombie/Lua/LuaEventManager.java:889`: `LuaEventManager.AddEvent("OnSteamServerFailedToRespond2");`
+- `zombie/Lua/LuaEventManager.java:890`: `LuaEventManager.AddEvent("OnSteamRulesRefreshComplete");`
+- `zombie/Lua/LuaEventManager.java:891`: `LuaEventManager.AddEvent("OnSteamRefreshInternetServers");`
+- `zombie/Lua/LuaEventManager.java:892`: `LuaEventManager.AddEvent("OptionControllerButtonStyleChanged");`
+- `zombie/Lua/LuaEventManager.java:893`: `LuaEventManager.AddEvent("OptionGamepadBindingPresetChanged");`
+- `zombie/Lua/LuaEventManager.java:899`: `public static void register(Platform platform, KahluaTable environment) {`
+- `zombie/Lua/LuaEventManager.java:900`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaEventManager.java:902`: `LuaEventManager.AddEvents();`
+- `zombie/Lua/LuaHookManager.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/LuaHookManager.java:14`: `import zombie.Lua.LuaManager;`
+- `zombie/Lua/LuaHookManager.java:33`: `return e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaHookManager.java:42`: `return e.trigger(LuaManager.env, LuaManager.caller, a);`
+- `zombie/Lua/LuaHookManager.java:52`: `return e.trigger(LuaManager.env, LuaManager.caller, b);`
+- `zombie/Lua/LuaHookManager.java:63`: `return e.trigger(LuaManager.env, LuaManager.caller, c);`
+- `zombie/Lua/LuaHookManager.java:75`: `return e.trigger(LuaManager.env, LuaManager.caller, d);`
+- `zombie/Lua/LuaHookManager.java:88`: `return e.trigger(LuaManager.env, LuaManager.caller, f);`
+- `zombie/Lua/LuaHookManager.java:102`: `return e.trigger(LuaManager.env, LuaManager.caller, g);`
+- `zombie/Lua/LuaHookManager.java:114`: `Object o = LuaManager.env.rawget("Hook");`
+- `zombie/Lua/LuaHookManager.java:115`: `if (o instanceof KahluaTable) {`
+- `zombie/Lua/LuaHookManager.java:116`: `KahluaTable table = (KahluaTable)o;`
+- `zombie/Lua/LuaHookManager.java:117`: `event.register(LuaManager.platform, table);`
+- `zombie/Lua/LuaHookManager.java:158`: `public static void register(Platform platform, KahluaTable environment) {`
+- `zombie/Lua/LuaHookManager.java:159`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:105`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `zombie/Lua/LuaManager.java:110`: `import se.krka.kahlua.integration.expose.LuaJavaClassExposer;`
+- `zombie/Lua/LuaManager.java:111`: `import se.krka.kahlua.integration.expose.LuaJavaInvoker;`
+- `zombie/Lua/LuaManager.java:113`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/Lua/LuaManager.java:117`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/LuaManager.java:118`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/Lua/LuaManager.java:119`: `import se.krka.kahlua.vm.KahluaThread;`
+- `zombie/Lua/LuaManager.java:120`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/Lua/LuaManager.java:134`: `import zombie.Lua.KahluaArrayConverter;`
+- `zombie/Lua/LuaManager.java:135`: `import zombie.Lua.KahluaNumberConverter;`
+- `zombie/Lua/LuaManager.java:136`: `import zombie.Lua.LuaEventManager;`
+- `zombie/Lua/LuaManager.java:690`: `import zombie.network.PZNetKahluaTableImpl;`
+- `zombie/Lua/LuaManager.java:1031`: `public final class LuaManager {`
+- `zombie/Lua/LuaManager.java:1032`: `public static KahluaConverterManager converterManager = new KahluaConverterManager();`
+- `zombie/Lua/LuaManager.java:1034`: `public static KahluaTable env;`
+- `zombie/Lua/LuaManager.java:1035`: `public static KahluaThread thread;`
+- `zombie/Lua/LuaManager.java:1036`: `public static KahluaThread debugthread;`
+- `zombie/Lua/LuaManager.java:1039`: `public static Exposer exposer;`
+- `zombie/Lua/LuaManager.java:1050`: `private static KahluaArrayConverter arrayConverter;`
+- `zombie/Lua/LuaManager.java:1051`: `private static final HashSet<KahluaTable> s_wiping;`
+- `zombie/Lua/LuaManager.java:1053`: `public static void outputTable(KahluaTable t, int nTabs) {`
+- `zombie/Lua/LuaManager.java:1056`: `private static void wipeRecurse(KahluaTable table) {`
+- `zombie/Lua/LuaManager.java:1064`: `KahluaTableIterator it = table.iterator();`
+- `zombie/Lua/LuaManager.java:1067`: `if (!(object instanceof KahluaTable)) continue;`
+- `zombie/Lua/LuaManager.java:1068`: `KahluaTable table1 = (KahluaTable)object;`
+- `zombie/Lua/LuaManager.java:1069`: `LuaManager.wipeRecurse(table1);`
+- `zombie/Lua/LuaManager.java:1086`: `LuaManager.wipeRecurse(env);`
+- `zombie/Lua/LuaManager.java:1089`: `converterManager = new KahluaConverterManager();`
+- `zombie/Lua/LuaManager.java:1091`: `LuaManager.thread.reset = true;`
+- `zombie/Lua/LuaManager.java:1093`: `thread = new KahluaThread(platform, env);`
+- `zombie/Lua/LuaManager.java:1094`: `debugthread = new KahluaThread(platform, env);`
+- `zombie/Lua/LuaManager.java:1095`: `LuaManager.thread.debugOwnerThread = Thread.currentThread();`
+- `zombie/Lua/LuaManager.java:1096`: `LuaManager.debugthread.debugOwnerThread = Thread.currentThread();`
+- `zombie/Lua/LuaManager.java:1100`: `if (exposer != null) {`
+- `zombie/Lua/LuaManager.java:1101`: `exposer.destroy();`
+- `zombie/Lua/LuaManager.java:1103`: `exposer = new Exposer(converterManager, platform, env);`
+- `zombie/Lua/LuaManager.java:1108`: `KahluaNumberConverter.install(converterManager);`
+- `zombie/Lua/LuaManager.java:1109`: `arrayConverter = new KahluaArrayConverter(platform, converterManager);`
+- `zombie/Lua/LuaManager.java:1111`: `LuaEventManager.register(platform, env);`
+- `zombie/Lua/LuaManager.java:1117`: `exposer.exposeAll();`
+- `zombie/Lua/LuaManager.java:1118`: `LuaManager.exposer.typeMap.put("function", LuaClosure.class);`
+- `zombie/Lua/LuaManager.java:1119`: `LuaManager.exposer.typeMap.put("table", KahluaTable.class);`
+- `zombie/Lua/LuaManager.java:1120`: `LuaManager.outputTable(env, 0);`
+- `zombie/Lua/LuaManager.java:1124`: `LuaManager.LoadDirBase(sub, false);`
+- `zombie/Lua/LuaManager.java:1134`: `LuaManager.searchFolders(ZomboidFileSystem.instance.base.lowercaseUri, fo);`
+- `zombie/Lua/LuaManager.java:1160`: `LuaManager.searchFolders(lowercaseURI, canonicalSubdir);`
+- `zombie/Lua/LuaManager.java:1173`: `LuaManager.searchFolders(lowercaseURI, canonicalSubdir);`
+- `zombie/Lua/LuaManager.java:1195`: `LuaManager.RunLua(absPath);`
+- `zombie/Lua/LuaManager.java:1228`: `LuaManager.initChecksum();`
+- `zombie/Lua/LuaManager.java:1229`: `LuaManager.LoadDirBase("shared");`
+- `zombie/Lua/LuaManager.java:1230`: `LuaManager.LoadDirBase("client");`
+- `zombie/Lua/LuaManager.java:1237`: `LuaManager.searchFolders(base, new File(fo.getCanonicalFile().getAbsolutePath() + File.separator + internalNames[i]));`
+- `zombie/Lua/LuaManager.java:1278`: `KahluaTable tab = env;`
+- `zombie/Lua/LuaManager.java:1280`: `tab = (KahluaTable)env.rawget(split[n]);`
+- `zombie/Lua/LuaManager.java:1286`: `KahluaTable adj = (KahluaTable)env.rawget("AdjacentFreeTileFinder");`
+- `zombie/Lua/LuaManager.java:1292`: `return LuaManager.RunLua(filename, false);`
+- `zombie/Lua/LuaManager.java:1306`: `Object object = LuaManager.RunLuaInternal(filename, bRewriteEvents);`
+- `zombie/Lua/LuaManager.java:1337`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, "Error found in LUA file: " + filename, (Object)null);`
+- `zombie/Lua/LuaManager.java:1371`: `return LuaManager.getFunctionObject(functionName, DebugType.General);`
+- `zombie/Lua/LuaManager.java:1382`: `KahluaTable table1 = env;`
+- `zombie/Lua/LuaManager.java:1387`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/Lua/LuaManager.java:1393`: `KahluaTable object2 = (KahluaTable)object;`
+- `zombie/Lua/LuaManager.java:1411`: `return LuaManager.getTableObject(tableName, DebugType.General);`
+- `zombie/Lua/LuaManager.java:1422`: `KahluaTable table1 = env;`
+- `zombie/Lua/LuaManager.java:1427`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/Lua/LuaManager.java:1433`: `KahluaTable object2 = (KahluaTable)object;`
+- `zombie/Lua/LuaManager.java:1440`: `if (tableObj instanceof KahluaTable) {`
+- `zombie/Lua/LuaManager.java:1458`: `private static void exposeKeyboardKeys(KahluaTable baseContainer) {`
+- `zombie/Lua/LuaManager.java:1460`: `if (!(obj instanceof KahluaTable)) {`
+- `zombie/Lua/LuaManager.java:1463`: `KahluaTable kb = (KahluaTable)obj;`
+- `zombie/Lua/LuaManager.java:1476`: `private static void exposeMouseButtons(KahluaTable baseContainer) {`
+- `zombie/Lua/LuaManager.java:1478`: `if (!(obj instanceof KahluaTable)) {`
+- `zombie/Lua/LuaManager.java:1481`: `KahluaTable kb = (KahluaTable)obj;`
+- `zombie/Lua/LuaManager.java:1495`: `private static void exposeLuaCalendar() {`
+- `zombie/Lua/LuaManager.java:1496`: `KahluaTable luaCalendarTable = (KahluaTable)env.rawget("PZCalendar");`
+- `zombie/Lua/LuaManager.java:1528`: `public static KahluaTable copyTable(KahluaTable from) {`
+- `zombie/Lua/LuaManager.java:1529`: `return LuaManager.copyTable(null, from);`
+- `zombie/Lua/LuaManager.java:1532`: `public static KahluaTable copyTable(KahluaTable to, KahluaTable from) {`
+- `zombie/Lua/LuaManager.java:1541`: `KahluaTableIterator it = from.iterator();`
+- `zombie/Lua/LuaManager.java:1545`: `if (value instanceof KahluaTable) {`
+- `zombie/Lua/LuaManager.java:1546`: `KahluaTable kahluaTable = (KahluaTable)value;`
+- `zombie/Lua/LuaManager.java:1547`: `to.rawset(key, (Object)LuaManager.copyTable(null, kahluaTable));`
+- `zombie/Lua/LuaManager.java:1557`: `if (!KahluaThread.isLuaMainloop(stackTraceElementsRaw[i])) continue;`
+- `zombie/Lua/LuaManager.java:1559`: `StackTraceElement[] luaStackTrace = LuaManager.getLuaStackStrace(null);`
+- `zombie/Lua/LuaManager.java:1568`: `KahluaThread thread2 = UIManager.getDefaultThread();`
+- `zombie/Lua/LuaManager.java:1592`: `LuaCallFrame[] callFrames = LuaManager.getLuaStackTraceCallFrames(coroutine);`
+- `zombie/Lua/LuaManager.java:1593`: `String[] rawResult = PZArrayUtil.arrayConvert(new String[callFrames.length], callFrames, KahluaUtil::rawTostring2);`
+- `zombie/Lua/LuaManager.java:1598`: `LuaCallFrame[] callFrames = LuaManager.getLuaStackTraceCallFrames(coroutine);`
+- `zombie/Lua/LuaManager.java:1599`: `StackTraceElement[] elements = PZArrayUtil.arrayConvert(new StackTraceElement[callFrames.length], callFrames, KahluaUtil::rawToStackTraceElement);`
+- `zombie/Lua/LuaManager.java:1620`: `private final HashSet<Class<?>> exposed = new LinkedHashSet();`
+- `zombie/Lua/LuaManager.java:1622`: `public Exposer(KahluaConverterManager manager, Platform platform, KahluaTable environment) {`
+- `zombie/Lua/LuaManager.java:1626`: `public void exposeAll() {`
+- `zombie/Lua/LuaManager.java:1658`: `this.setExposed(KahluaUtil.class);`
+- `zombie/Lua/LuaManager.java:2151`: `this.setExposed(LuaEventManager.class);`
+- `zombie/Lua/LuaManager.java:2606`: `this.exposeMethod(Class.class, Class.class.getMethod("getName", new Class[0]), env);`
+- `zombie/Lua/LuaManager.java:2607`: `this.exposeMethod(Class.class, Class.class.getMethod("getSimpleName", new Class[0]), env);`
+- `zombie/Lua/LuaManager.java:2632`: `for (Class<?> clazz : this.exposed) {`
+- `zombie/Lua/LuaManager.java:2633`: `this.exposeLikeJavaRecursively(clazz, env);`
+- `zombie/Lua/LuaManager.java:2635`: `this.exposeGlobalFunctions(new GlobalObject());`
+- `zombie/Lua/LuaManager.java:2636`: `LuaManager.exposeKeyboardKeys(env);`
+- `zombie/Lua/LuaManager.java:2637`: `LuaManager.exposeMouseButtons(env);`
+- `zombie/Lua/LuaManager.java:2638`: `LuaManager.exposeLuaCalendar();`
+- `zombie/Lua/LuaManager.java:2642`: `this.exposed.add(clazz);`
+- `zombie/Lua/LuaManager.java:2650`: `return this.exposed.contains(clazz);`
+- `zombie/Lua/LuaManager.java:2710`: `DebugType.General.printException(e, LogSeverity.Error, "LuaManager.loadZomboidModel> Exception thrown loading model: " + name + " mesh:" + mesh + " tex:" + tex + " shader:" + (String)shader + " isStatic:" + bStatic, new Object[0]);`
+- `zombie/Lua/LuaManager.java:2830`: `public static KahluaTable convertToPZNetTable(KahluaTable table) {`
+- `zombie/Lua/LuaManager.java:2831`: `PZNetKahluaTableImpl netTable = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/Lua/LuaManager.java:2832`: `KahluaTableIterator it = table.iterator();`
+- `zombie/Lua/LuaManager.java:2844`: `if (LuaManager.exposer.typeMap.containsKey(name)) {`
+- `zombie/Lua/LuaManager.java:2845`: `return ((Class)LuaManager.exposer.typeMap.get(name)).isInstance(obj);`
+- `zombie/Lua/LuaManager.java:2853`: `if (name.equals("PZNetKahluaTableImpl") && obj instanceof PZNetKahluaTableImpl) {`
+- `zombie/Lua/LuaManager.java:2856`: `return name.equals("KahluaTableImpl") && obj instanceof KahluaTableImpl;`
+- `zombie/Lua/LuaManager.java:2861`: `if (!KahluaUtil.isUserdata(o)) {`
+- `zombie/Lua/LuaManager.java:2862`: `KahluaTable table;`
+- `zombie/Lua/LuaManager.java:2864`: `if (o instanceof KahluaTable && (typeObject = (table = (KahluaTable)o).rawget("Type")) instanceof String) {`
+- `zombie/Lua/LuaManager.java:2868`: `return KahluaUtil.type(o);`
+- `zombie/Lua/LuaManager.java:2934`: `public static KahluaTable getPerformanceLocal() {`
+- `zombie/Lua/LuaManager.java:2939`: `public static KahluaTable getNetworkLocal() {`
+- `zombie/Lua/LuaManager.java:2944`: `public static KahluaTable getGameLocal() {`
+- `zombie/Lua/LuaManager.java:2949`: `public static KahluaTable getPerformanceRemote() {`
+- `zombie/Lua/LuaManager.java:2954`: `public static KahluaTable getNetworkRemote() {`
+- `zombie/Lua/LuaManager.java:2959`: `public static KahluaTable getGameRemote() {`
+- `zombie/Lua/LuaManager.java:2969`: `public static KahluaTable getMPStatus() {`
+- `zombie/Lua/LuaManager.java:3102`: `public static void setupRole(Role role, String description, Color color, KahluaTable capabilitiesRaw) {`
+- `zombie/Lua/LuaManager.java:3104`: `KahluaTableIterator it = capabilitiesRaw.iterator();`
+- `zombie/Lua/LuaManager.java:3312`: `if (LuaManager.exposer.typeMap.containsKey(name)) {`
+- `zombie/Lua/LuaManager.java:3313`: `Class c = (Class)LuaManager.exposer.typeMap.get(name);`
+- `zombie/Lua/LuaManager.java:3442`: `LuaEventManager.triggerEvent("OnCreatePlayer", 0, IsoPlayer.players[0]);`
+- `zombie/Lua/LuaManager.java:3504`: `return LuaManager.RunLua(filename, true);`
+- `zombie/Lua/LuaManager.java:3515`: `return LuaManager.RunLua((String)filename, true);`
+- `zombie/Lua/LuaManager.java:3526`: `public static KahluaTable getServerSpawnRegions() {`
+- `zombie/Lua/LuaManager.java:3602`: `public static KahluaTable getLatestSave() {`
+- `zombie/Lua/LuaManager.java:3604`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:3628`: `int i = LuaManager.thread.currentCoroutine.getCallframeTop() - 1;`
+- `zombie/Lua/LuaManager.java:3632`: `LuaCallFrame f = LuaManager.thread.currentCoroutine.getCallFrame(i);`
+- `zombie/Lua/LuaManager.java:3640`: `public static void toggleBreakOnChange(KahluaTable table, Object key) {`
+- `zombie/Lua/LuaManager.java:3652`: `public static void toggleBreakOnRead(KahluaTable table, Object key) {`
+- `zombie/Lua/LuaManager.java:3730`: `public static boolean hasDataReadBreakpoint(KahluaTable table, Object key) {`
+- `zombie/Lua/LuaManager.java:3735`: `public static boolean hasDataBreakpoint(KahluaTable table, Object key) {`
+- `zombie/Lua/LuaManager.java:3820`: `public static KahluaTable createRegionFile() {`
+- `zombie/Lua/LuaManager.java:3821`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:3837`: `KahluaTable region = platform.newTable();`
+- `zombie/Lua/LuaManager.java:3847`: `public static KahluaTable getMapDirectoryTable() {`
+- `zombie/Lua/LuaManager.java:3848`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:3976`: `public static KahluaTable getServerList() {`
+- `zombie/Lua/LuaManager.java:3978`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:4009`: `@LuaMethod(name="transformIntoKahluaTable", global=true)`
+- `zombie/Lua/LuaManager.java:4010`: `public static KahluaTable transformIntoKahluaTable(HashMap<Object, Object> map) {`
+- `zombie/Lua/LuaManager.java:4011`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:4039`: `public static KahluaTable getFullSaveDirectoryTable() {`
+- `zombie/Lua/LuaManager.java:4041`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:4075`: `public static KahluaTable getSaveDirectoryTable() {`
+- `zombie/Lua/LuaManager.java:4091`: `public static void doChallenge(KahluaTable challenge) {`
+- `zombie/Lua/LuaManager.java:4102`: `public static void doTutorial(KahluaTable tutorial) {`
+- `zombie/Lua/LuaManager.java:4315`: `ZombieSpawnRecorder.instance.record(zombie, "LuaManager.spawnHorde");`
+- `zombie/Lua/LuaManager.java:4325`: `ZombieSpawnRecorder.instance.record(zombie, "LuaManager.createZombie");`
+- `zombie/Lua/LuaManager.java:4329`: `@LuaMethod(name="triggerEvent", global=true)`
+- `zombie/Lua/LuaManager.java:4330`: `public static void triggerEvent(String event) {`
+- `zombie/Lua/LuaManager.java:4331`: `LuaEventManager.triggerEvent(event);`
+- `zombie/Lua/LuaManager.java:4334`: `@LuaMethod(name="triggerEvent", global=true)`
+- `zombie/Lua/LuaManager.java:4335`: `public static void triggerEvent(String event, Object param) {`
+- `zombie/Lua/LuaManager.java:4336`: `LuaEventManager.triggerEventGarbage(event, param);`
+- `zombie/Lua/LuaManager.java:4339`: `@LuaMethod(name="triggerEvent", global=true)`
+- `zombie/Lua/LuaManager.java:4340`: `public static void triggerEvent(String event, Object param, Object param2) {`
+- `zombie/Lua/LuaManager.java:4341`: `LuaEventManager.triggerEventGarbage(event, param, param2);`
+- `zombie/Lua/LuaManager.java:4344`: `@LuaMethod(name="triggerEvent", global=true)`
+- `zombie/Lua/LuaManager.java:4345`: `public static void triggerEvent(String event, Object param, Object param2, Object param3) {`
+- `zombie/Lua/LuaManager.java:4346`: `LuaEventManager.triggerEventGarbage(event, param, param2, param3);`
+- `zombie/Lua/LuaManager.java:4349`: `@LuaMethod(name="triggerEvent", global=true)`
+- `zombie/Lua/LuaManager.java:4350`: `public static void triggerEvent(String event, Object param, Object param2, Object param3, Object param4) {`
+- `zombie/Lua/LuaManager.java:4351`: `LuaEventManager.triggerEventGarbage(event, param, param2, param3, param4);`
+- `zombie/Lua/LuaManager.java:4359`: `if (param instanceof KahluaTable) {`
+- `zombie/Lua/LuaManager.java:4360`: `KahluaTable t = (KahluaTable)param;`
+- `zombie/Lua/LuaManager.java:4361`: `KahluaTableIterator i = t.iterator();`
+- `zombie/Lua/LuaManager.java:4373`: `if (!(b instanceof KahluaTable)) continue;`
+- `zombie/Lua/LuaManager.java:4393`: `public static KahluaTable getModDirectoryTable() {`
+- `zombie/Lua/LuaManager.java:4394`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:4642`: `return LuaManager.RunLua(ZomboidFileSystem.instance.getString(absPath));`
+- `zombie/Lua/LuaManager.java:4732`: `Object str = LuaManager.getLuaCacheDir() + File.separator + filename;`
+- `zombie/Lua/LuaManager.java:4745`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:4758`: `Object str = LuaManager.getLuaCacheDir() + File.separator + GlobalObject.getLastStandPlayersDirectory();`
+- `zombie/Lua/LuaManager.java:4775`: `Object str = LuaManager.getLuaCacheDir() + File.separator + GlobalObject.getLastStandPlayersDirectory();`
+- `zombie/Lua/LuaManager.java:4790`: `String str = LuaManager.getSandboxCacheDir();`
+- `zombie/Lua/LuaManager.java:4808`: `String fileName = LuaManager.getSandboxCacheDir() + File.separator + name + ".cfg";`
+- `zombie/Lua/LuaManager.java:4820`: `Object str = LuaManager.getLuaCacheDir() + File.separator + filename;`
+- `zombie/Lua/LuaManager.java:4834`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:4876`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:4987`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:4997`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5042`: `Object str = LuaManager.getLuaCacheDir() + File.separator + GlobalObject.getLastStandPlayersDirectory() + File.separator + "player" + fileName + ".txt";`
+- `zombie/Lua/LuaManager.java:5231`: `LuaEventManager.triggerEvent("OnJoypadActivate", GameWindow.activatedJoyPad.getID());`
+- `zombie/Lua/LuaManager.java:5233`: `LuaEventManager.triggerEvent("OnJoypadActivateUI", GameWindow.activatedJoyPad.getID());`
+- `zombie/Lua/LuaManager.java:5240`: `LuaEventManager.triggerEvent("OnJoypadActivateUI", GameWindow.activatedJoyPad.getID());`
+- `zombie/Lua/LuaManager.java:5284`: `LuaEventManager.triggerEvent("OnNewGame", playerObj, playerObj.getCurrentSquare());`
+- `zombie/Lua/LuaManager.java:5450`: `Object str = LuaManager.getLuaCacheDir() + File.separator + filename;`
+- `zombie/Lua/LuaManager.java:5463`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5473`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5485`: `Object str = LuaManager.getSandboxCacheDir() + File.separator + filename;`
+- `zombie/Lua/LuaManager.java:5498`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5508`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5570`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5581`: `Object str = LuaManager.getLuaCacheDir() + File.separator + filename;`
+- `zombie/Lua/LuaManager.java:5589`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5609`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5648`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5662`: `Logger.getLogger(LuaManager.class.getName()).log(Level.SEVERE, null, ex);`
+- `zombie/Lua/LuaManager.java:5669`: `public static KahluaTable getFunctionsForFile(String filename) {`
+- `zombie/Lua/LuaManager.java:5676`: `KahluaTable result = platform.newTable();`
+- `zombie/Lua/LuaManager.java:5711`: `KahluaTable funcTbl = platform.newTable();`
+- `zombie/Lua/LuaManager.java:5966`: `if (!LuaManager.isIndieStoneUrl(url)) {`
+- `zombie/Lua/LuaManager.java:6205`: `Collections.addAll(result, LuaManager.getLuaStackTraceStrings(null));`
+- `zombie/Lua/LuaManager.java:6398`: `return KahluaThread.errorCount;`
+- `zombie/Lua/LuaManager.java:6403`: `return new ArrayList<String>(KahluaThread.m_errors_list);`
+- `zombie/Lua/LuaManager.java:6513`: `public static KahluaTable getSaveInfo(String saveDir) {`
+- `zombie/Lua/LuaManager.java:6520`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6566`: `KahluaTable playersTable = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6573`: `KahluaTable playerTable = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6669`: `public static KahluaTable getZombieInfo(IsoZombie zombie) {`
+- `zombie/Lua/LuaManager.java:6670`: `KahluaTable result = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6693`: `public static KahluaTable getPlayerInfo(IsoPlayer player) {`
+- `zombie/Lua/LuaManager.java:6694`: `KahluaTable result = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6718`: `public static KahluaTable getMapInfo(String mapDir) {`
+- `zombie/Lua/LuaManager.java:6726`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6729`: `KahluaTable table2 = platform.newTable();`
+- `zombie/Lua/LuaManager.java:6748`: `public static KahluaTable getVehicleInfo(BaseVehicle vehicle) {`
+- `zombie/Lua/LuaManager.java:6753`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:7225`: `public static void sendClientCommand(String module, String command, KahluaTable args2) {`
+- `zombie/Lua/LuaManager.java:7237`: `public static void sendClientCommand(IsoPlayer player, String module, String command, KahluaTable args2) {`
+- `zombie/Lua/LuaManager.java:7239`: `LuaEventManager.triggerEvent("OnClientCommand", module, command, player, args2);`
+- `zombie/Lua/LuaManager.java:7256`: `public static void sendServerCommand(String module, String command, KahluaTable args2) {`
+- `zombie/Lua/LuaManager.java:7263`: `public static void sendServerCommand(IsoPlayer player, String module, String command, KahluaTable args2) {`
+- `zombie/Lua/LuaManager.java:7300`: `return LuaManager.getHourMinuteJava();`
+- `zombie/Lua/LuaManager.java:7353`: `public static KahluaTable sortBrowserList(KahluaTableImpl table, String sortType, boolean sortDown, KahluaTableImpl filterTable) {`
+- `zombie/Lua/LuaManager.java:7518`: `public static KahluaTable getFriendsList() {`
+- `zombie/Lua/LuaManager.java:7519`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:7609`: `if (!LuaManager.isIndieStoneUrl(url)) {`
+- `zombie/Lua/LuaManager.java:7821`: `public static KahluaTable splitString(String input, int maxSize) {`
+- `zombie/Lua/LuaManager.java:7822`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:7871`: `public static KahluaTable getPublicServersList() {`
+- `zombie/Lua/LuaManager.java:7872`: `KahluaTable table = platform.newTable();`
+- `zombie/Lua/LuaManager.java:8057`: `public static KahluaTable copyTable(KahluaTable table) {`
+- `zombie/Lua/LuaManager.java:8058`: `return LuaManager.copyTable(table);`
+- `zombie/Lua/LuaManager.java:8062`: `public static KahluaTable copyTable(KahluaTable to, KahluaTable from) {`
+- `zombie/Lua/LuaManager.java:8063`: `return LuaManager.copyTable(to, from);`
+- `zombie/Lua/LuaManager.java:8282`: `LuaEventManager.triggerEvent("OnFillContainer", "Random Dead Body", body.getContainer().getType(), body.getContainer());`
+- `zombie/Lua/LuaManager.java:9176`: `public static KahluaTable getAllItemsForBodyLocation(String bodyLocation) {`
+- `zombie/Lua/LuaManager.java:9177`: `KahluaTable result = platform.newTable();`
+- `zombie/Lua/LuaManager.java:9239`: `LuaEventManager.triggerEvent("OnItemFound", player, type, Float.valueOf(distanceTraveled));`
+- `zombie/Lua/LuaManager.java:9596`: `public static byte createBuildAction(IsoPlayer player, float x, float y, float z, boolean north, String spriteName, KahluaTable item) {`
+- `zombie/Lua/LuaManager.java:9608`: `public static byte startFishingAction(IsoPlayer player, InventoryItem item, IsoGridSquare sq, KahluaTable bobber) {`
+- `zombie/Lua/LuaManager.java:9764`: `public static void timSort(KahluaTable table, Object functionObject) {`
+- `zombie/Lua/LuaManager.java:9765`: `KahluaTableImpl kahluaTable = Type.tryCastTo(table, KahluaTableImpl.class);`
+- `zombie/Lua/LuaManager.java:9792`: `public static void displayLUATable(KahluaTable table) {`
+- `zombie/Lua/MapObjects.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/Lua/MapObjects.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/Lua/MapObjects.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/Lua/MapObjects.java:64`: `public static void OnNewWithSprite(KahluaTable spriteNames, LuaClosure function, int priority) {`
+- `zombie/Lua/MapObjects.java:71`: `KahluaTableIterator it = spriteNames.iterator();`
+- `zombie/Lua/MapObjects.java:101`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, (Object)callback.functions.get(n), params);`
+- `zombie/Lua/MapObjects.java:144`: `public static void OnLoadWithSprite(KahluaTable spriteNames, LuaClosure function, int priority) {`
+- `zombie/Lua/MapObjects.java:151`: `KahluaTableIterator it = spriteNames.iterator();`
+- `zombie/Lua/MapObjects.java:181`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, (Object)callback.functions.get(n), params);`
+- `zombie/network/CoopMaster.java:22`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/CoopMaster.java:26`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/CoopMaster.java:27`: `import zombie.Lua.LuaManager;`
+- `zombie/network/CoopMaster.java:280`: `LuaEventManager.triggerEvent("OnCoopServerMessage", tag, cookie, payload);`
+- `zombie/network/CoopMaster.java:312`: `public void register(Platform platform, KahluaTable environment) {`
+- `zombie/network/CoopMaster.java:313`: `KahluaTable table = platform.newTable();`
+- `zombie/network/CoopMaster.java:637`: `return LuaManager.GlobalObject.sanitizeWorldName(serverName);`
+- `zombie/network/CoopMaster.java:641`: `return LuaManager.GlobalObject.sanitizeWorldName(serverName + "_player");`
+- `zombie/network/fields/hit/Player.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/fields/hit/Player.java:143`: `LuaEventManager.triggerEvent("OnWeaponSwingHitPoint", this.getPlayer(), weapon);`
+- `zombie/network/fields/hit/WeaponHit.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/fields/hit/WeaponHit.java:96`: `LuaEventManager.triggerEvent("OnWeaponHitXp", wielder, weapon, target, Float.valueOf(this.damage), 1);`
+- `zombie/network/fields/vehicle/VehiclePartDoor.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/fields/vehicle/VehiclePartDoor.java:60`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/network/fields/vehicle/VehiclePartItem.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/fields/vehicle/VehiclePartItem.java:46`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/network/GameClient.java:34`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/network/GameClient.java:35`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/GameClient.java:36`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/GameClient.java:40`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/GameClient.java:41`: `import zombie.Lua.LuaManager;`
+- `zombie/network/GameClient.java:228`: `public KahluaTable serverSpawnRegions;`
+- `zombie/network/GameClient.java:352`: `LuaEventManager.triggerEvent("OnDisconnect");`
+- `zombie/network/GameClient.java:356`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_AlreadyConnected"));`
+- `zombie/network/GameClient.java:360`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_ConnectionLost"));`
+- `zombie/network/GameClient.java:364`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_Banned"));`
+- `zombie/network/GameClient.java:369`: `LuaEventManager.triggerEvent("OnConnectFailed", null);`
+- `zombie/network/GameClient.java:373`: `LuaEventManager.triggerEvent("OnConnectFailed", Translator.getText("UI_OnConnectFailed_InvalidServerPassword"));`
+- `zombie/network/GameClient.java:648`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:652`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:655`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:700`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:704`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:707`: `LuaEventManager.triggerEvent("OnClothingUpdated", IsoPlayer.getInstance());`
+- `zombie/network/GameClient.java:776`: `if (GameServer.server || LuaManager.GlobalObject.isAdmin()) {`
+- `zombie/network/GameClient.java:780`: `LuaEventManager.triggerEvent("SyncFaction", name);`
+- `zombie/network/GameClient.java:869`: `LuaEventManager.triggerEvent("ServerPinged", ip, users);`
+- `zombie/network/GameClient.java:1042`: `KahluaTable tbl = null;`
+- `zombie/network/GameClient.java:1044`: `tbl = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:1053`: `LuaEventManager.triggerEvent("OnServerCommand", module, command, tbl);`
+- `zombie/network/GameClient.java:1146`: `private KahluaTable copyTable(KahluaTable orig) {`
+- `zombie/network/GameClient.java:1147`: `KahluaTable copy = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:1148`: `KahluaTableIterator it = orig.iterator();`
+- `zombie/network/GameClient.java:1152`: `if (value instanceof KahluaTable) {`
+- `zombie/network/GameClient.java:1153`: `KahluaTable kahluaTable = (KahluaTable)value;`
+- `zombie/network/GameClient.java:1162`: `public KahluaTable getServerSpawnRegions() {`
+- `zombie/network/GameClient.java:1494`: `LuaManager.GlobalObject.deleteSave(Core.gameMode + File.separator + Core.gameSaveWorld);`
+- `zombie/network/GameClient.java:1495`: `LuaManager.GlobalObject.createWorld(Core.gameSaveWorld);`
+- `zombie/network/GameClient.java:1628`: `LuaEventManager.triggerEvent("OnMiniScoreboardUpdate");`
+- `zombie/network/GameClient.java:1766`: `public void sendClientCommand(IsoPlayer player, String module, String command, KahluaTable args2) {`
+- `zombie/network/GameClient.java:1774`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/network/GameClient.java:1797`: `KahluaTable t = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:2512`: `LuaEventManager.triggerEvent("ReceiveFactionInvite", factionName, host);`
+- `zombie/network/GameClient.java:2530`: `LuaEventManager.triggerEvent("AcceptedFactionInvite", factionName, host);`
+- `zombie/network/GameClient.java:2546`: `LuaEventManager.triggerEvent("ViewBannedIPs", result);`
+- `zombie/network/GameClient.java:2562`: `LuaEventManager.triggerEvent("ViewBannedSteamIDs", result);`
+- `zombie/network/GameClient.java:2616`: `LuaEventManager.triggerEvent("OnReceiveItemListNet", sender, items, receiver, sessionID, custom);`
+- `zombie/network/GameClient.java:2670`: `GameClient.instance.serverSpawnRegions = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:2673`: `KahluaTable newReg = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:2836`: `public static KahluaTable sortBrowserList(KahluaTableImpl table, String sortType, boolean sortDown, KahluaTableImpl filterTable) {`
+- `zombie/network/GameClient.java:2837`: `KahluaTable newTable = LuaManager.platform.newTable();`
+- `zombie/network/GameClient.java:2839`: `KahluaTableIterator it = table.iterator();`
+- `zombie/network/GameServer.java:30`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/GameServer.java:31`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/GameServer.java:38`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/GameServer.java:39`: `import zombie.Lua.LuaManager;`
+- `zombie/network/GameServer.java:798`: `LuaEventManager.triggerEvent("OnGameTimeLoaded");`
+- `zombie/network/GameServer.java:837`: `LuaManager.GlobalObject.refreshAnimSets(true);`
+- `zombie/network/GameServer.java:1338`: `LuaManager.init();`
+- `zombie/network/GameServer.java:1384`: `LuaManager.initChecksum();`
+- `zombie/network/GameServer.java:1385`: `LuaManager.LoadDirBase("shared");`
+- `zombie/network/GameServer.java:1386`: `LuaManager.LoadDirBase("client", true);`
+- `zombie/network/GameServer.java:1387`: `LuaManager.LoadDirBase("server");`
+- `zombie/network/GameServer.java:1388`: `LuaManager.finishChecksum();`
+- `zombie/network/GameServer.java:1410`: `LuaEventManager.triggerEvent("OnGameBoot");`
+- `zombie/network/GameServer.java:1443`: `LuaEventManager.triggerEvent("OnServerStarted");`
+- `zombie/network/GameServer.java:1676`: `if (server || LuaManager.GlobalObject.isAdmin()) {`
+- `zombie/network/GameServer.java:1680`: `LuaEventManager.triggerEvent("SyncFactionServer", name, remove);`
+- `zombie/network/GameServer.java:2218`: `KahluaTable tbl = null;`
+- `zombie/network/GameServer.java:2220`: `tbl = LuaManager.platform.newTable();`
+- `zombie/network/GameServer.java:2244`: `LuaEventManager.triggerEvent("OnClientCommand", module, command, player, tbl);`
+- `zombie/network/GameServer.java:2583`: `KahluaTable spawnRegions = SpawnPoints.instance.getSpawnRegions();`
+- `zombie/network/GameServer.java:2589`: `((KahluaTable)spawnRegions.rawget(i)).save(b2.bb);`
+- `zombie/network/GameServer.java:2769`: `public static void sendObjectChange(IsoObject o, IsoObjectChange change, KahluaTable tbl) {`
+- `zombie/network/GameServer.java:2790`: `KahluaTable t = LuaManager.platform.newTable();`
+- `zombie/network/GameServer.java:3276`: `public static void sendServerCommand(String module, String command, KahluaTable args2, UdpConnection c) {`
+- `zombie/network/GameServer.java:3283`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/network/GameServer.java:3297`: `public static void sendServerCommand(String module, String command, KahluaTable args2) {`
+- `zombie/network/GameServer.java:3313`: `KahluaTable t = LuaManager.platform.newTable();`
+- `zombie/network/GameServer.java:3336`: `public static void sendServerCommand(IsoPlayer player, String module, String command, KahluaTable args2) {`
+- `zombie/network/GameServer.java:3812`: `LuaEventManager.triggerEvent("OnReceiveItemListNet", sender, items, receiver, sessionID, custom);`
+- `zombie/network/packets/actions/StatePacket.java:30`: `import zombie.network.PZNetKahluaTableImpl;`
+- `zombie/network/packets/actions/StatePacket.java:51`: `protected PZNetKahluaTableImpl params = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/network/packets/AddItemToMapPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/AddItemToMapPacket.java:101`: `LuaEventManager.triggerEvent("OnContainerUpdate", this.obj);`
+- `zombie/network/packets/AddItemToMapPacket.java:103`: `LuaEventManager.triggerEvent("OnObjectAdded", this.obj);`
+- `zombie/network/packets/AddItemToMapPacket.java:148`: `LuaEventManager.triggerEvent("OnObjectAdded", this.obj);`
+- `zombie/network/packets/BuildActionPacket.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/BuildActionPacket.java:29`: `this.set((IsoPlayer)values2[0], ((Float)values2[1]).floatValue(), ((Float)values2[2]).floatValue(), ((Float)values2[3]).floatValue(), (Boolean)values2[4], (String)values2[5], (KahluaTable)values2[6]);`
+- `zombie/network/packets/character/AnimalCommandPacket.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/character/AnimalCommandPacket.java:385`: `Object functionObj = LuaManager.getFunctionObject("AnimalPartsDefinitions.butcherAnimalFromGround");`
+- `zombie/network/packets/character/AnimalCommandPacket.java:387`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, deadBody, this.playerId.getPlayer());`
+- `zombie/network/packets/character/AnimalTracksPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/character/AnimalTracksPacket.java:123`: `LuaEventManager.triggerEvent("OnAnimalTracks", this.player.getPlayer(), this.tracks);`
+- `zombie/network/packets/character/CreatePlayerPacket.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:202`: `KahluaTable spawnRegions = SpawnPoints.instance.getSpawnRegions();`
+- `zombie/network/packets/character/CreatePlayerPacket.java:203`: `KahluaTableIterator it = spawnRegions.iterator();`
+- `zombie/network/packets/character/CreatePlayerPacket.java:205`: `KahluaTable point;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:206`: `KahluaTable pointsByProfession;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:207`: `KahluaTable spawnRegion = (KahluaTable)it.getValue();`
+- `zombie/network/packets/character/CreatePlayerPacket.java:208`: `if (!spawnRegion.getString("name").equals(this.spawnRegionName) || (pointsByProfession = (KahluaTable)spawnRegion.rawget("points")) == null || pointsByProfession.isEmpty()) continue;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:209`: `KahluaTable points = (KahluaTable)pointsByProfession.rawget(this.survivorDescriptor.getCharacterProfession().getName());`
+- `zombie/network/packets/character/CreatePlayerPacket.java:211`: `points = (KahluaTable)pointsByProfession.rawget(CharacterProfession.UNEMPLOYED.getName());`
+- `zombie/network/packets/character/CreatePlayerPacket.java:213`: `if (points == null || points.isEmpty() || (point = (KahluaTable)points.rawget(Rand.Next(1, points.len()))) == null) continue;`
+- `zombie/network/packets/character/CreatePlayerPacket.java:274`: `LuaEventManager.triggerEvent("OnNewGame", this.player, null);`
+- `zombie/network/packets/character/ForageItemFoundPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/character/ForageItemFoundPacket.java:52`: `LuaEventManager.triggerEvent("OnItemFound", this.player.getPlayer(), this.itemType, Float.valueOf(this.amount));`
+- `zombie/network/packets/connection/ConnectedPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/connection/ConnectedPacket.java:83`: `LuaEventManager.triggerEvent("OnGameTimeLoaded");`
+- `zombie/network/packets/connection/ConnectedPacket.java:196`: `LuaEventManager.triggerEvent("OnMiniScoreboardUpdate");`
+- `zombie/network/packets/connection/GoogleAuthKeyPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/connection/GoogleAuthKeyPacket.java:104`: `LuaEventManager.triggerEvent("OnQRReceived", this.message);`
+- `zombie/network/packets/connection/GoogleAuthRequestPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/connection/GoogleAuthRequestPacket.java:20`: `LuaEventManager.triggerEvent("OnGoogleAuthRequest");`
+- `zombie/network/packets/connection/QueuePacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/connection/QueuePacket.java:157`: `LuaEventManager.triggerEvent("OnConnectionStateChanged", "FormatMessage", "PlaceInQueue", this.placeInQueue);`
+- `zombie/network/packets/ExtraInfoPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/ExtraInfoPacket.java:215`: `LuaEventManager.triggerEvent("RefreshCheats");`
+- `zombie/network/packets/FishingActionPacket.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/FishingActionPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/FishingActionPacket.java:35`: `KahluaTable data = this.getLuaTable();`
+- `zombie/network/packets/FishingActionPacket.java:37`: `LuaEventManager.triggerEvent("OnFishingActionMPUpdate", this.getLuaTable());`
+- `zombie/network/packets/FishingActionPacket.java:68`: `KahluaTable data = this.getLuaTable();`
+- `zombie/network/packets/FishingActionPacket.java:70`: `LuaEventManager.triggerEvent("OnFishingActionMPUpdate", this.getLuaTable());`
+- `zombie/network/packets/GetModDataPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/GetModDataPacket.java:29`: `LuaEventManager.triggerEvent("SendCustomModData");`
+- `zombie/network/packets/IDescriptor.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/IDescriptor.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/packets/IDescriptor.java:92`: `if (obj instanceof KahluaTable) {`
+- `zombie/network/packets/IDescriptor.java:93`: `KahluaTable kahluaTable = (KahluaTable)obj;`
+- `zombie/network/packets/IDescriptor.java:98`: `KahluaTableIterator it = kahluaTable.iterator();`
+- `zombie/network/packets/KickedPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/KickedPacket.java:65`: `LuaEventManager.triggerEvent("OnConnectFailed", message);`
+- `zombie/network/packets/MessageForAdminPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/MessageForAdminPacket.java:54`: `LuaEventManager.triggerEvent("OnAdminMessage", this.message, this.x, this.y, this.z);`
+- `zombie/network/packets/NetTimedActionPacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/NetTimedActionPacket.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/NetTimedActionPacket.java:28`: `Object classObject = LuaManager.get(actionName);`
+- `zombie/network/packets/NetTimedActionPacket.java:29`: `Object functionObject = LuaManager.getFunctionObject(actionName + ".new");`
+- `zombie/network/packets/NetTimedActionPacket.java:35`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, arguments);`
+- `zombie/network/packets/NetTimedActionPacket.java:40`: `ActionManager.getInstance().createNetTimedAction(owner, (KahluaTable)result.getFirst());`
+- `zombie/network/packets/NetTimedActionPacket.java:45`: `this.set((IsoPlayer)values2[0], (KahluaTable)values2[1]);`
+- `zombie/network/packets/NetworkUsersPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/NetworkUsersPacket.java:65`: `LuaEventManager.triggerEvent("OnNetworkUsersReceived");`
+- `zombie/network/packets/ObjectChangePacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/ObjectChangePacket.java:36`: `KahluaTable tbl;`
+- `zombie/network/packets/ObjectChangePacket.java:40`: `this.set((IsoObject)values2[0], IsoObjectChange.lookup(values2[1]), (KahluaTable)values2[2]);`
+- `zombie/network/packets/ObjectChangePacket.java:43`: `private void set(IsoObject o, IsoObjectChange change, KahluaTable tbl) {`
+- `zombie/network/packets/ObjectModDataPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/ObjectModDataPacket.java:68`: `LuaEventManager.triggerEvent("OnWaterAmountChange", object, waterAmount);`
+- `zombie/network/packets/RemoveItemFromSquarePacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/RemoveItemFromSquarePacket.java:97`: `LuaEventManager.triggerEvent("OnContainerUpdate", o);`
+- `zombie/network/packets/RemoveItemFromSquarePacket.java:142`: `LuaEventManager.triggerEvent("OnObjectAboutToBeRemoved", o);`
+- `zombie/network/packets/RequestMedicalCheckPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/RequestMedicalCheckPacket.java:52`: `LuaEventManager.triggerEvent("RequestMedicalCheck", this.requester.getPlayer());`
+- `zombie/network/packets/RequestMedicalCheckPacket.java:56`: `LuaEventManager.triggerEvent("AcceptedMedicalCheck", this.target.getPlayer(), this.requester.getPlayer());`
+- `zombie/network/packets/RequestTradingPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/RequestTradingPacket.java:62`: `LuaEventManager.triggerEvent("RequestTrade", this.playerA.getPlayer());`
+- `zombie/network/packets/RequestTradingPacket.java:64`: `LuaEventManager.triggerEvent("AcceptedTrade", this.type == RequestType.Accept);`
+- `zombie/network/packets/RolesPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/RolesPacket.java:101`: `LuaEventManager.triggerEvent("OnRolesReceived");`
+- `zombie/network/packets/safehouse/SafehouseAcceptPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/safehouse/SafehouseAcceptPacket.java:53`: `LuaEventManager.triggerEvent("AcceptedSafehouseInvite", this.getSafehouse().getTitle(), this.getOwner());`
+- `zombie/network/packets/safehouse/SafehouseInvitePacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/safehouse/SafehouseInvitePacket.java:30`: `LuaEventManager.triggerEvent("ReceiveSafehouseInvite", this.getSafehouse(), this.getOwner());`
+- `zombie/network/packets/safehouse/SafehouseSyncPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/safehouse/SafehouseSyncPacket.java:95`: `LuaEventManager.triggerEvent("OnSafehousesChanged");`
+- `zombie/network/packets/service/AccessDeniedPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/AccessDeniedPacket.java:38`: `LuaEventManager.triggerEvent("OnConnectFailed", translation);`
+- `zombie/network/packets/service/GlobalModDataPacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/service/GlobalModDataPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/GlobalModDataPacket.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/service/GlobalModDataPacket.java:23`: `KahluaTable table;`
+- `zombie/network/packets/service/GlobalModDataPacket.java:25`: `public void set(String tag, KahluaTable table) {`
+- `zombie/network/packets/service/GlobalModDataPacket.java:47`: `LuaEventManager.triggerEvent("OnReceiveGlobalModData", tag, false);`
+- `zombie/network/packets/service/GlobalModDataPacket.java:50`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/network/packets/service/GlobalModDataPacket.java:52`: `LuaEventManager.triggerEvent("OnReceiveGlobalModData", tag, table);`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:118`: `KahluaTable result = LuaManager.platform.newTable();`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:122`: `KahluaTable newItem = LuaManager.platform.newTable();`
+- `zombie/network/packets/service/PlayerInventoryPacket.java:144`: `LuaEventManager.triggerEvent("MngInvReceiveItems", result);`
+- `zombie/network/packets/service/ReceiveContainerModDataPacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/service/ReceiveContainerModDataPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/ReceiveContainerModDataPacket.java:29`: `private KahluaTable table;`
+- `zombie/network/packets/service/ReceiveContainerModDataPacket.java:68`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/network/packets/service/ReceiveModDataPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/ReceiveModDataPacket.java:108`: `LuaEventManager.triggerEvent("onLoadModDataFromServer", this.sq);`
+- `zombie/network/packets/service/ReceiveModDataPacket.java:113`: `LuaEventManager.triggerEvent("onLoadModDataFromServer", this.sq);`
+- `zombie/network/packets/service/RequestUserLogPacket.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/service/RequestUserLogPacket.java:10`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/RequestUserLogPacket.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/service/RequestUserLogPacket.java:92`: `LuaEventManager.triggerEvent("OnReceiveUserlog", this.username, this.userLog, null);`
+- `zombie/network/packets/service/RequestUserLogPacket.java:94`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `zombie/network/packets/service/RequestUserLogPacket.java:98`: `LuaEventManager.triggerEvent("OnReceiveUserlog", this.username, this.userLog, tbl);`
+- `zombie/network/packets/service/ScoreboardUpdatePacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/ScoreboardUpdatePacket.java:69`: `LuaEventManager.triggerEvent("OnScoreboardUpdate", this.usernames, this.displayNames, this.steamIdsString);`
+- `zombie/network/packets/service/StartPausePacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/StartPausePacket.java:30`: `LuaEventManager.triggerEvent("OnServerStartSaving");`
+- `zombie/network/packets/service/StopPausePacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/service/StopPausePacket.java:30`: `LuaEventManager.triggerEvent("OnServerFinishSaving");`
+- `zombie/network/packets/SyncClothingPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/SyncClothingPacket.java:214`: `LuaEventManager.triggerEvent("OnClothingUpdated", this.playerId.getPlayer());`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:9`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:74`: `KahluaTable moddata;`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:185`: `this.moddata = LuaManager.platform.newTable();`
+- `zombie/network/packets/SyncHandWeaponFieldsPacket.java:222`: `KahluaTableIterator iterator2 = this.moddata.iterator();`
+- `zombie/network/packets/SyncItemFieldsPacket.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/SyncItemFieldsPacket.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/packets/SyncItemFieldsPacket.java:12`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/SyncItemFieldsPacket.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/SyncItemFieldsPacket.java:108`: `KahluaTable moddata;`
+- `zombie/network/packets/SyncItemFieldsPacket.java:363`: `this.moddata = LuaManager.platform.newTable();`
+- `zombie/network/packets/SyncItemFieldsPacket.java:484`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/network/packets/SyncItemFieldsPacket.java:537`: `KahluaTableIterator iterator2 = this.moddata.iterator();`
+- `zombie/network/packets/SyncItemModDataPacket.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/packets/SyncItemModDataPacket.java:28`: `KahluaTable table;`
+- `zombie/network/packets/SyncThumpablePacket.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/network/packets/SyncThumpablePacket.java:62`: `Object functionObj = LuaManager.getFunctionObject("ISInventoryPage.dirtyUI");`
+- `zombie/network/packets/SyncThumpablePacket.java:64`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, obj);`
+- `zombie/network/packets/SyncZonePacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/SyncZonePacket.java:83`: `LuaEventManager.triggerEvent("OnDesignationZoneUpdatedNetwork");`
+- `zombie/network/packets/TeleportPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/TeleportPacket.java:66`: `LuaEventManager.triggerEvent("OnExitVehicle", playerObj);`
+- `zombie/network/packets/TradingUIAddItemPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/TradingUIAddItemPacket.java:77`: `LuaEventManager.triggerEvent("TradingUIAddItem", this.playerA.getPlayer(), this.item);`
+- `zombie/network/packets/TradingUIRemoveItemPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/TradingUIRemoveItemPacket.java:51`: `LuaEventManager.triggerEvent("TradingUIRemoveItem", this.playerA.getPlayer(), this.itemId);`
+- `zombie/network/packets/TradingUIUpdateStatePacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/TradingUIUpdateStatePacket.java:50`: `LuaEventManager.triggerEvent("TradingUIUpdateState", this.playerA.getPlayer(), this.state.ordinal());`
+- `zombie/network/packets/ViewTicketsPacket.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/ViewTicketsPacket.java:54`: `LuaEventManager.triggerEvent("ViewTickets", result);`
+- `zombie/network/packets/WarSyncPacket.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/WarSyncPacket.java:58`: `LuaEventManager.triggerEvent("OnWarUpdate");`
+- `zombie/network/packets/ZombieHelmetFallingPacket.java:7`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/packets/ZombieHelmetFallingPacket.java:124`: `LuaEventManager.triggerEvent("OnClothingUpdated", player);`
+- `zombie/network/PZNetKahluaNull.java:6`: `public class PZNetKahluaNull {`
+- `zombie/network/PZNetKahluaNull.java:7`: `public static PZNetKahluaNull instance = new PZNetKahluaNull();`
+- `zombie/network/PZNetKahluaTableImpl.java:14`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/network/PZNetKahluaTableImpl.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/PZNetKahluaTableImpl.java:16`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/PZNetKahluaTableImpl.java:17`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/network/PZNetKahluaTableImpl.java:20`: `import zombie.Lua.LuaManager;`
+- `zombie/network/PZNetKahluaTableImpl.java:50`: `import zombie.network.PZNetKahluaNull;`
+- `zombie/network/PZNetKahluaTableImpl.java:74`: `public class PZNetKahluaTableImpl`
+- `zombie/network/PZNetKahluaTableImpl.java:75`: `implements KahluaTable {`
+- `zombie/network/PZNetKahluaTableImpl.java:78`: `private KahluaTable metatable;`
+- `zombie/network/PZNetKahluaTableImpl.java:79`: `private KahluaTable reloadReplace;`
+- `zombie/network/PZNetKahluaTableImpl.java:120`: `public PZNetKahluaTableImpl(Map<Object, Object> delegate) {`
+- `zombie/network/PZNetKahluaTableImpl.java:125`: `public void setMetatable(KahluaTable metatable) {`
+- `zombie/network/PZNetKahluaTableImpl.java:130`: `public KahluaTable getMetatable() {`
+- `zombie/network/PZNetKahluaTableImpl.java:145`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key)) {`
+- `zombie/network/PZNetKahluaTableImpl.java:149`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key) && lastVal != null) {`
+- `zombie/network/PZNetKahluaTableImpl.java:150`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.thread.lastLine);`
+- `zombie/network/PZNetKahluaTableImpl.java:155`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasDataBreakpoint(this, key) && !value.equals(lastVal)) {`
+- `zombie/network/PZNetKahluaTableImpl.java:156`: `int a = LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().pc;`
+- `zombie/network/PZNetKahluaTableImpl.java:160`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().closure.prototype.lines[a] - 1);`
+- `zombie/network/PZNetKahluaTableImpl.java:173`: `if (Core.debug && LuaManager.thread != null && LuaManager.thread.hasReadDataBreakpoint(this, key)) {`
+- `zombie/network/PZNetKahluaTableImpl.java:174`: `int a = LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().pc;`
+- `zombie/network/PZNetKahluaTableImpl.java:178`: `UIManager.debugBreakpoint(LuaManager.thread.currentfile, LuaManager.GlobalObject.getCurrentCoroutine().currentCallFrame().closure.prototype.lines[a] - 1);`
+- `zombie/network/PZNetKahluaTableImpl.java:188`: `this.rawset(KahluaUtil.toDouble(key), value);`
+- `zombie/network/PZNetKahluaTableImpl.java:218`: `return this.rawget(KahluaUtil.toDouble(key));`
+- `zombie/network/PZNetKahluaTableImpl.java:223`: `return KahluaUtil.len(this, 0, 2 * this.delegate.size());`
+- `zombie/network/PZNetKahluaTableImpl.java:227`: `public KahluaTableIterator iterator() {`
+- `zombie/network/PZNetKahluaTableImpl.java:229`: `return new KahluaTableIterator(){`
+- `zombie/network/PZNetKahluaTableImpl.java:233`: `final /* synthetic */ PZNetKahluaTableImpl this$0;`
+- `zombie/network/PZNetKahluaTableImpl.java:235`: `PZNetKahluaTableImpl pZNetKahluaTableImpl = this$0;`
+- `zombie/network/PZNetKahluaTableImpl.java:236`: `Objects.requireNonNull(pZNetKahluaTableImpl);`
+- `zombie/network/PZNetKahluaTableImpl.java:237`: `this.this$0 = pZNetKahluaTableImpl;`
+- `zombie/network/PZNetKahluaTableImpl.java:328`: `KahluaTableIterator it = this.iterator();`
+- `zombie/network/PZNetKahluaTableImpl.java:331`: `if (!PZNetKahluaTableImpl.canSave(it.getKey(), it.getValue())) continue;`
+- `zombie/network/PZNetKahluaTableImpl.java:337`: `byte keyByte = PZNetKahluaTableImpl.getKeyByte(it.getKey());`
+- `zombie/network/PZNetKahluaTableImpl.java:338`: `byte valueByte = PZNetKahluaTableImpl.getValueByte(it.getValue());`
+- `zombie/network/PZNetKahluaTableImpl.java:357`: `((KahluaTableImpl)o).save(output);`
+- `zombie/network/PZNetKahluaTableImpl.java:359`: `((PZNetKahluaTableImpl)o).save(output);`
+- `zombie/network/PZNetKahluaTableImpl.java:369`: `PZNetKahluaTableImpl.saveIsoObject(output, (IsoObject)o);`
+- `zombie/network/PZNetKahluaTableImpl.java:418`: `PZNetKahluaTableImpl.saveIsoObject(output, isoObject);`
+- `zombie/network/PZNetKahluaTableImpl.java:430`: `byte val = PZNetKahluaTableImpl.getValueByte(list.get(0));`
+- `zombie/network/PZNetKahluaTableImpl.java:457`: `PZNetKahluaTableImpl.saveComponent(output, (Component)o, ComponentType.CraftBench.GetID());`
+- `zombie/network/PZNetKahluaTableImpl.java:470`: `throw new RuntimeException("The PZNetKahluaTableImpl.save function isn't implemented");`
+- `zombie/network/PZNetKahluaTableImpl.java:515`: `throw new RuntimeException("The PZNetKahluaTableImpl.load function isn't implemented");`
+- `zombie/network/PZNetKahluaTableImpl.java:545`: `KahluaTableImpl v = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/network/PZNetKahluaTableImpl.java:550`: `PZNetKahluaTableImpl v = new PZNetKahluaTableImpl(new LinkedHashMap<Object, Object>());`
+- `zombie/network/PZNetKahluaTableImpl.java:566`: `return PZNetKahluaTableImpl.loadIsoObject(input, connection);`
+- `zombie/network/PZNetKahluaTableImpl.java:640`: `} else if (type == 7 && (isoObject = PZNetKahluaTableImpl.loadIsoObject(input, connection)) != null) {`
+- `zombie/network/PZNetKahluaTableImpl.java:697`: `return Type.tryCastTo(PZNetKahluaTableImpl.loadComponent(input.bb, connection), CraftBench.class);`
+- `zombie/network/PZNetKahluaTableImpl.java:712`: `throw new RuntimeException("The PZNetKahluaTableImpl.load function isn't implemented");`
+- `zombie/network/PZNetKahluaTableImpl.java:720`: `public KahluaTableImpl getRewriteTable() {`
+- `zombie/network/PZNetKahluaTableImpl.java:721`: `return (KahluaTableImpl)this.reloadReplace;`
+- `zombie/network/PZNetKahluaTableImpl.java:725`: `this.reloadReplace = (KahluaTableImpl)value;`
+- `zombie/network/PZNetKahluaTableImpl.java:751`: `if (o instanceof KahluaTableImpl) {`
+- `zombie/network/PZNetKahluaTableImpl.java:754`: `if (o instanceof PZNetKahluaTableImpl) {`
+- `zombie/network/PZNetKahluaTableImpl.java:823`: `if (o instanceof PZNetKahluaNull) {`
+- `zombie/network/PZNetKahluaTableImpl.java:860`: `return PZNetKahluaTableImpl.getKeyByte(key) != -1 && PZNetKahluaTableImpl.getValueByte(value) != -1;`
+- `zombie/network/ServerGUI.java:13`: `import zombie.Lua.LuaEventManager;`
+- `zombie/network/ServerGUI.java:373`: `LuaEventManager.triggerEvent("OnPostFloorLayerDraw", zza);`
+- `zombie/network/ServerSettings.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/ServerSettings.java:182`: `public KahluaTable loadSpawnPointsFile(String file) {`
+- `zombie/network/ServerSettings.java:187`: `public boolean saveSpawnPointsFile(String file, KahluaTable professionsTable) {`
+- `zombie/network/SpawnRegions.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/SpawnRegions.java:17`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/SpawnRegions.java:19`: `import zombie.Lua.LuaManager;`
+- `zombie/network/SpawnRegions.java:27`: `private Region parseRegionTable(KahluaTable regionTable) {`
+- `zombie/network/SpawnRegions.java:54`: `private ArrayList<Profession> parseProfessionsTable(KahluaTable professionTable) {`
+- `zombie/network/SpawnRegions.java:56`: `KahluaTableIterator itProfessions = professionTable.iterator();`
+- `zombie/network/SpawnRegions.java:58`: `KahluaTable kahluaTable;`
+- `zombie/network/SpawnRegions.java:64`: `if (!(pointsObj instanceof KahluaTable) || (points = this.parsePointsTable(kahluaTable = (KahluaTable)pointsObj)) == null) continue;`
+- `zombie/network/SpawnRegions.java:76`: `private ArrayList<Point> parsePointsTable(KahluaTable pointsTable) {`
+- `zombie/network/SpawnRegions.java:78`: `KahluaTableIterator itPoints = pointsTable.iterator();`
+- `zombie/network/SpawnRegions.java:80`: `KahluaTable kahluaTable;`
+- `zombie/network/SpawnRegions.java:83`: `if (!(pointObj instanceof KahluaTable) || (point = this.parsePointTable(kahluaTable = (KahluaTable)pointObj)) == null) continue;`
+- `zombie/network/SpawnRegions.java:92`: `private Point parsePointTable(KahluaTable pointTable) {`
+- `zombie/network/SpawnRegions.java:155`: `LuaManager.env.rawset("SpawnRegions", null);`
+- `zombie/network/SpawnRegions.java:156`: `LuaManager.loaded.remove(file.getAbsolutePath().replace("\\", "/"));`
+- `zombie/network/SpawnRegions.java:157`: `LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/network/SpawnRegions.java:158`: `Object functionObj = LuaManager.env.rawget("SpawnRegions");`
+- `zombie/network/SpawnRegions.java:159`: `if (functionObj instanceof LuaClosure && (o = LuaManager.caller.pcall(LuaManager.thread, functionObj, new Object[0])).length > 1 && o[1] instanceof KahluaTable) {`
+- `zombie/network/SpawnRegions.java:161`: `KahluaTableIterator itRegions = ((KahluaTable)o[1]).iterator();`
+- `zombie/network/SpawnRegions.java:163`: `KahluaTable kahluaTable;`
+- `zombie/network/SpawnRegions.java:166`: `if (!(regionObj instanceof KahluaTable) || (region = this.parseRegionTable(kahluaTable = (KahluaTable)regionObj)) == null) continue;`
+- `zombie/network/SpawnRegions.java:266`: `LuaManager.env.rawset("SpawnPoints", null);`
+- `zombie/network/SpawnRegions.java:267`: `LuaManager.loaded.remove(file.getAbsolutePath().replace("\\", "/"));`
+- `zombie/network/SpawnRegions.java:268`: `LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/network/SpawnRegions.java:269`: `Object functionObj = LuaManager.env.rawget("SpawnPoints");`
+- `zombie/network/SpawnRegions.java:270`: `if (functionObj instanceof LuaClosure && (o = LuaManager.caller.pcall(LuaManager.thread, functionObj, new Object[0])).length > 1 && o[1] instanceof KahluaTable) {`
+- `zombie/network/SpawnRegions.java:271`: `return this.parseProfessionsTable((KahluaTable)o[1]);`
+- `zombie/network/SpawnRegions.java:320`: `public KahluaTable loadPointsTable(String fileName) {`
+- `zombie/network/SpawnRegions.java:325`: `KahluaTable professionsTable = LuaManager.platform.newTable();`
+- `zombie/network/SpawnRegions.java:328`: `KahluaTable pointsTable = LuaManager.platform.newTable();`
+- `zombie/network/SpawnRegions.java:331`: `KahluaTable pointTable = LuaManager.platform.newTable();`
+- `zombie/network/SpawnRegions.java:342`: `public boolean savePointsTable(String fileName, KahluaTable professionsTable) {`
+- `zombie/network/statistics/data/Statistic.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/network/statistics/data/Statistic.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/statistics/data/Statistic.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/network/statistics/data/Statistic.java:20`: `protected final KahluaTable localTable = LuaManager.platform.newTable();`
+- `zombie/network/statistics/data/Statistic.java:21`: `protected final KahluaTable remoteTable = LuaManager.platform.newTable();`
+- `zombie/network/statistics/data/Statistic.java:96`: `public KahluaTableImpl getLocalTable() {`
+- `zombie/network/statistics/data/Statistic.java:97`: `return (KahluaTableImpl)this.localTable;`
+- `zombie/network/statistics/data/Statistic.java:100`: `public KahluaTableImpl getRemoteTable() {`
+- `zombie/network/statistics/data/Statistic.java:101`: `return (KahluaTableImpl)this.remoteTable;`
+- `zombie/network/statistics/StatusManager.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/statistics/StatusManager.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/network/statistics/StatusManager.java:18`: `private static final KahluaTable statusTable = LuaManager.platform.newTable();`
+- `zombie/network/statistics/StatusManager.java:24`: `public KahluaTable getTable() {`
+- `zombie/network/TableNetworkUtils.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/network/TableNetworkUtils.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/network/TableNetworkUtils.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/network/TableNetworkUtils.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/network/TableNetworkUtils.java:28`: `public static void save(KahluaTable tbl, ByteBufferWriter output) throws IOException {`
+- `zombie/network/TableNetworkUtils.java:29`: `KahluaTableIterator it = tbl.iterator();`
+- `zombie/network/TableNetworkUtils.java:46`: `public static void saveSome(KahluaTable tbl, ByteBufferWriter output, HashSet<? extends Object> keys2) throws IOException {`
+- `zombie/network/TableNetworkUtils.java:47`: `KahluaTableIterator it = tbl.iterator();`
+- `zombie/network/TableNetworkUtils.java:74`: `TableNetworkUtils.save((KahluaTable)o, output);`
+- `zombie/network/TableNetworkUtils.java:84`: `public static void load(KahluaTable tbl, ByteBufferReader input) throws IOException {`
+- `zombie/network/TableNetworkUtils.java:107`: `KahluaTableImpl v = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/network/TableNetworkUtils.java:147`: `if (o instanceof KahluaTableImpl) {`
+- `zombie/pathfind/nativeCode/PathfindNative.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/pathfind/nativeCode/PathfindNative.java:378`: `Object obj = LuaManager.env.rawget("ISPathFindAction_pathToLocationF");`
+- `zombie/pathfind/nativeCode/PathfindNative.java:380`: `LuaManager.caller.pcall(LuaManager.thread, obj, Float.valueOf(this.request.targetX), Float.valueOf(this.request.targetY), Float.valueOf(this.request.targetZ));`
+- `zombie/pathfind/PathFindBehavior2.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/pathfind/PathFindBehavior2.java:277`: `public void pathToNearestTable(KahluaTable locationsTable) {`
+- `zombie/pathfind/PolygonalMap2.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/pathfind/PolygonalMap2.java:1403`: `if (GameKeyboard.isKeyDown(207) && !GameKeyboard.wasKeyDown(207) && (obj = LuaManager.env.rawget("ISPathFindAction_pathToLocationF")) != null) {`
+- `zombie/pathfind/PolygonalMap2.java:1404`: `LuaManager.caller.pcall(LuaManager.thread, obj, Float.valueOf(targetX), Float.valueOf(targetY), Float.valueOf(targetZ));`
+- `zombie/popman/ZombiePopulationManager.java:14`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/popman/ZombiePopulationManager.java:311`: `public void registerSpawnOrigin(int x, int y, int width, int height, KahluaTable properties) {`
+- `zombie/radio/devices/DeviceData.java:16`: `import zombie.Lua.LuaEventManager;`
+- `zombie/radio/devices/DeviceData.java:1427`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, Float.valueOf(this.parent.getX()), Float.valueOf(this.parent.getY()), Float.valueOf(this.parent.getZ()), text, this.parent);`
+- `zombie/radio/devices/DevicePresets.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/radio/devices/DevicePresets.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/radio/devices/DevicePresets.java:31`: `public KahluaTable getPresetsLua() {`
+- `zombie/radio/devices/DevicePresets.java:32`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/radio/devices/DevicePresets.java:35`: `KahluaTable subtable = LuaManager.platform.newTable();`
+- `zombie/radio/devices/WaveSignalDevice.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/radio/devices/WaveSignalDevice.java:60`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, -1, -1, -1, line, this);`
+- `zombie/radio/media/RecordedMedia.java:18`: `import zombie.Lua.LuaEventManager;`
+- `zombie/radio/media/RecordedMedia.java:60`: `LuaEventManager.triggerEvent("OnInitRecordedMedia", this);`
+- `zombie/radio/RadioAPI.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/radio/RadioAPI.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/radio/RadioAPI.java:46`: `public KahluaTable getChannels(String category) {`
+- `zombie/radio/RadioAPI.java:48`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/radio/ZomboidRadio.java:18`: `import zombie.Lua.LuaEventManager;`
+- `zombie/radio/ZomboidRadio.java:246`: `LuaEventManager.triggerEvent("OnLoadRadioScripts", this.scriptManager, savedWorldVersion == -1);`
+- `zombie/radio/ZomboidRadio.java:641`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, Float.valueOf(device.getX()), Float.valueOf(device.getY()), Float.valueOf(device.getZ()), msg, device);`
+- `zombie/radio/ZomboidRadio.java:649`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, Float.valueOf(device.getX()), Float.valueOf(device.getY()), Float.valueOf(device.getZ()), msg, device);`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:11`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:399`: `KahluaTable weaponDistrib = (KahluaTable)LuaManager.env.rawget("WeaponUpgrades");`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:403`: `KahluaTable weaponUpgrade = (KahluaTable)weaponDistrib.rawget(weapon.getType());`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:536`: `if (!StringUtils.isNullOrEmpty(((Food)invItem).getOnCooked()) && (functionObj = LuaManager.getFunctionObject(((Food)invItem).getOnCooked())) != null) {`
+- `zombie/randomizedWorld/randomizedBuilding/RandomizedBuildingBase.java:537`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, invItem);`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:39`: `KahluaTableImpl definitions = (KahluaTableImpl)LuaManager.env.rawget("RanchZoneDefinitions");`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:43`: `KahluaTableImpl animals = (KahluaTableImpl)definitions.rawget("type");`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:44`: `KahluaTableIterator iterator2 = animals.iterator();`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:47`: `KahluaTableIterator it2 = ((KahluaTableImpl)iterator2.getValue()).iterator();`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:91`: `def.possibleDef = def.loadPossibleDef(type, (KahluaTableImpl)value);`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:102`: `private ArrayList<RanchZoneDefinitions> loadPossibleDef(String type, KahluaTableImpl table) {`
+- `zombie/randomizedWorld/randomizedRanch/RanchZoneDefinitions.java:104`: `KahluaTableIterator it = table.iterator();`
+- `zombie/randomizedWorld/randomizedVehicleStory/RVSRegionalProfessionVehicle.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/randomizedWorld/randomizedVehicleStory/RVSRegionalProfessionVehicle.java:60`: `Object functionObj = LuaManager.getFunctionObject("ProfessionVehicles.OnCreateRegion");`
+- `zombie/randomizedWorld/randomizedVehicleStory/RVSRegionalProfessionVehicle.java:62`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, region, square, (Object)IsoDirections.fromAngle(element.direction));`
+- `zombie/randomizedWorld/RandomizedWorldBase.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/randomizedWorld/RandomizedWorldBase.java:1314`: `IsoFireplace object = new IsoFireplace(IsoWorld.instance.currentCell, sq, LuaManager.GlobalObject.getSprite("camping_03_16"));`
+- `zombie/randomizedWorld/RandomizedWorldBase.java:1320`: `IsoFireplace object = new IsoFireplace(IsoWorld.instance.currentCell, sq, LuaManager.GlobalObject.getSprite("camping_03_19"));`
+- `zombie/randomizedWorld/RandomizedWorldBase.java:1326`: `IsoFireplace object = new IsoFireplace(IsoWorld.instance.currentCell, sq, LuaManager.GlobalObject.getSprite("crafted_02_42"));`
+- `zombie/SandboxOptions.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/SandboxOptions.java:21`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/SandboxOptions.java:24`: `import zombie.Lua.LuaManager;`
+- `zombie/SandboxOptions.java:265`: `LuaManager.RunLua(defines.getAbsolutePath());`
+- `zombie/SandboxOptions.java:275`: `KahluaTable vars = (KahluaTable)LuaManager.env.rawget("SandboxVars");`
+- `zombie/SandboxOptions.java:285`: `KahluaTable tab = (KahluaTable)LuaManager.env.rawget("SandboxVars");`
+- `zombie/SandboxOptions.java:309`: `KahluaTable vars = (KahluaTable)LuaManager.env.rawget("SandboxVars");`
+- `zombie/SandboxOptions.java:467`: `GameWindow.WriteString(output, LuaManager.GlobalObject.getWorld().getPreset());`
+- `zombie/SandboxOptions.java:491`: `LuaManager.GlobalObject.getWorld().setPreset(GameWindow.ReadString(input));`
+- `zombie/SandboxOptions.java:656`: `return this.readTextFile(LuaManager.getSandboxCacheDir() + File.separator + presetName + ".cfg", true);`
+- `zombie/SandboxOptions.java:663`: `return this.writeTextFile(LuaManager.getSandboxCacheDir() + File.separator + presetName + ".cfg", 6);`
+- `zombie/SandboxOptions.java:672`: `LuaManager.loaded.remove(file.getAbsolutePath().replace("\\", "/"));`
+- `zombie/SandboxOptions.java:673`: `Object result = LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/SandboxOptions.java:674`: `if (result instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:675`: `KahluaTable kahluaTable = (KahluaTable)result;`
+- `zombie/SandboxOptions.java:791`: `Object oldObj = LuaManager.env.rawget("SandboxVars");`
+- `zombie/SandboxOptions.java:792`: `KahluaTable oldTable = null;`
+- `zombie/SandboxOptions.java:793`: `if (oldObj instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:794`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:795`: `oldTable = kahluaTable = (KahluaTable)oldObj;`
+- `zombie/SandboxOptions.java:797`: `LuaManager.env.rawset("SandboxVars", null);`
+- `zombie/SandboxOptions.java:799`: `LuaManager.loaded.remove(file.getAbsolutePath().replace("\\", "/"));`
+- `zombie/SandboxOptions.java:800`: `LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/SandboxOptions.java:801`: `Object newObj = LuaManager.env.rawget("SandboxVars");`
+- `zombie/SandboxOptions.java:806`: `if (newObj instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:807`: `KahluaTable newTable = (KahluaTable)newObj;`
+- `zombie/SandboxOptions.java:834`: `LuaManager.env.rawset("SandboxVars", (Object)oldTable);`
+- `zombie/SandboxOptions.java:1039`: `private KahluaTable upgradeLuaTable(String prefix, KahluaTable table, int version) {`
+- `zombie/SandboxOptions.java:1040`: `KahluaTable newTable = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:1041`: `KahluaTableIterator it = table.iterator();`
+- `zombie/SandboxOptions.java:1044`: `if (it.getValue() instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1045`: `KahluaTable newTable1 = this.upgradeLuaTable(prefix + String.valueOf(it.getKey()) + ".", (KahluaTable)it.getValue(), version);`
+- `zombie/SandboxOptions.java:1315`: `public void fromTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1319`: `if (table2 instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1320`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1321`: `table = kahluaTable = (KahluaTable)table2;`
+- `zombie/SandboxOptions.java:1332`: `public void toTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1335`: `if (o instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1336`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1337`: `table = kahluaTable = (KahluaTable)o;`
+- `zombie/SandboxOptions.java:1339`: `KahluaTable table2 = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:1442`: `public void fromTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1446`: `if (table2 instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1447`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1448`: `table = kahluaTable = (KahluaTable)table2;`
+- `zombie/SandboxOptions.java:1459`: `public void toTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1462`: `if (o instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1463`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1464`: `table = kahluaTable = (KahluaTable)o;`
+- `zombie/SandboxOptions.java:1466`: `KahluaTable table2 = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:1554`: `public void fromTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1558`: `if (table2 instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1559`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1560`: `table = kahluaTable = (KahluaTable)table2;`
+- `zombie/SandboxOptions.java:1571`: `public void toTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1574`: `if (o instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1575`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1576`: `table = kahluaTable = (KahluaTable)o;`
+- `zombie/SandboxOptions.java:1578`: `KahluaTable table2 = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:1666`: `public void fromTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1670`: `if (table2 instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1671`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1672`: `table = kahluaTable = (KahluaTable)table2;`
+- `zombie/SandboxOptions.java:1683`: `public void toTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1686`: `if (o instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1687`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1688`: `table = kahluaTable = (KahluaTable)o;`
+- `zombie/SandboxOptions.java:1690`: `KahluaTable table2 = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:1770`: `public void fromTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1774`: `if (table2 instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1775`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1776`: `table = kahluaTable = (KahluaTable)table2;`
+- `zombie/SandboxOptions.java:1787`: `public void toTable(KahluaTable table) {`
+- `zombie/SandboxOptions.java:1790`: `if (o instanceof KahluaTable) {`
+- `zombie/SandboxOptions.java:1791`: `KahluaTable kahluaTable;`
+- `zombie/SandboxOptions.java:1792`: `table = kahluaTable = (KahluaTable)o;`
+- `zombie/SandboxOptions.java:1794`: `KahluaTable table2 = LuaManager.platform.newTable();`
+- `zombie/SandboxOptions.java:2076`: `public void fromTable(KahluaTable var1);`
+- `zombie/SandboxOptions.java:2078`: `public void toTable(KahluaTable var1);`
+- `zombie/savefile/AccountDBHelper.java:23`: `import zombie.Lua.LuaManager;`
+- `zombie/savefile/AccountDBHelper.java:101`: `String oldServerListFilename = LuaManager.getLuaCacheDir() + File.separator + (SteamUtils.isSteamModeEnabled() ? "ServerListSteam.txt" : "ServerList.txt");`
+- `zombie/savefile/SavefileThumbnail.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/savefile/SavefileThumbnail.java:110`: `if (LuaManager.thread.step) {`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:886`: `HaloTextHelper.addGoodText((IsoPlayer)chr, Translator.getText("IGUI_HaloNote_LearnedRecipe", LuaManager.GlobalObject.getRecipeDisplayName(this.getName())), "[br/]");`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:900`: `HaloTextHelper.addGoodText((IsoPlayer)chr, Translator.getText("IGUI_HaloNote_LearnedRecipe", LuaManager.GlobalObject.getRecipeDisplayName(this.getName())), "[br/]");`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:1037`: `functionObject = LuaManager.getFunctionObject(this.getLuaCallString(LuaCall.OnTest), null);`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:1042`: `Boolean aBoolean = LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObject, inventoryItem, character);`
+- `zombie/scripting/entity/components/crafting/CraftRecipe.java:1419`: `if (!LuaManager.GlobalObject.getCore().getOptionShowCraftingXP()) {`
+- `zombie/scripting/itemConfig/generators/GeneratorLuaFunc.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/itemConfig/generators/GeneratorLuaFunc.java:28`: `Object functionObject = LuaManager.getFunctionObject(this.luaFunc);`
+- `zombie/scripting/itemConfig/generators/GeneratorLuaFunc.java:30`: `LuaManager.caller.protectedCall(LuaManager.thread, functionObject, entity);`
+- `zombie/scripting/logic/RecipeCodeHelper.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/scripting/logic/RecipeCodeHelper.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/logic/RecipeCodeHelper.java:43`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:9`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:13`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:284`: `KahluaTableImpl mData = (KahluaTableImpl)result.getModData();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:295`: `KahluaTableImpl mData = (KahluaTableImpl)data.getAllConsumedItems().getFirst().getModData();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:366`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:374`: `KahluaTableImpl ropeItems = (KahluaTableImpl)data.getAllConsumedItems().getFirst().getModData().rawget("ropeItems");`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:375`: `KahluaTableIterator it = ropeItems.iterator();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:566`: `KahluaTableImpl def = (KahluaTableImpl)LuaManager.env.rawget("ClothingRecipesDefinitions");`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:689`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:733`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:754`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:783`: `KahluaTableImpl table = (KahluaTableImpl)LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1130`: `KahluaTableImpl modData = (KahluaTableImpl)box.getModData();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1147`: `KahluaTableImpl modData = (KahluaTableImpl)data.getAllConsumedItems().getFirst().getModData();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1243`: `KahluaTable table = LuaManager.platform.newTable();`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1250`: `KahluaTableImpl eatFoodActionLua = (KahluaTableImpl)LuaManager.env.rawget("ISEatFoodAction");`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1251`: `Object[] eatFoodActionCallback = LuaManager.caller.pcall(LuaManager.thread, eatFoodActionLua.rawget("new"), eatFoodActionLua, character, data.getAllCreatedItems().getFirst(), data.getEatPercentage() / 100);`
+- `zombie/scripting/logic/RecipeCodeOnCreate.java:1253`: `LuaManager.caller.pcall(LuaManager.thread, ((KahluaTableImpl)LuaManager.env.rawget("ISTimedActionQueue")).rawget("add"), eatFoodActionCallback[1]);`
+- `zombie/scripting/logic/RecipeCodeOnTest.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/scripting/logic/RecipeCodeOnTest.java:96`: `return !((KahluaTableImpl)item.getModData()).rawgetBool("scratched");`
+- `zombie/scripting/logic/RecipeCodeOnTest.java:129`: `if (!(obj instanceof IsoFireplace || obj instanceof IsoBarbecue ? obj.isLit() : obj instanceof IsoThumpable && ((KahluaTableImpl)obj.getModData()).rawgetBool("isLit"))) continue;`
+- `zombie/scripting/objects/Item.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/scripting/objects/Item.java:18`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/objects/Item.java:200`: `public KahluaTable defaultModData;`
+- `zombie/scripting/objects/Item.java:3727`: `this.defaultModData = LuaManager.platform.newTable();`
+- `zombie/scripting/objects/Item.java:4317`: `HaloTextHelper.addGoodText((IsoPlayer)character, Translator.getText("IGUI_HaloNote_LearnedRecipe", LuaManager.GlobalObject.getRecipeDisplayName(craftRecipe.getName())), "[br/]");`
+- `zombie/scripting/objects/ModRegistries.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/objects/ModRegistries.java:20`: `LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/scripting/objects/ModRegistries.java:25`: `LuaManager.RunLua(file.getAbsolutePath());`
+- `zombie/scripting/objects/Photo.java:490`: `public static final Photo SOMETHING_OVEREXPOSED = Photo.registerBase("SomethingOverexposed");`
+- `zombie/scripting/objects/VehicleScript.java:21`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/scripting/objects/VehicleScript.java:22`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/objects/VehicleScript.java:1170`: `KahluaTable kahluaTable;`
+- `zombie/scripting/objects/VehicleScript.java:1171`: `KahluaTable o = part.tables == null ? null : part.tables.get(child.id);`
+- `zombie/scripting/objects/VehicleScript.java:1172`: `KahluaTable table = this.LoadTable(child, o instanceof KahluaTable ? (kahluaTable = o) : null);`
+- `zombie/scripting/objects/VehicleScript.java:1331`: `private KahluaTable LoadTable(ScriptParser.Block block, KahluaTable existing) {`
+- `zombie/scripting/objects/VehicleScript.java:1332`: `KahluaTable table = existing == null ? LuaManager.platform.newTable() : existing;`
+- `zombie/scripting/objects/VehicleScript.java:1342`: `KahluaTable kahluaTable;`
+- `zombie/scripting/objects/VehicleScript.java:1344`: `KahluaTable table2 = this.LoadTable(child, o instanceof KahluaTable ? (kahluaTable = (KahluaTable)o) : null);`
+- `zombie/scripting/objects/VehicleScript.java:2444`: `public THashMap<String, KahluaTable> tables;`
+- `zombie/scripting/objects/VehicleScript.java:2534`: `for (Map.Entry<String, KahluaTable> entry : this.tables.entrySet()) {`
+- `zombie/scripting/objects/VehicleScript.java:2535`: `KahluaTable copyOfTable = LuaManager.copyTable(entry.getValue());`
+- `zombie/scripting/ScriptManager.java:23`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/ScriptManager.java:1050`: `if (LuaManager.caller.protectedCallBoolean(LuaManager.thread, LuaManager.getFunctionObject("doesSeasonRecipeExist"), learnableRecipe).booleanValue()) {`
+- `zombie/scripting/ScriptManager.java:1053`: `if (LuaManager.caller.protectedCallBoolean(LuaManager.thread, LuaManager.getFunctionObject("doesMiscRecipeExist"), learnableRecipe).booleanValue()) {`
+- `zombie/scripting/ScriptManager.java:1680`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/scripting/ScriptManager.java:1683`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, scriptItems);`
+- `zombie/scripting/ui/XuiSkin.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/scripting/ui/XuiSkin.java:327`: `return LuaManager.getFunctionObject(this.luaCanOpenWindow);`
+- `zombie/scripting/ui/XuiSkin.java:334`: `return LuaManager.getFunctionObject(this.luaOpenWindow);`
+- `zombie/spnetwork/SinglePlayerClient.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/spnetwork/SinglePlayerClient.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/spnetwork/SinglePlayerClient.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/spnetwork/SinglePlayerClient.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/spnetwork/SinglePlayerClient.java:120`: `public static void sendClientCommand(IsoPlayer player, String module, String command, KahluaTable args2) {`
+- `zombie/spnetwork/SinglePlayerClient.java:128`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/spnetwork/SinglePlayerClient.java:146`: `KahluaTable tbl = null;`
+- `zombie/spnetwork/SinglePlayerClient.java:148`: `tbl = LuaManager.platform.newTable();`
+- `zombie/spnetwork/SinglePlayerClient.java:157`: `LuaEventManager.triggerEvent("OnServerCommand", module, command, tbl);`
+- `zombie/spnetwork/SinglePlayerServer.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/spnetwork/SinglePlayerServer.java:10`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/spnetwork/SinglePlayerServer.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/spnetwork/SinglePlayerServer.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/spnetwork/SinglePlayerServer.java:48`: `private static void sendObjectChange(IsoObject o, IsoObjectChange change, KahluaTable tbl, UdpConnection c) {`
+- `zombie/spnetwork/SinglePlayerServer.java:65`: `public static void sendObjectChange(IsoObject o, IsoObjectChange change, KahluaTable tbl) {`
+- `zombie/spnetwork/SinglePlayerServer.java:84`: `KahluaTable t = LuaManager.platform.newTable();`
+- `zombie/spnetwork/SinglePlayerServer.java:107`: `public static void sendServerCommand(String module, String command, KahluaTable args2, UdpConnection c) {`
+- `zombie/spnetwork/SinglePlayerServer.java:114`: `KahluaTableIterator it = args2.iterator();`
+- `zombie/spnetwork/SinglePlayerServer.java:128`: `public static void sendServerCommand(String module, String command, KahluaTable args2) {`
+- `zombie/spnetwork/SinglePlayerServer.java:202`: `KahluaTable tbl = null;`
+- `zombie/spnetwork/SinglePlayerServer.java:204`: `tbl = LuaManager.platform.newTable();`
+- `zombie/spnetwork/SinglePlayerServer.java:221`: `LuaEventManager.triggerEvent("OnClientCommand", module, command, player, tbl);`
+- `zombie/text/templating/ITemplateBuilder.java:6`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/text/templating/ITemplateBuilder.java:15`: `public String Build(String var1, KahluaTableImpl var2);`
+- `zombie/text/templating/ITemplateBuilder.java:17`: `public void RegisterKey(String var1, KahluaTableImpl var2);`
+- `zombie/text/templating/ReplaceProvider.java:10`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/text/templating/ReplaceProvider.java:35`: `public void addKey(String key, KahluaTableImpl table) {`
+- `zombie/text/templating/ReplaceProviderLua.java:8`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/text/templating/ReplaceProviderLua.java:70`: `public void fromLuaTable(KahluaTableImpl table) {`
+- `zombie/text/templating/ReplaceProviderLua.java:78`: `if (!(object instanceof KahluaTableImpl)) continue;`
+- `zombie/text/templating/ReplaceProviderLua.java:79`: `KahluaTableImpl subTable = (KahluaTableImpl)object;`
+- `zombie/text/templating/TemplateText.java:7`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/text/templating/TemplateText.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/text/templating/TemplateText.java:41`: `public static String Build(String input, KahluaTableImpl table) {`
+- `zombie/text/templating/TemplateText.java:51`: `public static void RegisterKey(String key, KahluaTableImpl table) {`
+- `zombie/text/templating/TemplateText.java:88`: `LuaEventManager.triggerEvent("OnTemplateTextInit");`
+- `zombie/text/templating/TemplateTextBuilder.java:11`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/text/templating/TemplateTextBuilder.java:48`: `public String Build(String input, KahluaTableImpl table) {`
+- `zombie/text/templating/TemplateTextBuilder.java:79`: `public void RegisterKey(String key, KahluaTableImpl table) {`
+- `zombie/ui/AtomUI.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/AtomUI.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/AtomUI.java:24`: `KahluaTable table;`
+- `zombie/ui/AtomUI.java:69`: `public AtomUI(KahluaTable table) {`
+- `zombie/ui/AtomUI.java:103`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaRenderUpdate, this.table);`
+- `zombie/ui/AtomUI.java:248`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaMouseButtonDown, new Object[]{this.table, BoxedStaticValues.toDouble(btn), BoxedStaticValues.toDouble(lx), BoxedStaticValues.toDouble(ly)});`
+- `zombie/ui/AtomUI.java:273`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaMouseButtonUp, new Object[]{this.table, BoxedStaticValues.toDouble(btn), BoxedStaticValues.toDouble(lx), BoxedStaticValues.toDouble(ly)});`
+- `zombie/ui/AtomUI.java:290`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaMouseButtonDownOutside, new Object[]{this.table, BoxedStaticValues.toDouble(btn), BoxedStaticValues.toDouble(local[0]), BoxedStaticValues.toDouble(local[1])});`
+- `zombie/ui/AtomUI.java:305`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaMouseButtonUpOutside, new Object[]{this.table, BoxedStaticValues.toDouble(btn), BoxedStaticValues.toDouble(local[0]), BoxedStaticValues.toDouble(local[1])});`
+- `zombie/ui/AtomUI.java:324`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaMouseWheel, new Object[]{this.table, BoxedStaticValues.toDouble(del), BoxedStaticValues.toDouble(lx), BoxedStaticValues.toDouble(ly)});`
+- `zombie/ui/AtomUI.java:354`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaMouseMove, new Object[]{this.table, BoxedStaticValues.toDouble(dx), BoxedStaticValues.toDouble(dy)});`
+- `zombie/ui/AtomUI.java:371`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaMouseMoveOutside, new Object[]{this.table, BoxedStaticValues.toDouble(dx), BoxedStaticValues.toDouble(dy)});`
+- `zombie/ui/AtomUI.java:384`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaUpdate, this.table);`
+- `zombie/ui/AtomUI.java:417`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaKeyPress, this.table, BoxedStaticValues.toDouble(key));`
+- `zombie/ui/AtomUI.java:434`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaKeyRepeat, this.table, BoxedStaticValues.toDouble(key));`
+- `zombie/ui/AtomUI.java:451`: `Boolean res = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), this.luaKeyRelease, this.table, BoxedStaticValues.toDouble(key));`
+- `zombie/ui/AtomUI.java:462`: `public KahluaTable getLuaLocalPosition(double x, double y) {`
+- `zombie/ui/AtomUI.java:464`: `KahluaTable data = LuaManager.platform.newTable();`
+- `zombie/ui/AtomUI.java:470`: `public KahluaTable getLuaAbsolutePosition(double x, double y) {`
+- `zombie/ui/AtomUI.java:472`: `KahluaTable data = LuaManager.platform.newTable();`
+- `zombie/ui/AtomUI.java:478`: `public KahluaTable getLuaParentPosition(double x, double y) {`
+- `zombie/ui/AtomUI.java:481`: `KahluaTable data = LuaManager.platform.newTable();`
+- `zombie/ui/AtomUI.java:561`: `public KahluaTable getColor() {`
+- `zombie/ui/AtomUI.java:562`: `KahluaTable data = LuaManager.platform.newTable();`
+- `zombie/ui/AtomUI.java:570`: `public KahluaTable getTable() {`
+- `zombie/ui/AtomUI.java:731`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaResize, this.table, BoxedStaticValues.toDouble(this.width), BoxedStaticValues.toDouble(this.height));`
+- `zombie/ui/AtomUIMap.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/AtomUIMap.java:19`: `public AtomUIMap(KahluaTable table) {`
+- `zombie/ui/AtomUIText.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/AtomUIText.java:40`: `public AtomUIText(KahluaTable table) {`
+- `zombie/ui/AtomUITextEntry.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/AtomUITextEntry.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/AtomUITextEntry.java:61`: `public AtomUITextEntry(KahluaTable table) {`
+- `zombie/ui/AtomUITextEntry.java:311`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:356`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:365`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:624`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:636`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:658`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITextEntry.java:682`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), this.luaOnTextChange, this.table);`
+- `zombie/ui/AtomUITexture.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/AtomUITexture.java:35`: `public AtomUITexture(KahluaTable table) {`
+- `zombie/ui/DialogButton.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/DialogButton.java:81`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseDown"), this.table, x, y);`
+- `zombie/ui/DialogButton.java:91`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseMove"), this.table, dx, dy);`
+- `zombie/ui/DialogButton.java:100`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseMoveOutside"), this.table, dx, dy);`
+- `zombie/ui/DialogButton.java:108`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseUp"), this.table, x, y);`
+- `zombie/ui/GenericButton.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/GenericButton.java:53`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseDown"), this.table, x, y);`
+- `zombie/ui/GenericButton.java:62`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseMove"), this.table, dx, dy);`
+- `zombie/ui/GenericButton.java:71`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseMoveOutside"), this.table, dx, dy);`
+- `zombie/ui/GenericButton.java:80`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onMouseUp"), this.table, x, y);`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:6`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:23`: `public ISContextMenuWrapper(KahluaTable table) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:29`: `KahluaTable self = (KahluaTable)LuaManager.env.rawget("ISContextMenu");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:43`: `this.table.rawset("borderColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 1.0, 1.0, 1.0, 0.15));`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:44`: `this.table.rawset("backgroundColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.1, 0.1, 0.1, 0.7));`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:45`: `this.table.rawset("backgroundColorMouseOver", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.3, 0.3, 0.3, 1.0));`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:52`: `this.table.rawset("parent", (Object)LuaManager.platform.newTable());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:54`: `this.table.rawset("options", (Object)LuaManager.platform.newTable());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:56`: `this.table.rawset("optionPool", (Object)LuaManager.platform.newTable());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:69`: `KahluaTable options = this.getOptions();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:70`: `KahluaTable optionPool = this.getOptionPool();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:71`: `KahluaTableIterator iterator2 = options.iterator();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:84`: `private KahluaTable getOptions() {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:85`: `return (KahluaTable)this.table.rawget("options");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:88`: `private KahluaTable getOptionPool() {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:89`: `return (KahluaTable)this.table.rawget("optionPool");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:100`: `private KahluaTable allocOption(String name, Object target, Object onSelect, Object ... params) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:101`: `KahluaTable option;`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:102`: `KahluaTable optionPool = this.getOptionPool();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:104`: `option = LuaManager.platform.newTable();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:106`: `option = (KahluaTable)optionPool.rawget(optionPool.size());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:122`: `public void addSubMenu(KahluaTable option, KahluaTable menu) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:126`: `public KahluaTable addOption(String name, Object target, Object onSelect, Object ... params) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:130`: `KahluaTable option = this.allocOption(name, target, onSelect, params);`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:140`: `public KahluaTable addDebugOption(String name, Object target, Object onSelect, Object ... params) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:144`: `KahluaTable option = this.addOption(name, target, onSelect, params);`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:150`: `public KahluaTable addGetUpOption(String name, Object target, Object onSelect, Object ... params) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:163`: `public KahluaTable getOptionFromName(String name) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:164`: `KahluaTableIterator iterator2 = this.getOptions().iterator();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:166`: `KahluaTableImpl option = (KahluaTableImpl)iterator2.getValue();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:174`: `KahluaTable optionPool = this.getOptionPool();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:175`: `KahluaTable options = this.getOptions();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:176`: `KahluaTable lastOption = (KahluaTable)options.rawget(options.size());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:215`: `KahluaTable options = (KahluaTable)this.table.rawget("options");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:216`: `KahluaTableIterator iterator2 = options.iterator();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:218`: `KahluaTable k = (KahluaTable)iterator2.getValue();`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:286`: `KahluaTable context = LuaHelpers.getPlayerContextMenu(player);`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:288`: `KahluaTable subMenuPool = (KahluaTable)context.rawget("subMenuPool");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:292`: `subInstance = new ISContextMenuWrapper((KahluaTable)subMenuPool.rawget(subMenuPool.size()));`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:312`: `KahluaTable instanceMap = (KahluaTable)context.rawget("instanceMap");`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:317`: `public KahluaTable addActionsOption(String text, Object getActionsFunction, Object ... args2) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:319`: `IsoPlayer character = LuaManager.GlobalObject.getSpecificPlayer(player.intValue());`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:320`: `return this.addOption(text, character, LuaManager.getFunctionObject("ISTimedActionQueue.queueActions"), getActionsFunction, args2);`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:323`: `public KahluaTable getContextFromOption(String optionName) {`
+- `zombie/ui/ISUIWrapper/ISContextMenuWrapper.java:327`: `return (KahluaTable)((KahluaTable)this.table.rawget("instanceMap")).rawget(this.getOptionFromName(optionName).rawget("subOption"));`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:12`: `public ISPanelWrapper(KahluaTable table) {`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:18`: `KahluaTable self = (KahluaTable)LuaManager.env.rawget("ISPanel");`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:24`: `this.table.rawset("backgroundColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.0, 0.0, 0.0, 0.5));`
+- `zombie/ui/ISUIWrapper/ISPanelWrapper.java:25`: `this.table.rawset("borderColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.4, 0.4, 0.4, 1.0));`
+- `zombie/ui/ISUIWrapper/ISScrollBarWrapper.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/ISScrollBarWrapper.java:12`: `public ISScrollBarWrapper(KahluaTable table) {`
+- `zombie/ui/ISUIWrapper/ISScrollBarWrapper.java:17`: `KahluaTable parentTable = (KahluaTable)this.table.rawget("parent");`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:13`: `public ISToolTipWrapper(KahluaTable table) {`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:19`: `KahluaTable self = (KahluaTable)LuaManager.env.rawget("ISToolTip");`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:25`: `this.table.rawset("borderColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.4, 0.4, 0.4, 1.0));`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:26`: `this.table.rawset("backgroundColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.0, 0.0, 0.0, 0.0));`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:33`: `KahluaTable descriptionPanel = (KahluaTable)LuaHelpers.callLuaClass("ISRichTextPanel", "new", null, 0.0, 0.0, 0.0, 0.0);`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:41`: `descriptionPanel.rawset("backgroundColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 0.0, 0.0, 0.0, 0.3));`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:42`: `descriptionPanel.rawset("borderColor", (Object)this.setRGBA(LuaManager.platform.newTable(), 1.0, 1.0, 1.0, 0.1));`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:60`: `this.setRGBA((KahluaTable)this.table.rawget("borderColor"), 0.4, 0.4, 0.4, 1.0);`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:61`: `this.setRGBA((KahluaTable)this.table.rawget("backgroundColor"), 0.0, 0.0, 0.0, 0.0);`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:71`: `KahluaTable descriptionPanel = (KahluaTable)this.table.rawget("descriptionPanel");`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:74`: `this.setRGBA((KahluaTable)descriptionPanel.rawget("backgroundColor"), 0.0, 0.0, 0.0, 0.3);`
+- `zombie/ui/ISUIWrapper/ISToolTipWrapper.java:75`: `this.setRGBA((KahluaTable)descriptionPanel.rawget("borderColor"), 1.0, 1.0, 1.0, 0.1);`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:15`: `protected KahluaTable table;`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:17`: `public ISUIElementWrapper(KahluaTable table) {`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:26`: `KahluaTable self = (KahluaTable)LuaManager.env.rawget("ISUIElement");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:27`: `this.table = LuaManager.platform.newTable();`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:63`: `this.table.rawset("children", (Object)LuaManager.platform.newTable());`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:64`: `KahluaTable uiElement = (KahluaTable)LuaManager.env.rawget("ISUIElement");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:79`: `public KahluaTable getTable() {`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:93`: `LuaManager.caller.protectedCall(LuaManager.thread, visibleFunction, visibleTarget, this.table);`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:127`: `KahluaTable vscrollTable = (KahluaTable)this.table.rawget("vscroll");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:139`: `KahluaTable hscrollTable = (KahluaTable)this.table.rawget("hscroll");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:155`: `KahluaTable hscrollTable = (KahluaTable)this.table.rawget("hscroll");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:282`: `KahluaTable vscrollTable = (KahluaTable)this.table.rawget("vscroll");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:290`: `KahluaTable vscrollTable = (KahluaTable)this.table.rawget("vscroll");`
+- `zombie/ui/ISUIWrapper/ISUIElementWrapper.java:306`: `protected KahluaTable setRGBA(KahluaTable rgba, double r, double g, double b, double a) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:11`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:15`: `public static Object callLuaClass(String type, String function, KahluaTable context, Object ... args2) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:23`: `public static Object[] callLuaClassReturnMultiple(String type, String function, KahluaTable context, Object ... args2) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:25`: `Object classObject = LuaManager.get(type);`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:26`: `Object functionObject = LuaManager.getFunctionObject(type + "." + function);`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:28`: `context = (KahluaTable)classObject;`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:39`: `LuaReturn result = LuaManager.caller.protectedCall(LuaManager.thread, functionObject, arguments);`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:50`: `public static KahluaTable getJoypadState(double playerNum) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:51`: `KahluaTable joypadState = (KahluaTable)LuaManager.env.rawget("JoypadState");`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:52`: `KahluaTable joypadStatePlayers = (KahluaTable)joypadState.rawget("players");`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:53`: `return (KahluaTable)joypadStatePlayers.rawget(playerNum + 1.0);`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:71`: `public static boolean tableContainsKey(KahluaTable table, Object value) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:75`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:83`: `public static boolean tableContainsValue(KahluaTable table, Object value) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:87`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:95`: `public static void tableSort(KahluaTable table, Comparator<Map.Entry<Object, Object>> comparator) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:97`: `KahluaTableIterator iterator2 = table.iterator();`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:109`: `public static KahluaTable getPlayerContextMenu(double id) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:110`: `KahluaTable data = LuaHelpers.getPlayerData(id);`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:112`: `return (KahluaTable)data.rawget("contextMenu");`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:117`: `public static KahluaTable getPlayerData(double id) {`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:118`: `KahluaTable playerData = (KahluaTable)LuaManager.env.rawget("ISPlayerData");`
+- `zombie/ui/ISUIWrapper/LuaHelpers.java:119`: `return (KahluaTable)playerData.rawget(id + 1.0);`
+- `zombie/ui/RadialProgressBar.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/RadialProgressBar.java:27`: `public RadialProgressBar(KahluaTable table, Texture tex) {`
+- `zombie/ui/UI3DModel.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/UI3DModel.java:37`: `public UI3DModel(KahluaTable table) {`
+- `zombie/ui/UIDebugConsole.java:22`: `import se.krka.kahlua.vm.KahluaException;`
+- `zombie/ui/UIDebugConsole.java:24`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/UIDebugConsole.java:302`: `LuaClosure closure = LuaCompiler.loadstring(processString, "console", LuaManager.env);`
+- `zombie/ui/UIDebugConsole.java:303`: `LuaReturn luaReturn = LuaManager.caller.protectedCall(LuaManager.thread, closure, new Object[0]);`
+- `zombie/ui/UIDebugConsole.java:305`: `catch (KahluaException ex) {`
+- `zombie/ui/UIDebugConsole.java:401`: `Class<LuaManager.GlobalObject> global = LuaManager.GlobalObject.class;`
+- `zombie/ui/UIElement.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/UIElement.java:9`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/ui/UIElement.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/UIElement.java:53`: `public KahluaTable table;`
+- `zombie/ui/UIElement.java:88`: `public UIElement(KahluaTable table) {`
+- `zombie/ui/UIElement.java:129`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onScrollPosChanged"), this.table, this.getXScroll(), this.getYScroll());`
+- `zombie/ui/UIElement.java:825`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseUpOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:835`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseDownOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:845`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseUpOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:855`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseDownOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:882`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onFocus"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:893`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(ui.getTable(), "onMouseDownOutside"), ui.getTable(), BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:898`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseDownOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:907`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseDown"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:930`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseDoubleClick"), this.table, BoxedStaticValues.toDouble(x2 - this.xScroll), BoxedStaticValues.toDouble(y2 - this.yScroll))`
+- `zombie/ui/UIElement.java:961`: `if (this.getTable() != null && UIManager.tableget(this.table, "onMouseWheel") != null && (o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseWheel"), this.table, BoxedStaticValues`
+- `zombie/ui/UIElement.java:985`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseMove"), this.table, BoxedStaticValues.toDouble(dx), BoxedStaticValues.toDouble(dy));`
+- `zombie/ui/UIElement.java:1003`: `return KahluaUtil.tostring(this.getTable(), UIManager.getDefaultThread());`
+- `zombie/ui/UIElement.java:1015`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseMoveOutside"), this.table, BoxedStaticValues.toDouble(dx), BoxedStaticValues.toDouble(dy));`
+- `zombie/ui/UIElement.java:1049`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseUpOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:1058`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onMouseUp"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:1078`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(this.getTable(), "onMouseButtonDown"), this.getTable(), BoxedStaticValues.toDouble(btn));`
+- `zombie/ui/UIElement.java:1143`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onResize"), this.table, this.getWidth(), this.getHeight());`
+- `zombie/ui/UIElement.java:1177`: `LuaManager.caller.protectedCallVoid(UIManager.getDefaultThread(), UIManager.tableget(ui.getTable(), "onRightMouseDownOutside"), ui.getTable(), BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:1182`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseDownOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScrol`
+- `zombie/ui/UIElement.java:1191`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseDown"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:1226`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseUpOutside"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll)`
+- `zombie/ui/UIElement.java:1235`: `Boolean o = LuaManager.caller.protectedCallBoolean(UIManager.getDefaultThread(), UIManager.tableget(this.table, "onRightMouseUp"), this.table, BoxedStaticValues.toDouble(x - this.xScroll), BoxedStaticValues.toDouble(y - this.yScroll));`
+- `zombie/ui/UIElement.java:1274`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), prerender, this.table);`
+- `zombie/ui/UIElement.java:1284`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), render, this.table);`
+- `zombie/ui/UIElement.java:1320`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), UIManager.tableget(this.table, "update"), this.table);`
+- `zombie/ui/UIElement.java:1583`: `public KahluaTable getTable() {`
+- `zombie/ui/UIElement.java:1587`: `public void setTable(KahluaTable table) {`
+- `zombie/ui/UIElement.java:1798`: `Boolean result = LuaManager.caller.pcallBoolean(UIManager.getDefaultThread(), functionObj, this.getTable(), BoxedStaticValues.toDouble(key));`
+- `zombie/ui/UIElement.java:1813`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), functionObj, this.getTable(), BoxedStaticValues.toDouble(key));`
+- `zombie/ui/UIElement.java:1827`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), functionObj, this.getTable(), BoxedStaticValues.toDouble(key));`
+- `zombie/ui/UIElement.java:1841`: `LuaManager.caller.pcallvoid(UIManager.getDefaultThread(), functionObj, this.getTable(), BoxedStaticValues.toDouble(key));`
+- `zombie/ui/UIManager.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ui/UIManager.java:10`: `import se.krka.kahlua.vm.KahluaThread;`
+- `zombie/ui/UIManager.java:15`: `import zombie.Lua.LuaEventManager;`
+- `zombie/ui/UIManager.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/UIManager.java:105`: `public static KahluaThread defaultthread;`
+- `zombie/ui/UIManager.java:106`: `public static KahluaThread previousThread;`
+- `zombie/ui/UIManager.java:271`: `LuaEventManager.triggerEvent("OnCreateUI");`
+- `zombie/ui/UIManager.java:300`: `if (LuaManager.thread == defaultthread) {`
+- `zombie/ui/UIManager.java:301`: `LuaEventManager.triggerEvent("OnPreUIDraw");`
+- `zombie/ui/UIManager.java:349`: `if (LuaManager.thread == defaultthread) {`
+- `zombie/ui/UIManager.java:350`: `LuaEventManager.triggerEvent("OnPostUIDraw");`
+- `zombie/ui/UIManager.java:536`: `LuaEventManager.triggerEvent("OnObjectLeftMouseButtonDown", UIManager.picked.tile, BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:544`: `LuaEventManager.triggerEvent("OnObjectLeftMouseButtonUp", UIManager.picked.tile, BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:557`: `LuaEventManager.triggerEvent("OnMouseWheel", BoxedStaticValues.toDouble(wheel));`
+- `zombie/ui/UIManager.java:570`: `LuaEventManager.triggerEvent("OnMouseMove", BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my), BoxedStaticValues.toDouble(mxw), BoxedStaticValues.toDouble(myw));`
+- `zombie/ui/UIManager.java:646`: `LuaEventManager.triggerEvent("OnKeyStartPressed", 10000 + btn);`
+- `zombie/ui/UIManager.java:647`: `LuaEventManager.triggerEvent("OnKeyPressed", 10000 + btn);`
+- `zombie/ui/UIManager.java:651`: `LuaEventManager.triggerEvent("OnKeyKeepPressed", 10000 + btn);`
+- `zombie/ui/UIManager.java:655`: `LuaEventManager.triggerEvent("OnMouseDown", BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:656`: `LuaEventManager.triggerEvent("OnKeyStartPressed", 10000);`
+- `zombie/ui/UIManager.java:657`: `LuaEventManager.triggerEvent("OnKeyPressed", 10000);`
+- `zombie/ui/UIManager.java:664`: `LuaEventManager.triggerEvent("OnMouseUp", BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:667`: `LuaEventManager.triggerEvent("OnKeyKeepPressed", 10000);`
+- `zombie/ui/UIManager.java:671`: `LuaEventManager.triggerEvent("OnRightMouseDown", BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:673`: `LuaEventManager.triggerEvent("OnObjectRightMouseButtonDown", UIManager.picked.tile, BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:686`: `LuaEventManager.triggerEvent("OnRightMouseUp", BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:688`: `LuaEventManager.triggerEvent("OnObjectRightMouseButtonUp", UIManager.picked.tile, BoxedStaticValues.toDouble(mx), BoxedStaticValues.toDouble(my));`
+- `zombie/ui/UIManager.java:706`: `LuaEventManager.triggerEvent("OnKeyKeepPressed", 10001);`
+- `zombie/ui/UIManager.java:710`: `LuaEventManager.triggerEvent("OnKeyStartPressed", 10001);`
+- `zombie/ui/UIManager.java:711`: `LuaEventManager.triggerEvent("OnKeyPressed", 10001);`
+- `zombie/ui/UIManager.java:1039`: `defaultthread = LuaManager.debugthread;`
+- `zombie/ui/UIManager.java:1052`: `LuaManager.thread.step = false;`
+- `zombie/ui/UIManager.java:1053`: `LuaManager.thread.stepInto = false;`
+- `zombie/ui/UIManager.java:1074`: `LuaManager.debugcaller.pcall(LuaManager.debugthread, LuaManager.env.rawget("DoLuaDebugger"), filename, pc);`
+- `zombie/ui/UIManager.java:1077`: `LuaManager.debugcaller.pcall(LuaManager.debugthread, LuaManager.env.rawget("DoLuaDebuggerOnBreak"), filename, pc);`
+- `zombie/ui/UIManager.java:1096`: `LuaManager.thread.step = true;`
+- `zombie/ui/UIManager.java:1097`: `LuaManager.thread.stepInto = true;`
+- `zombie/ui/UIManager.java:1102`: `LuaManager.thread.step = true;`
+- `zombie/ui/UIManager.java:1103`: `LuaManager.thread.stepInto = false;`
+- `zombie/ui/UIManager.java:1104`: `LuaManager.thread.lastCallFrameIdx = LuaManager.thread.getCurrentCoroutine().getCallframeTop();`
+- `zombie/ui/UIManager.java:1118`: `LuaManager.thread.step = true;`
+- `zombie/ui/UIManager.java:1119`: `LuaManager.thread.stepInto = true;`
+- `zombie/ui/UIManager.java:1124`: `LuaManager.thread.step = true;`
+- `zombie/ui/UIManager.java:1125`: `LuaManager.thread.stepInto = false;`
+- `zombie/ui/UIManager.java:1126`: `LuaManager.thread.lastCallFrameIdx = LuaManager.thread.getCurrentCoroutine().getCallframeTop();`
+- `zombie/ui/UIManager.java:1164`: `if (!LuaManager.thread.step && frameStage != 0) {`
+- `zombie/ui/UIManager.java:1181`: `public static KahluaThread getDefaultThread() {`
+- `zombie/ui/UIManager.java:1183`: `defaultthread = LuaManager.thread;`
+- `zombie/ui/UIManager.java:1364`: `public static Object tableget(KahluaTable table, Object key) {`
+- `zombie/ui/UITextBox2.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/ui/UITextBox2.java:358`: `this.blinkFrame = UIManager.defaultthread == LuaManager.debugthread ? (this.blinkFrame -= 0.5f) : (this.blinkFrame -= GameTime.getInstance().getRealworldSecondsSinceLastUpdate() * 30.0f);`
+- `zombie/ui/UITextBox2.java:700`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onPressUp"), (Object)this.getTable());`
+- `zombie/ui/UITextBox2.java:706`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onPressDown"), (Object)this.getTable());`
+- `zombie/ui/UITextBox2.java:712`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onCommandEntered"), (Object)this.getTable());`
+- `zombie/ui/UITextBox2.java:718`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onTextChange"), (Object)this.getTable());`
+- `zombie/ui/UITextBox2.java:725`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onOtherKey"), this.getTable(), key);`
+- `zombie/ui/UITextBox2.java:731`: `Object[] objectArray = LuaManager.caller.pcall(LuaManager.thread, UIManager.tableget(this.table, "onLostFocus"), (Object)this.getTable());`
+- `zombie/util/AddCoopPlayer.java:6`: `import zombie.Lua.LuaEventManager;`
+- `zombie/util/AddCoopPlayer.java:152`: `LuaEventManager.triggerEvent("OnCreatePlayer", this.player.playerIndex, this.player);`
+- `zombie/util/AddCoopPlayer.java:192`: `LuaEventManager.triggerEvent("OnCoopJoinFailed", playerIndex);`
+- `zombie/util/AdjacentFreeTileFinder.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/util/AdjacentFreeTileFinder.java:7`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/util/AdjacentFreeTileFinder.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/util/AdjacentFreeTileFinder.java:29`: `public static IsoGridSquare Find(IsoGridSquare gridSquare, IsoPlayer playerObj, KahluaTable excludeList) {`
+- `zombie/util/AdjacentFreeTileFinder.java:31`: `excludeList = LuaManager.platform.newTable();`
+- `zombie/util/AdjacentFreeTileFinder.java:33`: `KahluaTable choices = LuaManager.platform.newTable();`
+- `zombie/util/AdjacentFreeTileFinder.java:80`: `KahluaTableIterator iterator2 = choices.iterator();`
+- `zombie/util/AdjacentFreeTileFinder.java:93`: `private static boolean privTrySquare(IsoGridSquare src, IsoGridSquare test, KahluaTable excludeList) {`
+- `zombie/util/AdjacentFreeTileFinder.java:98`: `KahluaTableIterator iterator2 = excludeList.iterator();`
+- `zombie/vehicles/BaseVehicle.java:25`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/vehicles/BaseVehicle.java:26`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/vehicles/BaseVehicle.java:32`: `import zombie.Lua.LuaEventManager;`
+- `zombie/vehicles/BaseVehicle.java:33`: `import zombie.Lua.LuaManager;`
+- `zombie/vehicles/BaseVehicle.java:788`: `LuaEventManager.triggerEvent("OnSpawnVehicleStart", this);`
+- `zombie/vehicles/BaseVehicle.java:861`: `LuaEventManager.triggerEvent("OnSpawnVehicleEnd", this);`
+- `zombie/vehicles/BaseVehicle.java:2513`: `LuaEventManager.triggerEvent("OnEnterVehicle", player);`
+- `zombie/vehicles/BaseVehicle.java:2514`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/vehicles/BaseVehicle.java:2564`: `LuaEventManager.triggerEvent("OnContainerUpdate");`
+- `zombie/vehicles/BaseVehicle.java:4975`: `corpseSizeMul = ((KahluaTableImpl)chr.getModData()).rawgetFloat("corpseSize");`
+- `zombie/vehicles/BaseVehicle.java:7663`: `KahluaTable install = part.getTable("install");`
+- `zombie/vehicles/BaseVehicle.java:7674`: `KahluaTable uninstall = part.getTable("uninstall");`
+- `zombie/vehicles/BaseVehicle.java:7682`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/BaseVehicle.java:7686`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, arg1, arg2);`
+- `zombie/vehicles/BaseVehicle.java:7690`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/BaseVehicle.java:7694`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, arg1);`
+- `zombie/vehicles/BaseVehicle.java:7698`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/BaseVehicle.java:7702`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, arg1, arg2, arg3);`
+- `zombie/vehicles/BaseVehicle.java:7706`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/BaseVehicle.java:7710`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObj, arg, arg2);`
+- `zombie/vehicles/BaseVehicle.java:7714`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/BaseVehicle.java:7718`: `return LuaManager.caller.protectedCallBoolean(LuaManager.thread, functionObj, arg, arg2, arg3);`
+- `zombie/vehicles/BaseVehicle.java:7825`: `LuaManager.GlobalObject.playServerSound(sound, this.square);`
+- `zombie/vehicles/BaseVehicle.java:8135`: `LuaEventManager.triggerEvent("OnFillContainer", scriptType, part.getItemContainer().getType(), part.getItemContainer());`
+- `zombie/vehicles/BaseVehicle.java:8674`: `LuaEventManager.triggerEvent("OnPlayerGetDamage", chr, "CARCRASHDAMAGE", Float.valueOf(damage));`
+- `zombie/vehicles/BaseVehicle.java:9502`: `KahluaTableImpl car;`
+- `zombie/vehicles/BaseVehicle.java:9503`: `KahluaTableImpl cars;`
+- `zombie/vehicles/BaseVehicle.java:9506`: `KahluaTableImpl def = (KahluaTableImpl)LuaManager.env.rawget("SmashedCarDefinitions");`
+- `zombie/vehicles/BaseVehicle.java:9507`: `if (def != null && (cars = (KahluaTableImpl)def.rawget("cars")) != null && (car = (KahluaTableImpl)cars.rawget(this.getScriptName())) != null) {`
+- `zombie/vehicles/BaseVehicle.java:10394`: `return this.getAnimalTrailerSize() >= this.getCurrentTotalAnimalSize() + ((KahluaTableImpl)animal.getModData()).rawgetFloat("animalTrailerSize");`
+- `zombie/vehicles/EditVehicleState.java:23`: `import se.krka.kahlua.converter.KahluaConverterManager;`
+- `zombie/vehicles/EditVehicleState.java:26`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/vehicles/EditVehicleState.java:27`: `import se.krka.kahlua.vm.KahluaThread;`
+- `zombie/vehicles/EditVehicleState.java:28`: `import zombie.Lua.LuaManager;`
+- `zombie/vehicles/EditVehicleState.java:62`: `private KahluaTable table;`
+- `zombie/vehicles/EditVehicleState.java:72`: `this.luaEnv = new LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/vehicles/EditVehicleState.java:155`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/vehicles/EditVehicleState.java:172`: `public void setTable(KahluaTable table) {`
+- `zombie/vehicles/EditVehicleState.java:678`: `public KahluaTable env;`
+- `zombie/vehicles/EditVehicleState.java:679`: `public KahluaThread thread;`
+- `zombie/vehicles/EditVehicleState.java:682`: `public LuaEnvironment(J2SEPlatform platform, KahluaConverterManager converterManager, KahluaTable env) {`
+- `zombie/vehicles/EditVehicleState.java:685`: `this.thread = LuaManager.thread;`
+- `zombie/vehicles/EditVehicleState.java:686`: `this.caller = LuaManager.caller;`
+- `zombie/vehicles/UI3DScene.java:23`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/vehicles/UI3DScene.java:24`: `import se.krka.kahlua.vm.KahluaUtil;`
+- `zombie/vehicles/UI3DScene.java:27`: `import zombie.Lua.LuaManager;`
+- `zombie/vehicles/UI3DScene.java:180`: `public UI3DScene(KahluaTable table) {`
+- `zombie/vehicles/UI3DScene.java:593`: `return KahluaUtil.toDouble(multiTrack.getTracks().get(0).getDuration());`
+- `zombie/vehicles/UI3DScene.java:605`: `return KahluaUtil.toDouble(multiTrack.getTracks().get(0).getCurrentTimeValue());`
+- `zombie/vehicles/UI3DScene.java:1047`: `Double time = KahluaUtil.toDouble(keyframe.time);`
+- `zombie/vehicles/UI3DScene.java:1538`: `scenePolygon.rasterize((x, y) -> LuaManager.caller.protectedCallVoid(LuaManager.thread, arg1, arg2, BoxedStaticValues.toDouble(x), BoxedStaticValues.toDouble(y)));`
+- `zombie/vehicles/UI3DScene.java:2910`: `LuaManager.caller.pcall(UIManager.getDefaultThread(), this.this$0.getTable().rawget("onGizmoChanged"), this.this$0.table, delta);`
+- `zombie/vehicles/UI3DScene.java:3276`: `LuaManager.caller.pcall(UIManager.getDefaultThread(), this.this$0.getTable().rawget("onGizmoChanged"), this.this$0.table, delta);`
+- `zombie/vehicles/UI3DScene.java:3551`: `LuaManager.caller.pcall(UIManager.getDefaultThread(), this.this$0.getTable().rawget("onGizmoChanged"), this.this$0.table, delta);`
+- `zombie/vehicles/VehiclePart.java:9`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/vehicles/VehiclePart.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/vehicles/VehiclePart.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/vehicles/VehiclePart.java:54`: `private KahluaTable modData;`
+- `zombie/vehicles/VehiclePart.java:107`: `public KahluaTable getModData() {`
+- `zombie/vehicles/VehiclePart.java:109`: `this.modData = LuaManager.platform.newTable();`
+- `zombie/vehicles/VehiclePart.java:147`: `public KahluaTable getTable(String id) {`
+- `zombie/vehicles/VehiclePart.java:151`: `KahluaTable table = this.scriptPart.tables.get(id);`
+- `zombie/vehicles/VehiclePart.java:155`: `return LuaManager.copyTable(table);`
+- `zombie/vehicles/VehiclePart.java:822`: `LuaEventManager.triggerEvent("OnDeviceText", guid, codes, Float.valueOf(this.getX()), Float.valueOf(this.getY()), Float.valueOf(this.getZ()), line, this);`
+- `zombie/vehicles/VehiclePart.java:886`: `LuaEventManager.triggerEvent("OnVehicleDamageTexture", this.getVehicle().getDriverRegardlessOfTow());`
+- `zombie/vehicles/VehiclePart.java:889`: `LuaEventManager.triggerEvent("OnVehicleDamageTexture", this.getVehicle().getDriverRegardlessOfTow());`
+- `zombie/vehicles/VehiclePart.java:1008`: `Object functionObj = LuaManager.getFunctionObject(functionName);`
+- `zombie/vehicles/VehiclePart.java:1012`: `LuaManager.caller.protectedCallVoid(LuaManager.thread, functionObj, arg1, arg2);`
+- `zombie/vehicles/VehicleType.java:11`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/vehicles/VehicleType.java:12`: `import zombie.Lua.LuaManager;`
+- `zombie/vehicles/VehicleType.java:55`: `KahluaTableImpl vehicleZoneDistribution = (KahluaTableImpl)LuaManager.env.rawget("VehicleZoneDistribution");`
+- `zombie/vehicles/VehicleType.java:61`: `KahluaTableImpl zoneDefinition = (KahluaTableImpl)zoneEntry.getValue();`
+- `zombie/vehicles/VehicleType.java:62`: `KahluaTableImpl vehiclesInZone = (KahluaTableImpl)zoneDefinition.rawget("vehicles");`
+- `zombie/vehicles/VehicleType.java:69`: `KahluaTableImpl carTypeDefinition = (KahluaTableImpl)zoneEntryDefinition.getValue();`
+- `zombie/VirtualZombieManager.java:11`: `import zombie.Lua.LuaEventManager;`
+- `zombie/VirtualZombieManager.java:322`: `LuaEventManager.triggerEvent("OnZombieCreate", zombie);`
+- `zombie/world/moddata/GlobalModData.java:17`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/world/moddata/GlobalModData.java:19`: `import zombie.Lua.LuaEventManager;`
+- `zombie/world/moddata/GlobalModData.java:20`: `import zombie.Lua.LuaManager;`
+- `zombie/world/moddata/GlobalModData.java:41`: `private final Map<String, KahluaTable> modData = new HashMap<String, KahluaTable>();`
+- `zombie/world/moddata/GlobalModData.java:45`: `private KahluaTable createModDataTable() {`
+- `zombie/world/moddata/GlobalModData.java:46`: `return LuaManager.platform.newTable();`
+- `zombie/world/moddata/GlobalModData.java:56`: `LuaEventManager.triggerEvent("OnInitGlobalModData", WorldDictionary.isIsNewGame());`
+- `zombie/world/moddata/GlobalModData.java:66`: `for (Map.Entry<String, KahluaTable> entry : this.modData.entrySet()) {`
+- `zombie/world/moddata/GlobalModData.java:75`: `public KahluaTable getOrCreate(String tag) {`
+- `zombie/world/moddata/GlobalModData.java:76`: `KahluaTable table = this.get(tag);`
+- `zombie/world/moddata/GlobalModData.java:83`: `public KahluaTable get(String tag) {`
+- `zombie/world/moddata/GlobalModData.java:93`: `public KahluaTable create(String tag) {`
+- `zombie/world/moddata/GlobalModData.java:98`: `KahluaTable table = this.createModDataTable();`
+- `zombie/world/moddata/GlobalModData.java:103`: `public KahluaTable remove(String tag) {`
+- `zombie/world/moddata/GlobalModData.java:107`: `public void add(String tag, KahluaTable table) {`
+- `zombie/world/moddata/GlobalModData.java:112`: `KahluaTable table = this.get(tag);`
+- `zombie/world/moddata/GlobalModData.java:176`: `KahluaTable table = this.get(tag);`
+- `zombie/world/moddata/GlobalModData.java:231`: `for (Map.Entry<String, KahluaTable> entry : this.modData.entrySet()) {`
+- `zombie/world/moddata/GlobalModData.java:299`: `KahluaTable table = this.createModDataTable();`
+- `zombie/world/moddata/ModData.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/world/moddata/ModData.java:24`: `public static KahluaTable getOrCreate(String tag) {`
+- `zombie/world/moddata/ModData.java:28`: `public static KahluaTable get(String tag) {`
+- `zombie/world/moddata/ModData.java:36`: `public static KahluaTable create(String tag) {`
+- `zombie/world/moddata/ModData.java:40`: `public static KahluaTable remove(String tag) {`
+- `zombie/world/moddata/ModData.java:44`: `public static void add(String tag, KahluaTable table) {`
+- `zombie/worldMap/editor/WorldMapEditorState.java:10`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/worldMap/editor/WorldMapEditorState.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/editor/WorldMapEditorState.java:32`: `private KahluaTable table;`
+- `zombie/worldMap/editor/WorldMapEditorState.java:39`: `this.luaEnv = new EditVehicleState.LuaEnvironment(LuaManager.platform, LuaManager.converterManager, LuaManager.env);`
+- `zombie/worldMap/editor/WorldMapEditorState.java:124`: `UIManager.defaultthread = LuaManager.thread;`
+- `zombie/worldMap/editor/WorldMapEditorState.java:137`: `public void setTable(KahluaTable table) {`
+- `zombie/worldMap/MapDefinitions.java:7`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/worldMap/MapDefinitions.java:8`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `zombie/worldMap/MapDefinitions.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/MapDefinitions.java:34`: `Object object = LuaManager.env.rawget("LootMaps");`
+- `zombie/worldMap/MapDefinitions.java:35`: `if (!(object instanceof KahluaTable)) {`
+- `zombie/worldMap/MapDefinitions.java:38`: `KahluaTable lootMaps = (KahluaTable)object;`
+- `zombie/worldMap/MapDefinitions.java:40`: `if (!(object2 instanceof KahluaTable)) {`
+- `zombie/worldMap/MapDefinitions.java:43`: `KahluaTable init = (KahluaTable)object2;`
+- `zombie/worldMap/MapDefinitions.java:44`: `KahluaTableIterator it = init.iterator();`
+- `zombie/worldMap/markers/WorldMapMarkersV1.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/markers/WorldMapMarkersV1.java:43`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/markers/WorldMapMarkersV1.java:44`: `exposer.setExposed(WorldMapMarkersV1.class);`
+- `zombie/worldMap/markers/WorldMapMarkersV1.java:45`: `exposer.setExposed(WorldMapMarkerV1.class);`
+- `zombie/worldMap/markers/WorldMapMarkersV1.java:46`: `exposer.setExposed(WorldMapGridSquareMarkerV1.class);`
+- `zombie/worldMap/network/HiddenAuthors.java:17`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/network/HiddenAuthors.java:26`: `try (BufferedReader input = LuaManager.GlobalObject.getFileReader(FILE_NAME, false);){`
+- `zombie/worldMap/network/HiddenAuthors.java:56`: `String fileName = LuaManager.getLuaCacheDir() + File.separator + FILE_NAME;`
+- `zombie/worldMap/streets/EditStreetsV1.java:10`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/streets/EditStreetsV1.java:208`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/streets/EditStreetsV1.java:209`: `exposer.setExposed(EditStreetsV1.class);`
+- `zombie/worldMap/streets/EditStreetsV1.java:210`: `exposer.setExposed(EditStreetV1.class);`
+- `zombie/worldMap/streets/WorldMapStreetsV1.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/streets/WorldMapStreetsV1.java:102`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/streets/WorldMapStreetsV1.java:103`: `exposer.setExposed(WorldMapStreetsV1.class);`
+- `zombie/worldMap/streets/WorldMapStreetsV1.java:104`: `exposer.setExposed(WorldMapStreetV1.class);`
+- `zombie/worldMap/streets/WorldMapStreetsV1.java:105`: `EditStreetsV1.setExposed(exposer);`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:115`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:116`: `exposer.setExposed(WorldMapStyleV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:117`: `exposer.setExposed(WorldMapStyleLayerV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:118`: `exposer.setExposed(WorldMapLineStyleLayerV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:119`: `exposer.setExposed(WorldMapPolygonStyleLayerV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV1.java:120`: `exposer.setExposed(WorldMapTextureStyleLayerV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV2.java:6`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/styles/WorldMapStyleV2.java:54`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/styles/WorldMapStyleV2.java:55`: `exposer.setExposed(WorldMapStyleV2.class);`
+- `zombie/worldMap/styles/WorldMapStyleV2.java:56`: `exposer.setExposed(WorldMapPyramidStyleLayerV1.class);`
+- `zombie/worldMap/styles/WorldMapStyleV2.java:57`: `exposer.setExposed(WorldMapTextStyleLayerV1.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:8`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:101`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:102`: `exposer.setExposed(WorldMapSymbolsAPI.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:103`: `exposer.setExposed(WorldMapSymbolsV1.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:104`: `exposer.setExposed(WorldMapTextSymbolV1.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV1.java:105`: `exposer.setExposed(WorldMapTextureSymbolV1.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:12`: `import se.krka.kahlua.j2se.KahluaTableImpl;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:14`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:16`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:179`: `ArrayList<String> lotDirs = LuaManager.GlobalObject.getLotDirectories();`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:188`: `if (!Files.exists(path, new LinkOption[0]) || !((functionObj = LuaManager.GlobalObject.reloadLuaFile(absFilePath)) instanceof JavaFunction) && !(functionObj instanceof LuaClosure)) continue;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:189`: `LuaManager.caller.pcallvoid(LuaManager.thread, functionObj, this.ui.getTable());`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:238`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:239`: `exposer.setExposed(WorldMapSymbolsV2.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:240`: `exposer.setExposed(WorldMapTextSymbolV2.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:241`: `exposer.setExposed(WorldMapTextureSymbolV2.class);`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:537`: `public void setSharing(KahluaTable table) {`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:538`: `KahluaTableImpl playerTable;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:546`: `KahluaTableImpl tableImpl = (KahluaTableImpl)table;`
+- `zombie/worldMap/symbols/WorldMapSymbolsV2.java:555`: `if (!bEveryone && (playerTable = Type.tryCastTo(tableImpl.rawget("players"), KahluaTableImpl.class)) != null && !playerTable.isEmpty()) {`
+- `zombie/worldMap/symbols/WorldMapTextSymbol.java:9`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/symbols/WorldMapTextSymbol.java:68`: `boolean bl = illiterate = LuaManager.GlobalObject.getPlayer() != null && LuaManager.GlobalObject.getPlayer().hasTrait(CharacterTrait.ILLITERATE);`
+- `zombie/worldMap/symbols/WorldMapTextSymbol.java:79`: `boolean bl = illiterate = LuaManager.GlobalObject.getPlayer() != null && LuaManager.GlobalObject.getPlayer().hasTrait(CharacterTrait.ILLITERATE);`
+- `zombie/worldMap/UIWorldMap.java:8`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/worldMap/UIWorldMap.java:11`: `import zombie.Lua.LuaManager;`
+- `zombie/worldMap/UIWorldMap.java:103`: `public UIWorldMap(KahluaTable table) {`
+- `zombie/worldMap/UIWorldMap.java:455`: `public static void setExposed(LuaManager.Exposer exposer) {`
+- `zombie/worldMap/UIWorldMap.java:456`: `exposer.setExposed(MapItem.class);`
+- `zombie/worldMap/UIWorldMap.java:457`: `exposer.setExposed(MapSymbolDefinitions.class);`
+- `zombie/worldMap/UIWorldMap.java:458`: `exposer.setExposed(MapSymbolDefinitions.MapSymbolDefinition.class);`
+- `zombie/worldMap/UIWorldMap.java:459`: `exposer.setExposed(UIWorldMap.class);`
+- `zombie/worldMap/UIWorldMap.java:460`: `exposer.setExposed(UIWorldMapV1.class);`
+- `zombie/worldMap/UIWorldMap.java:461`: `exposer.setExposed(UIWorldMapV2.class);`
+- `zombie/worldMap/UIWorldMap.java:462`: `exposer.setExposed(UIWorldMapV3.class);`
+- `zombie/worldMap/UIWorldMap.java:463`: `exposer.setExposed(WorldMapGridSquareMarker.class);`
+- `zombie/worldMap/UIWorldMap.java:464`: `exposer.setExposed(WorldMapMarkers.class);`
+- `zombie/worldMap/UIWorldMap.java:465`: `exposer.setExposed(WorldMapRenderer.WorldMapBooleanOption.class);`
+- `zombie/worldMap/UIWorldMap.java:466`: `exposer.setExposed(WorldMapRenderer.WorldMapDoubleOption.class);`
+- `zombie/worldMap/UIWorldMap.java:467`: `exposer.setExposed(WorldMapVisited.class);`
+- `zombie/worldMap/UIWorldMap.java:468`: `WorldMapMarkersV1.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:469`: `WorldMapStreetsV1.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:470`: `WorldMapStyleV1.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:471`: `WorldMapStyleV2.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:472`: `WorldMapSymbolsV1.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:473`: `WorldMapSymbolsV2.setExposed(exposer);`
+- `zombie/worldMap/UIWorldMap.java:474`: `exposer.setExposed(WorldMapEditorState.class);`
+- `zombie/worldMap/UIWorldMap.java:475`: `exposer.setExposed(WorldMapSettings.class);`
+- `zombie/worldMap/UIWorldMap.java:476`: `exposer.setExposed(WorldMapClient.class);`
+- `zombie/WorldSoundManager.java:8`: `import zombie.Lua.LuaEventManager;`
+- `zombie/WorldSoundManager.java:475`: `LuaEventManager.triggerEvent("OnWorldSound", x, y, z, radius, volume, source2);`
+- `zombie/ZomboidFileSystem.java:41`: `import zombie.Lua.LuaEventManager;`
+- `zombie/ZomboidFileSystem.java:1267`: `LuaEventManager.triggerEvent("OnModsModified");`
+- `zombie/ZomboidGlobals.java:6`: `import se.krka.kahlua.vm.KahluaTable;`
+- `zombie/ZomboidGlobals.java:7`: `import zombie.Lua.LuaManager;`
+- `zombie/ZomboidGlobals.java:54`: `KahluaTable globals = (KahluaTable)LuaManager.env.rawget("ZomboidGlobals");`
+- `zombie/ZomboidGlobals.java:94`: `KahluaTable zg = (KahluaTable)LuaManager.env.rawget("ZomboidGlobals");`
+- `me/zed_0xff/zombie_buddy/Agent.java:71`: `Exposer.exposeClass(ZombieBuddy.class);`
+- `me/zed_0xff/zombie_buddy/Agent.java:101`: `if (arguments.containsKey("expose_classes")) {`
+- `me/zed_0xff/zombie_buddy/Agent.java:103`: `for (String className : classes = arguments.get("expose_classes").split(",")) {`
+- `me/zed_0xff/zombie_buddy/Agent.java:105`: `Exposer.exposeClass(className);`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:6`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:9`: `*  zombie.Lua.LuaEventManager`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:10`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:23`: `import zombie.Lua.LuaEventManager;`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:24`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:35`: `Object zb = LuaManager.env.rawget((Object)"ZombieBuddy");`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:36`: `if (zb instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:37`: `KahluaTable tbl = (KahluaTable)zb;`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:38`: `KahluaTable events = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:40`: `LuaManager.exposer.exposeGlobalClassFunction(events, EventsAPI.class, EventsAPI.class.getMethod("getAll", new Class[0]), "getAll");`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:41`: `LuaManager.exposer.exposeGlobalClassFunction(events, EventsAPI.class, EventsAPI.class.getMethod("getByName", String.class), "getByName");`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:42`: `LuaManager.exposer.exposeGlobalClassFunction(events, EventsAPI.class, EventsAPI.class.getMethod("getByFile", String.class), "getByFile");`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:47`: `KahluaTable mt = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:57`: `if (LuaManager.platform == null) {`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:62`: `LuaEventManager.getEvents(eventList, eventMap);`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:63`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:71`: `if (LuaManager.platform == null) {`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:76`: `LuaEventManager.getEvents(eventList, eventMap);`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:85`: `if (LuaManager.platform == null || filename == null) {`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:90`: `LuaEventManager.getEvents(eventList, eventMap);`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:91`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:92`: `KahluaTable tbl2 = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/EventsAPI.java:103`: `tbl2 = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/Exposer.java:6`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/Exposer.java:7`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/Exposer.java:8`: `*  zombie.Lua.LuaManager$Exposer`
+- `me/zed_0xff/zombie_buddy/Exposer.java:32`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:33`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:36`: `private static final HashMap<Class<?>, String> g_exposed_classes = new HashMap();`
+- `me/zed_0xff/zombie_buddy/Exposer.java:37`: `private static final HashMap<Class<?>, HashSet<String>> g_exposed_methods = new HashMap();`
+- `me/zed_0xff/zombie_buddy/Exposer.java:59`: `public static void exposeClassToLua(Class<?> cls) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:60`: `Logger.warn("exposeClassToLua() method is deprecated, use exposeClass() or @LuaClass annotation instead", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:61`: `Exposer.exposeClass(cls, null);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:64`: `public static boolean exposeClassToLua(String className) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:65`: `Logger.warn("exposeClassToLua() method is deprecated, use exposeClass() or @LuaClass annotation instead", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:66`: `return Exposer.exposeClass(className);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:69`: `public static void exposeClass(Class<?> cls) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:71`: `Exposer.exposeClass(cls, ann != null ? ann.name() : null);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:74`: `public static void exposeClass(Class<?> cls, String name) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:75`: `if (g_exposed_classes.containsKey(cls)) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:78`: `g_exposed_classes.put(cls, name != null ? name : "");`
+- `me/zed_0xff/zombie_buddy/Exposer.java:79`: `if (LuaManager.exposer != null && LuaManager.env != null) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:80`: `Exposer.exposeClassNow(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:84`: `private static void exposeClassNow(Class<?> cls) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:85`: `LuaManager.Exposer exposer = LuaManager.exposer;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:86`: `KahluaTable env = LuaManager.env;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:87`: `String name = g_exposed_classes.get(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:91`: `exposer.setExposed(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:92`: `exposer.exposeLikeJavaRecursively(cls, env);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:95`: `KahluaTable staticBase = Exposer.getOrCreateParentTable(env, name);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:100`: `exposer.setExposed(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:101`: `exposer.exposeLikeJavaRecursively(cls, staticBase);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:110`: `public static boolean exposeClass(String className) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:113`: `Logger.warn("exposeClass(\"" + className + "\"): class not found", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:116`: `Exposer.exposeClass(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:120`: `public static void exposeMethod(Class<?> cls, String methodName) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:122`: `Logger.error("exposeMethod(): cls and methodName must be /non-empty:", cls, methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:125`: `g_exposed_methods.computeIfAbsent(cls, k -> new HashSet()).add(methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:126`: `if (LuaManager.exposer != null && LuaManager.env != null) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:127`: `Exposer.exposeMethodNow(cls, methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:131`: `public static void exposeMethod(String className, String methodName) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:133`: `Logger.error("exposeMethod(): className and methodName must be non-empty:", className, methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:138`: `Logger.warn("exposeMethod(\"" + className + "\", \"" + methodName + "\"): class not found", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:141`: `Exposer.exposeMethod(cls, methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:145`: `return new ArrayList(g_exposed_classes.keySet());`
+- `me/zed_0xff/zombie_buddy/Exposer.java:149`: `return g_exposed_classes.containsKey(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:155`: `LuaManager.Exposer exposer = LuaManager.exposer;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:156`: `if (exposer == null) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:157`: `Logger.error("LuaManager.exposer is null!", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:160`: `KahluaTable staticBase = LuaManager.env;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:162`: `Logger.error("LuaManager.env is null!", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:165`: `for (Map.Entry<Class<?>, String> entry : g_exposed_classes.entrySet()) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:169`: `Exposer.exposeClassNow(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:171`: `for (Map.Entry<Class<?>, String> entry : g_exposed_classes.entrySet()) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:175`: `Exposer.exposeClassNow(cls);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:183`: `Logger.error("Cannot expose global Lua functions from " + clazz.getName() + ": " + e.getMessage(), new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:188`: `exposer.exposeGlobalFunctions(instance);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:191`: `Logger.error("exposeGlobalFunctions(" + clazz.getName() + "): " + t.getMessage(), new Object[0]);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:194`: `for (Map.Entry entry : g_exposed_methods.entrySet()) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:197`: `Exposer.exposeMethodNow(cls, methodName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:202`: `private static void exposeMethodNow(Class<?> cls, String methodName) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:203`: `LuaManager.Exposer exposer = LuaManager.exposer;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:204`: `KahluaTable staticBase = LuaManager.env;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:211`: `KahluaTable container = (KahluaTable)staticBase.rawget((Object)cls.getSimpleName());`
+- `me/zed_0xff/zombie_buddy/Exposer.java:214`: `container = (KahluaTable)Accessor.callByName(exposer, "createTableStructure", staticBase, packageStructure);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:220`: `exposer.exposeGlobalClassFunction(container, cls, method, method.getName());`
+- `me/zed_0xff/zombie_buddy/Exposer.java:224`: `exposer.exposeMethod(cls, method, method.getName(), staticBase);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:236`: `private static KahluaTable getOrCreateParentTable(KahluaTable root, String path) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:241`: `KahluaTable current = root;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:245`: `next = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/Exposer.java:248`: `if (!(next instanceof KahluaTable)) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:252`: `current = (KahluaTable)next;`
+- `me/zed_0xff/zombie_buddy/Exposer.java:274`: `public static void exposeAnnotatedClasses(String packageName) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:276`: `Exposer.exposeAnnotatedClasses(scanResult, packageName);`
+- `me/zed_0xff/zombie_buddy/Exposer.java:280`: `public static void exposeAnnotatedClasses(ScanResult scanResult, String packageName) {`
+- `me/zed_0xff/zombie_buddy/Exposer.java:293`: `Exposer.exposeClass(cls, ann.name());`
+- `me/zed_0xff/zombie_buddy/frontend/LogOverlay.java:227`: `Exposer.exposeClass(LogOverlay.class);`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:5`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:6`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:16`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:17`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:23`: `public static void addInvokersInfo(KahluaTable out, Object obj) {`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:31`: `List<Object> list = "se.krka.kahlua.integration.expose.MultiLuaJavaInvoker".equals(c.getName()) ? ((invokers = c.getMethod("getInvokers", new Class[0]).invoke(obj, new Object[0])) instanceof List && !(l = (List)invokers).isEmpty() ? l : nul`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:36`: `if (!"se.krka.kahlua.integration.expose.LuaJavaInvoker".equals(invokerClass.getName())) {`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:45`: `KahluaTable invokersTbl = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:49`: `KahluaTable invTbl = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:56`: `if (caller != null && "se.krka.kahlua.integration.expose.caller.MethodCaller".equals(caller.getClass().getName())) {`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:72`: `static KahluaTable mapToLuaTable(Map<?, ?> map) {`
+- `me/zed_0xff/zombie_buddy/LuaUtils.java:76`: `KahluaTable tbl = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/PatchEngine.java:138`: `if (ann.className().equals("zombie.Lua.LuaManager$Exposer") && ann.methodName().equals("exposeAll") && !ann.IKnowWhatIAmDoing()) {`
+- `me/zed_0xff/zombie_buddy/PatchEngine.java:140`: `Logger.error("XXX don't patch Exposer.exposeAll, use @Exposer.LuaClass annotation!", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/PatchEngine.java:543`: `Exposer.exposeAnnotatedClasses(scanResult, packageName);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:8`: `*  se.krka.kahlua.vm.KahluaException`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:9`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:10`: `*  se.krka.kahlua.vm.KahluaThread`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:13`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:30`: `import se.krka.kahlua.vm.KahluaException;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:31`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:32`: `import se.krka.kahlua.vm.KahluaThread;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:40`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:70`: `KahluaTable sharedEnv = LuaManager.env;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:72`: `int errorListSizeBefore = KahluaThread.m_errors_list.size();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:75`: `sharedEnv = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:76`: `KahluaTable mt = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:77`: `mt.rawset((Object)"__index", (Object)LuaManager.env);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:88`: `closure = LuaCompiler.loadstring((String)luaCode, (String)fileName, (KahluaTable)sharedEnv);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:89`: `if (chunks.indexOf(chunk) >= chunks.size() - 1 || (ret = LuaManager.caller.protectedCall(LuaManager.thread, (Object)closure, new Object[0])).isSuccess()) continue;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:95`: `KahluaThread workerThread = new KahluaThread((Platform)LuaManager.platform, sharedEnv);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:101`: `LuaReturn luaReturn = LuaManager.caller.protectedCall(LuaManager.thread, closure, new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:114`: `if (!(cause instanceof KahluaException)) continue;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/http/LuaHandler.java:116`: `errorPayloadRef.set(LuaJson.serializeKahluaException((KahluaException)cause, HttpServer.extractErrorsFromList(errorListSizeBeforeRef.get())));`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:5`: `*  se.krka.kahlua.vm.KahluaThread`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:6`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:32`: `import se.krka.kahlua.vm.KahluaThread;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:33`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:55`: `KahluaThread thread = LuaManager.thread;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:92`: `KahluaThread thread = LuaManager.thread;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:260`: `int errorListSizeAfter = KahluaThread.m_errors_list.size();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/HttpServer.java:266`: `errors[i - errorListSizeBefore] = (String)KahluaThread.m_errors_list.get(i);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:6`: `*  se.krka.kahlua.vm.KahluaException`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:7`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:8`: `*  se.krka.kahlua.vm.KahluaTableIterator`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:19`: `import se.krka.kahlua.vm.KahluaException;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:20`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:21`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:68`: `if (value instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:76`: `KahluaTable table = (KahluaTable)value;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:86`: `KahluaTableIterator iter = table.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:125`: `private static boolean isArray(KahluaTable table) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:130`: `KahluaTableIterator iter = table.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/LuaJson.java:168`: `public static JsonObject serializeKahluaException(KahluaException ex, String[] kahluaErrors) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_hide_dirs.java:38`: `@Patch(className="zombie.Lua.LuaManager", methodName="searchFolders")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:8`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:19`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:21`: `public class Patch_KahluaThread {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:24`: `@Patch(className="se.krka.kahlua.vm.KahluaUtil", methodName="fail", strictMatch=true)`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:50`: `if (LuaManager.thread == null) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:53`: `LuaCallFrame cf = LuaManager.thread.getCurrentCoroutine().currentCallFrame();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:127`: `@Patch(className="se.krka.kahlua.vm.KahluaThread", methodName="tableget")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_KahluaThread.java:138`: `returnValue = LuaManager.getFunctionObject((String)keyStr);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaEventManager.java:11`: `public class Patch_LuaEventManager {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaEventManager.java:13`: `@Patch(className="zombie.Lua.LuaEventManager", methodName="checkEvent")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaEventManager.java:21`: `@Patch(className="zombie.Lua.LuaEventManager", methodName="triggerEvent")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaEventManager.java:22`: `public static class Patch_triggerEvent {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:5`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:12`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:14`: `public class Patch_LuaManager {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:17`: `@Patch(className="zombie.Lua.LuaManager", methodName="RunLua")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:28`: `Logger.info("LuaManager.RunLua(\"" + filename + "\") took " + elapsedMS + " ms", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:33`: `@Patch(className="zombie.Lua.LuaManager", methodName="LoadDirBase")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:37`: `Logger.info("LuaManager.LoadDirBase(\"" + sub + "\") ...", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:45`: `Logger.info("LuaManager.LoadDirBase(\"" + sub + "\") took " + elapsedMS + " ms", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:50`: `@Patch(className="zombie.Lua.LuaManager", methodName="init")`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:54`: `Logger.debug("before LuaManager.init", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:59`: `Logger.debug("after LuaManager.init", new Object[0]);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/Patch_LuaManager.java:65`: `LuaManager.RunLua((String)initScript);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBEventLog.java:5`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBEventLog.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBEventLog.java:49`: `public static void include(KahluaTable names) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBEventLog.java:57`: `public static void exclude(KahluaTable names) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBEventLog.java:73`: `private static void addNames(KahluaTable t, Set<String> set) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBPacketLog.java:5`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBPacketLog.java:15`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBPacketLog.java:49`: `public static void include(KahluaTable names) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBPacketLog.java:57`: `public static void exclude(KahluaTable names) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/ZBPacketLog.java:73`: `private static void addNames(KahluaTable t, Set<String> set) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:8`: `*  se.krka.kahlua.vm.KahluaTable`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:9`: `*  se.krka.kahlua.vm.KahluaTableIterator`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:11`: `*  zombie.Lua.LuaManager`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:36`: `import se.krka.kahlua.vm.KahluaTable;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:37`: `import se.krka.kahlua.vm.KahluaTableIterator;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:39`: `import zombie.Lua.LuaManager;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:43`: `public static KahluaTable zbInspect(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:48`: `public static KahluaTable zbInspect(Object obj, Boolean bPrivate) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:52`: `KahluaTable result = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:65`: `KahluaTable elemTypes = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:79`: `public static KahluaTable zbMethod(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:84`: `public static KahluaTable zbMethods(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:89`: `public static KahluaTable zbMethods(Object obj, Boolean bPrivate) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:94`: `KahluaTable outArr = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:96`: `KahluaTable tmp = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:99`: `if (invokers instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:100`: `KahluaTable invTbl = (KahluaTable)invokers;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:101`: `ArrayList<KahluaTable> invList = new ArrayList<KahluaTable>();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:102`: `KahluaTableIterator it = invTbl.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:105`: `if (!(v instanceof KahluaTable)) continue;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:106`: `invList.add((KahluaTable)v);`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:110`: `for (KahluaTable t2 : invList) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:182`: `public static KahluaTable zbFields(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:187`: `public static KahluaTable zbFields(Object obj, Boolean bPrivate) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:192`: `KahluaTable result = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:237`: `public static KahluaTable zbKeys(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:238`: `if (obj instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:239`: `KahluaTable tbl = (KahluaTable)obj;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:240`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:241`: `KahluaTableIterator it = tbl.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:250`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:261`: `public static KahluaTable zbValues(Object obj) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:262`: `if (obj instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:263`: `KahluaTable tbl = (KahluaTable)obj;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:264`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:265`: `KahluaTableIterator it = tbl.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:274`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:285`: `public static KahluaTable zbMap(Object obj, String methodName) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:293`: `public static KahluaTable zbMap(Object obj, LuaClosure closure) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:297`: `if (obj instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:298`: `KahluaTable tbl = (KahluaTable)obj;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:299`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:300`: `KahluaTableIterator it = tbl.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:306`: `LuaReturn ret = LuaManager.caller.protectedCall(LuaManager.thread, (Object)closure, new Object[]{key, value = it.getValue()});`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:327`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:333`: `LuaReturn ret = LuaManager.caller.protectedCall(LuaManager.thread, (Object)closure, new Object[]{key, value = e.getValue()});`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:354`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:360`: `LuaReturn ret = LuaManager.caller.protectedCall(LuaManager.thread, (Object)closure, new Object[]{key, value = list.get(i)});`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:395`: `private static KahluaTable zbMapByMethod(Object obj, String methodName) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:396`: `if (obj instanceof KahluaTable) {`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:397`: `KahluaTable tbl = (KahluaTable)obj;`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:398`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:399`: `KahluaTableIterator it = tbl.iterator();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:410`: `KahluaTable out = LuaManager.platform.newTable();`
+- `me/zed_0xff/zombie_buddy/patches/experimental/zbUtils.java:421`: `KahluaTable out = LuaManager.platform.newTable();`
+- Output capped at 5,000 of 5,066 hits; use the search index for the remainder.

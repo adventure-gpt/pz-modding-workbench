@@ -1,0 +1,19 @@
+{
+  "name": "Example Mod",
+  "source": "ExampleMod",
+  "workshopId": "0000000000",
+  "modIds": ["ExampleMod"],
+  "java": {
+    "required": false,
+    "package": "",
+    "rejectSidecar": false
+  },
+  "tests": [
+    {
+      "name": "project-test-suite",
+      "path": "ExampleMod\\tests\\run-tests.ps1",
+      "arguments": []
+    }
+  ],
+  "audits": []
+}

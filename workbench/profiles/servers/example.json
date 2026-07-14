@@ -1,0 +1,8 @@
+{
+  "name": "example-server",
+  "kind": "disposable-integration",
+  "ini": "{{ZOMBOID_USER}}\\Server\\example-server.ini",
+  "sandbox": "{{ZOMBOID_USER}}\\Server\\example-server_SandboxVars.lua",
+  "save": "{{ZOMBOID_USER}}\\Saves\\Multiplayer\\example-server",
+  "backupRoot": "{{ZOMBOID_USER}}\\ServerBackups"
+}

@@ -1,0 +1,30 @@
+﻿# Source JAR: C:\Program Files (x86)\Steam\steamapps\workshop\content\108600\3619862853\mods\ZombieBuddy\libs\ZombieBuddy.jar
+# SHA-256: 6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6
+# Generated: 2026-07-14T02:14:36.7021442-04:00
+
+Compiled from "ZombieBuddy.java"
+public class me.zed_0xff.zombie_buddy.ZombieBuddy {
+  public me.zed_0xff.zombie_buddy.ZombieBuddy();
+    descriptor: ()V
+
+  public static java.lang.String getVersion();
+    descriptor: ()Ljava/lang/String;
+
+  public static java.lang.String getFullVersionString();
+    descriptor: ()Ljava/lang/String;
+
+  public static void setAutoFixModOrder(boolean);
+    descriptor: (Z)V
+
+  public static se.krka.kahlua.vm.KahluaTable getActiveJavaMods();
+    descriptor: ()Lse/krka/kahlua/vm/KahluaTable;
+
+  public static java.lang.String getClosureFilename(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/lang/String;
+
+  public static se.krka.kahlua.vm.KahluaTable getClosureInfo(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Lse/krka/kahlua/vm/KahluaTable;
+
+  public static se.krka.kahlua.vm.KahluaTable getCallableInfo(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Lse/krka/kahlua/vm/KahluaTable;
+}

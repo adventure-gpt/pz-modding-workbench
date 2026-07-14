@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "name": "Project Zomboid runtime",
+      "kind": "exact-local-build",
+      "location": "configured gameRoot and gameJar",
+      "priority": 1
+    },
+    {
+      "name": "ZombieBuddy",
+      "kind": "optional-local-and-upstream",
+      "location": "configured ZombieBuddy install or https://github.com/zed-0xff/ZombieBuddy",
+      "priority": 2
+    },
+    {
+      "name": "ZBSpec",
+      "kind": "optional-upstream",
+      "location": "https://github.com/zed-0xff/ZBSpec",
+      "priority": 3
+    },
+    {
+      "name": "PZwiki",
+      "kind": "current-community-documentation",
+      "location": "https://pzwiki.net/wiki/Modding",
+      "priority": 4
+    }
+  ]
+}
