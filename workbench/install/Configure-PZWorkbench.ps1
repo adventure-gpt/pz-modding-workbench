@@ -124,20 +124,28 @@ $config | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $configPath -Encod
 $agentsTemplate = (Get-Content -LiteralPath (Join-Path $WorkbenchRoot 'AGENTS.template.md') -Raw).Replace('{{WORKBENCH_ROOT}}', $WorkbenchRoot)
 Set-ManagedAgentsBlock (Join-Path $WorkspaceRoot 'AGENTS.md') $agentsTemplate.Trim()
 
-$skillSource = Join-Path $WorkbenchRoot 'skill\project-zomboid-modding'
-$skillTarget = Join-Path $CodexHome 'skills\project-zomboid-modding'
-if (Test-Path -LiteralPath $skillTarget) {
-    $backupRoot = Join-Path $CodexHome 'skill-backups'
-    New-Item -ItemType Directory -Force -Path $backupRoot | Out-Null
-    Copy-Item -LiteralPath $skillTarget -Destination (Join-Path $backupRoot "project-zomboid-modding-$(Get-Date -Format yyyyMMddHHmmss)") -Recurse -Force
-    Remove-Item -LiteralPath $skillTarget -Recurse -Force
+$skillNames = @('project-zomboid-modding', 'project-zomboid-game-testing')
+$installedSkillPaths = New-Object System.Collections.Generic.List[string]
+foreach ($skillName in $skillNames) {
+    $skillSource = Join-Path $WorkbenchRoot "skill\$skillName"
+    $skillTarget = Join-Path $CodexHome "skills\$skillName"
+    if (-not (Test-Path -LiteralPath (Join-Path $skillSource 'SKILL.md') -PathType Leaf)) {
+        throw "Bundled Codex skill is missing: $skillSource"
+    }
+    if (Test-Path -LiteralPath $skillTarget) {
+        $backupRoot = Join-Path $CodexHome 'skill-backups'
+        New-Item -ItemType Directory -Force -Path $backupRoot | Out-Null
+        Copy-Item -LiteralPath $skillTarget -Destination (Join-Path $backupRoot "$skillName-$(Get-Date -Format yyyyMMddHHmmss)") -Recurse -Force
+        Remove-Item -LiteralPath $skillTarget -Recurse -Force
+    }
+    Copy-Item -LiteralPath $skillSource -Destination $skillTarget -Recurse -Force
+    foreach ($file in Get-ChildItem -LiteralPath $skillTarget -Recurse -File | Where-Object { $_.Extension -in @('.md', '.yaml', '.yml', '.ps1') }) {
+        $content = (Get-Content -LiteralPath $file.FullName -Raw).Replace('{{WORKBENCH_ROOT}}', $WorkbenchRoot).Replace('{{WORKSPACE_ROOT}}', $WorkspaceRoot)
+        $content | Set-Content -LiteralPath $file.FullName -Encoding UTF8
+    }
+    "Managed by PZ Modding Workbench at $WorkbenchRoot" | Set-Content -LiteralPath (Join-Path $skillTarget '.pz-workbench-managed') -Encoding UTF8
+    $installedSkillPaths.Add($skillTarget)
 }
-Copy-Item -LiteralPath $skillSource -Destination $skillTarget -Recurse -Force
-foreach ($file in Get-ChildItem -LiteralPath $skillTarget -Recurse -File | Where-Object { $_.Extension -in @('.md', '.yaml', '.yml', '.ps1') }) {
-    $content = (Get-Content -LiteralPath $file.FullName -Raw).Replace('{{WORKBENCH_ROOT}}', $WorkbenchRoot).Replace('{{WORKSPACE_ROOT}}', $WorkspaceRoot)
-    $content | Set-Content -LiteralPath $file.FullName -Encoding UTF8
-}
-"Managed by PZ Modding Workbench at $WorkbenchRoot" | Set-Content -LiteralPath (Join-Path $skillTarget '.pz-workbench-managed') -Encoding UTF8
 
 $installState = [ordered]@{
     configuredAt = (Get-Date).ToString('o')
@@ -146,6 +154,7 @@ $installState = [ordered]@{
     gameRoot = $GameRoot
     codexHome = $CodexHome
     zombieBuddyDetected = [bool]$zombieBuddy
+    managedSkills = $skillNames
 }
 New-Item -ItemType Directory -Force -Path (Join-Path $WorkbenchRoot 'state') | Out-Null
 $installState | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $WorkbenchRoot 'state\installation.json') -Encoding UTF8
@@ -156,5 +165,5 @@ if (-not $SkipIndex) {
 }
 
 Write-Output "PZ Modding Workbench configured at $WorkbenchRoot"
-Write-Output "Codex skill installed at $skillTarget"
+Write-Output "Codex skills installed: $($installedSkillPaths -join ', ')"
 Write-Output "Source workspace: $WorkspaceRoot"

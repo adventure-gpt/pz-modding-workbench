@@ -1,11 +1,11 @@
 ---
 name: project-zomboid-modding
-description: Use for any Project Zomboid mod, server, Workshop, ZombieBuddy, Lua, Java, Kahlua, item, recipe, crafting, building, inventory, vehicle, towing, animal, world, save, UI, tile, sprite, model, audio, localization, compatibility, debugging, testing, installation, or release task. Enforces exact-build research, decompilation-backed API verification, multiplayer authority analysis, live-file safety, real-runtime testing, and mandatory turn retrospectives.
+description: Use for any Project Zomboid mod, server, Workshop, ZombieBuddy, Lua, Java, Kahlua, item, recipe, crafting, building, inventory, vehicle, towing, animal, world, save, UI, tile, sprite, model, audio, localization, compatibility, debugging, testing, installation, or release task in the local author's environment. Enforces exact-build research, decompilation-backed API verification, multiplayer authority analysis, live-file safety, real-runtime testing, and mandatory turn retrospectives.
 ---
 
 # Project Zomboid Mod Engineering
 
-Use the installed workbench at `{{WORKBENCH_ROOT}}`.
+Use the bespoke workbench at `{{WORKBENCH_ROOT}}`.
 The source repository, not Steam's downloaded cache, is authoritative.
 
 ## Mandatory Workflow
@@ -51,6 +51,9 @@ persistence rather than assuming ordinary Lua table or item-ID behavior.
 - Read `references/zombiebuddy.md` for Java patches, exposure, signing, and
   transformer verification.
 - Read `references/testing.md` for risk gates and real-runtime coverage.
+- When interactive play would close an evidence gap, offer the optional
+  `$project-zomboid-game-testing` capability. Do not invoke it or control the
+  game until the user explicitly confirms game control for that test.
 - Read `references/release.md` for installation, Workshop, versioning, and
   rollback policy.
 

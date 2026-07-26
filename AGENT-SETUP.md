@@ -24,7 +24,8 @@ Inspect before configuring:
    JAR/build fingerprint.
 3. The user's Project Zomboid home, local mods, Workshop cache, server INI files,
    saves, logs, and likely authored source repositories.
-4. Existing `AGENTS.md` files and any installed `project-zomboid-modding` skill.
+4. Existing `AGENTS.md` files and any installed `project-zomboid-modding` or
+   `project-zomboid-game-testing` skills.
 5. ZombieBuddy, Java/JDK tools, Git, GitHub CLI, PowerShell, Python, ripgrep,
    asset tools, and locally installed comparable mods.
 6. Mod and server projects that deserve reusable profiles. Do not create a
@@ -45,10 +46,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\workbench\install\Configur
   -CodexHome "<CODEX HOME>"
 ```
 
-The script must preserve existing instructions, back up an existing skill, add
-only the managed `PZWB` block to the selected workspace `AGENTS.md`, write the
-machine-local `workbench/config/workbench.json`, install the bundled skill, and
-build the local index.
+The script must preserve existing instructions, back up existing copies of both
+bundled skills, add only the managed `PZWB` block to the selected workspace
+`AGENTS.md`, write the machine-local `workbench/config/workbench.json`, install
+the core and optional companion skills, and build the local index.
 
 After the base configuration:
 
@@ -62,8 +63,9 @@ After the base configuration:
 4. Run `fingerprint -Deep`, `document`, and `index` when their prerequisites are
    available. Decompile exact game or ZombieBuddy classes only into workbench
    cache/output, never into a public source repository.
-5. Run at least one representative `search` query and confirm the installed
-   Codex skill contains the resolved workbench path rather than placeholders.
+5. Run at least one representative `search` query, confirm the installed core
+   Codex skill contains the resolved workbench path rather than placeholders,
+   and confirm the game-testing skill has `allow_implicit_invocation: false`.
 6. Restart Codex if necessary for skill discovery.
 
 ## Report
@@ -71,7 +73,7 @@ After the base configuration:
 Tell the user:
 
 - the workbench root, source workspace, game root, Codex Home, and installed
-  skill path;
+  skill paths;
 - which mod/server profiles were created or updated;
 - which validation and indexing commands passed;
 - any ambiguity, missing optional tool, stale dependency, or untested runtime;

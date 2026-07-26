@@ -27,6 +27,11 @@ if ($leaks) { $failures.Add("Private environment data found:`n$($leaks -join "`n
 if (Test-Path -LiteralPath (Join-Path $payload 'config\workbench.json')) { $failures.Add('Payload contains a machine-specific config/workbench.json.') }
 if (-not (Test-Path -LiteralPath (Join-Path $payload 'docs\generated\api\lua-symbols.csv'))) { $failures.Add('Large exact-build API documentation is missing.') }
 if (-not (Test-Path -LiteralPath (Join-Path $payload 'tools\cfr\cfr-0.152.jar'))) { $failures.Add('Bundled CFR is missing.') }
+foreach ($skillName in @('project-zomboid-modding', 'project-zomboid-game-testing')) {
+    if (-not (Test-Path -LiteralPath (Join-Path $payload "skill\$skillName\SKILL.md") -PathType Leaf)) {
+        $failures.Add("Bundled Codex skill is missing: $skillName")
+    }
+}
 
 if ($failures.Count -gt 0) { throw ($failures -join "`n`n") }
 
@@ -48,6 +53,15 @@ try {
     $skill = Get-Content -LiteralPath (Join-Path $smokeCodex 'skills\project-zomboid-modding\SKILL.md') -Raw
     if ($skill -match '\{\{WORKBENCH_ROOT\}\}') { throw 'Installed skill still contains a path placeholder.' }
     if ($skill -notmatch [regex]::Escape($smokeApp)) { throw 'Installed skill does not route to the installed workbench.' }
+    foreach ($skillName in @('project-zomboid-modding', 'project-zomboid-game-testing')) {
+        if (-not (Test-Path -LiteralPath (Join-Path $smokeCodex "skills\$skillName\.pz-workbench-managed") -PathType Leaf)) {
+            throw "Managed skill marker is missing after setup: $skillName"
+        }
+    }
+    $testingAgent = Get-Content -LiteralPath (Join-Path $smokeCodex 'skills\project-zomboid-game-testing\agents\openai.yaml') -Raw
+    if ($testingAgent -notmatch 'allow_implicit_invocation:\s*false') {
+        throw 'Optional game-testing skill is not explicitly opt-in.'
+    }
     $config = Get-Content -LiteralPath (Join-Path $smokeApp 'config\workbench.json') -Raw | ConvertFrom-Json
     if ([string]$config.paths.repoRoot -ne $smokeWorkspace) { throw 'Configured workspace root is incorrect.' }
 }

@@ -6,11 +6,12 @@ Lua-only, Java/ZombieBuddy, multiplayer, UI, vehicles, crafting, world content,
 assets, localization, or server administration.
 
 The public ZIP is configured by a Codex agent using the root-level
-`AGENT-SETUP.md` contract. The agent installs the Codex skill, preserves and
-extends an existing workspace `AGENTS.md`, builds useful local profiles, and
-indexes the author's exact game build and mod sources. The bundled documentation
-provides an immediately useful Build 42 baseline while local generation keeps
-exact-build evidence current.
+`AGENT-SETUP.md` contract. The agent installs the core Codex engineering skill
+and its opt-in game-testing companion, preserves and extends an existing
+workspace `AGENTS.md`, builds useful local profiles, and indexes the author's
+exact game build and mod sources. The bundled documentation provides an
+immediately useful Build 42 baseline while local generation keeps exact-build
+evidence current.
 
 ## First Run
 
@@ -25,6 +26,12 @@ exact-build evidence current.
 ZombieBuddy is optional. When installed, `decompile -Target all` and the
 ZombieBuddy references add its exact JAR, transformer, exposure, and signing
 surfaces to the same searchable evidence base.
+
+Interactive game control is also optional. The
+`project-zomboid-game-testing` skill cannot invoke implicitly and requires
+explicit approval for each test. After opt-in it agrees on SP/MP surfaces,
+world configuration, zombie coverage, authority, expected results, and stop
+conditions before using the game.
 
 ## Core Commands
 

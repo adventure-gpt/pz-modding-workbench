@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Zomboid Game Testing"
+  short_description: "Opt-in interactive Project Zomboid testing"
+  default_prompt: "Use $project-zomboid-game-testing to plan and run an explicitly approved interactive Project Zomboid test."
+
+policy:
+  allow_implicit_invocation: false

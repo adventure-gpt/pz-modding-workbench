@@ -20,7 +20,9 @@ if (Test-Path -LiteralPath $agents) {
 $installationPath = Join-Path $WorkbenchRoot 'state\installation.json'
 $installation = if (Test-Path -LiteralPath $installationPath) { Get-Content -LiteralPath $installationPath -Raw | ConvertFrom-Json } else { $null }
 $codexHome = if ($installation -and $installation.codexHome) { [string]$installation.codexHome } elseif ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $env:USERPROFILE '.codex' }
-$skill = Join-Path $codexHome 'skills\project-zomboid-modding'
-if (Test-Path -LiteralPath (Join-Path $skill '.pz-workbench-managed')) {
-    Remove-Item -LiteralPath $skill -Recurse -Force
+foreach ($skillName in @('project-zomboid-modding', 'project-zomboid-game-testing')) {
+    $skill = Join-Path $codexHome "skills\$skillName"
+    if (Test-Path -LiteralPath (Join-Path $skill '.pz-workbench-managed')) {
+        Remove-Item -LiteralPath $skill -Recurse -Force
+    }
 }

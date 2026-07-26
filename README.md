@@ -8,14 +8,15 @@ evidence-first workflow.
 
 The public download is a portable ZIP. It includes the workbench, portable
 search and Python runtimes, CFR, a curated documentation set, exact-build
-catalog generators, test/release protocols, and a Codex skill. Codex performs
-the installation so it can discover and tailor the setup to the author's real
-game, Steam libraries, source repositories, servers, dependencies, and existing
+catalog generators, test/release protocols, the core Codex engineering skill,
+and an optional interactive game-testing skill. Codex performs the installation
+so it can discover and tailor the setup to the author's real game, Steam
+libraries, source repositories, servers, dependencies, and existing
 instructions.
 
 ## Install With Codex
 
-1. Download `PZ-Modding-Workbench-1.1.0.zip` from the latest release.
+1. Download `PZ-Modding-Workbench-1.2.0.zip` from the latest release.
 2. Extract it to a permanent folder.
 3. Open that folder in Codex and paste the prompt from `START-HERE.txt`.
 4. Review the paths and profiles Codex reports, then restart Codex if requested.
@@ -23,7 +24,7 @@ instructions.
 The bundled prompt is short:
 
 ```text
-Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skill, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files.
+Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skills, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files. Do not control the game unless I explicitly approve an interactive test.
 ```
 
 [`AGENT-SETUP.md`](AGENT-SETUP.md) defines the complete safety, discovery,
@@ -33,8 +34,9 @@ configuration, validation, and reporting contract behind that prompt.
 
 - Generates a machine-local `workbench/config/workbench.json` from discovered
   and confirmed paths.
-- Installs the `project-zomboid-modding` skill under the user's Codex Home. An
-  existing skill is backed up before replacement.
+- Installs `project-zomboid-modding` and the optional
+  `project-zomboid-game-testing` companion under the user's Codex Home. Existing
+  copies are backed up before replacement.
 - Preserves an existing source-workspace `AGENTS.md` and adds one idempotent
   managed block between `PZWB:BEGIN` and `PZWB:END` markers.
 - Creates useful mod/server profiles only for projects whose identity and source
@@ -91,6 +93,9 @@ The ZIP includes:
   test references;
 - profiles and schemas for defining each mod's identities, runtimes, authority,
   Java policy, commands, release rules, and rollback points.
+- an optional interactive driver for explicitly approved SP/MP tests, fresh
+  Steam framebuffer capture, debug/admin setup, and zombie-aware fixtures. It
+  cannot invoke implicitly and always has a manual-test fallback.
 
 Start at [`workbench/docs/INDEX.md`](workbench/docs/INDEX.md) and
 [`workbench/README.md`](workbench/README.md).

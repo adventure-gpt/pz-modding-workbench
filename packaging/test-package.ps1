@@ -25,6 +25,7 @@ try {
         (Join-Path $bundle 'AGENT-SETUP.md'),
         (Join-Path $workbench 'pz-workbench.ps1'),
         (Join-Path $workbench 'skill\project-zomboid-modding\SKILL.md'),
+        (Join-Path $workbench 'skill\project-zomboid-game-testing\SKILL.md'),
         (Join-Path $workbench 'docs\generated\api\lua-symbols.csv'),
         (Join-Path $workbench 'tools\cfr\cfr-0.152.jar')
     )) {
@@ -45,13 +46,24 @@ try {
     if ($agents -notmatch 'Keep this instruction' -or [regex]::Matches($agents, '<!-- PZWB:BEGIN -->').Count -ne 1) { throw 'Configuration did not preserve and integrate AGENTS.md.' }
     $skill = Get-Content -LiteralPath (Join-Path $codex 'skills\project-zomboid-modding\SKILL.md') -Raw
     if ($skill -match '\{\{WORKBENCH_ROOT\}\}' -or $skill -notmatch [regex]::Escape($workbench)) { throw 'Installed skill was not resolved to the extracted workbench.' }
+    if (-not (Test-Path -LiteralPath (Join-Path $codex 'skills\project-zomboid-game-testing\.pz-workbench-managed') -PathType Leaf)) {
+        throw 'Optional game-testing skill was not installed.'
+    }
+    $testingAgent = Get-Content -LiteralPath (Join-Path $codex 'skills\project-zomboid-game-testing\agents\openai.yaml') -Raw
+    if ($testingAgent -notmatch 'allow_implicit_invocation:\s*false') {
+        throw 'Packaged game-testing skill is not explicitly opt-in.'
+    }
     & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $workbench 'pz-workbench.ps1') doctor | Out-Null
     if ($LASTEXITCODE -ne 0) { throw 'Configured workbench doctor failed.' }
 
     & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $workbench 'install\Remove-PZWorkbenchIntegration.ps1') -WorkbenchRoot $workbench
     $agentsAfter = Get-Content -LiteralPath (Join-Path $workspace 'AGENTS.md') -Raw
     if ($agentsAfter -match 'PZWB:BEGIN' -or $agentsAfter -notmatch 'Keep this instruction') { throw 'Removal did not preserve existing AGENTS.md content.' }
-    if (Test-Path -LiteralPath (Join-Path $codex 'skills\project-zomboid-modding\.pz-workbench-managed')) { throw 'Removal left the managed skill behind.' }
+    foreach ($skillName in @('project-zomboid-modding', 'project-zomboid-game-testing')) {
+        if (Test-Path -LiteralPath (Join-Path $codex "skills\$skillName\.pz-workbench-managed")) {
+            throw "Removal left a managed skill behind: $skillName"
+        }
+    }
 
     $expected = ((Get-Content -LiteralPath "$Package.sha256" -Raw).Trim() -split '\s+')[0]
     $actual = (Get-FileHash -LiteralPath $Package -Algorithm SHA256).Hash.ToLowerInvariant()
