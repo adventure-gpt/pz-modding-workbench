@@ -20,9 +20,15 @@ The source repository, not Steam's downloaded cache, is authoritative.
 5. Trace the relevant vanilla path, existing mod hooks, runtime surfaces, and
    client/server authority before editing.
 6. Select test coverage from `docs/core/TEST_MATRIX.md` before implementation.
-7. Keep installed/live files untouched while Project Zomboid is running unless
+7. Classify runtime checks by observability and control fit before launching.
+   Automate deterministic/decisive checks; hand continuous-vision, timing,
+   movement, physics, multiplayer coordination, and subjective checks to a
+   human with exact steps.
+8. Stop after one non-decisive UI automation approach. Never turn sparse
+   screenshots into a repeated input loop or report unobserved behavior passed.
+9. Keep installed/live files untouched while Project Zomboid is running unless
    the user explicitly requests installation at that moment.
-8. Finish with the required retrospective fields. Convert recurring struggles
+10. Finish with the required retrospective fields. Convert recurring struggles
    into instructions, tools, tests, or release gates.
 
 ## Exact-Build Research
@@ -54,6 +60,7 @@ persistence rather than assuming ordinary Lua table or item-ID behavior.
 - When interactive play would close an evidence gap, offer the optional
   `$project-zomboid-game-testing` capability. Do not invoke it or control the
   game until the user explicitly confirms game control for that test.
+- Never save ZombieBuddy approval decisions to disk in disposable profiles.
 - Read `references/release.md` for installation, Workshop, versioning, and
   rollback policy.
 

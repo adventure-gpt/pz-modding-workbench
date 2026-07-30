@@ -1,15 +1,15 @@
 # Vanilla Script Definition Catalog
 
-Generated: 2026-07-14T10:59:30.171878+00:00
+Generated: 2026-07-29T15:55:11.661764+00:00
 
 | Definition kind | Count |
 | --- | --- |
-| item | 10124 |
+| item | 10123 |
 | model | 3879 |
 | template | 3452 |
-| sound | 3212 |
+| sound | 3221 |
 | module | 1004 |
-| craftrecipe | 970 |
+| craftrecipe | 969 |
 | entity | 459 |
 | evolvedrecipe | 437 |
 | vehicle | 241 |

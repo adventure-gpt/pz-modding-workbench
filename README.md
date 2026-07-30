@@ -16,7 +16,7 @@ instructions.
 
 ## Install With Codex
 
-1. Download `PZ-Modding-Workbench-1.2.0.zip` from the latest release.
+1. Download `PZ-Modding-Workbench-1.3.0.zip` from the latest release.
 2. Extract it to a permanent folder.
 3. Open that folder in Codex and paste the prompt from `START-HERE.txt`.
 4. Review the paths and profiles Codex reports, then restart Codex if requested.
@@ -96,6 +96,9 @@ The ZIP includes:
 - an optional interactive driver for explicitly approved SP/MP tests, fresh
   Steam framebuffer capture, debug/admin setup, and zombie-aware fixtures. It
   cannot invoke implicitly and always has a manual-test fallback.
+- an optional Project Zomboid server MCP for status, logs, RCON, players, and
+  configuration. It is restricted to disposable profiles by default and does
+  not replace UI or gameplay testing.
 
 Start at [`workbench/docs/INDEX.md`](workbench/docs/INDEX.md) and
 [`workbench/README.md`](workbench/README.md).

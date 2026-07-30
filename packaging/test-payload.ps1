@@ -27,6 +27,8 @@ if ($leaks) { $failures.Add("Private environment data found:`n$($leaks -join "`n
 if (Test-Path -LiteralPath (Join-Path $payload 'config\workbench.json')) { $failures.Add('Payload contains a machine-specific config/workbench.json.') }
 if (-not (Test-Path -LiteralPath (Join-Path $payload 'docs\generated\api\lua-symbols.csv'))) { $failures.Add('Large exact-build API documentation is missing.') }
 if (-not (Test-Path -LiteralPath (Join-Path $payload 'tools\cfr\cfr-0.152.jar'))) { $failures.Add('Bundled CFR is missing.') }
+if (-not (Test-Path -LiteralPath (Join-Path $payload 'tools\bin\zed-assistant-mcp-windows-amd64.exe'))) { $failures.Add('Bundled Project Zomboid MCP is missing.') }
+if (-not (Test-Path -LiteralPath (Join-Path $payload 'tools\mcp\zed-assistant-codex-rfc7591.patch'))) { $failures.Add('Reproducible Project Zomboid MCP patch is missing.') }
 foreach ($skillName in @('project-zomboid-modding', 'project-zomboid-game-testing')) {
     if (-not (Test-Path -LiteralPath (Join-Path $payload "skill\$skillName\SKILL.md") -PathType Leaf)) {
         $failures.Add("Bundled Codex skill is missing: $skillName")

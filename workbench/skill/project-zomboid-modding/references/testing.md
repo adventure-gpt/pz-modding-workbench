@@ -10,6 +10,25 @@ a deliberately Java-less child-server test.
 
 Use disposable profiles/worlds and inspect logs after success as well as failure.
 
+## Decide Whether Automation Fits
+
+Before any interactive launch, write down the required observations and inputs.
+Use automation for deterministic probes, boot markers, logs, package checks, and
+single interactions whose result is immediately decisive. Hand the test to a
+human when it requires continuous vision, movement, cursor state, timing,
+vehicle physics, multiple players, or subjective audio/writing judgment.
+
+Do not use repeated screenshots as a substitute for real-time perception. If
+one automation approach does not yield decisive evidence quickly, stop instead
+of iterating through screenshot/input loops. Preserve the setup, state the
+unverified behavior explicitly, and add exact steps and expected results to the
+human testing guide.
+
+Clean main-menu, disposable-world load, dedicated-server readiness, fixture
+markers, and post-exit log inspection remain valid automated runtime evidence.
+Keep ZombieBuddy approvals ephemeral; never enable its save-to-disk option in a
+disposable acceptance profile.
+
 ## Optional Interactive Game Control
 
 If hands-on play would close a material evidence gap, tell the user that the
@@ -23,6 +42,9 @@ test. It is optional:
 - after opt-in, agree on the relevant SP/hosted/dedicated/two-client surface,
   disposable world or named save, sandbox configuration, zombie coverage,
   exact multiplayer username, expected outcome, and stop conditions;
+- reject the automated path up front when the necessary observation rate or
+  control sequence exceeds the available tool, even if game control was
+  authorized;
 - keep the manual testing path available when the companion skill is not
   installed.
 

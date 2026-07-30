@@ -1,16 +1,16 @@
 # Exact-Build Runtime Surface Inventory
 
-Generated: 2026-07-14T10:59:30.171878+00:00
+Generated: 2026-07-29T15:55:11.661764+00:00
 
-- Client Lua files: 733
-- Server Lua files: 268
-- Shared Lua files: 371
-- Java/Lua bridge clues: 5,066
+- Client Lua files: 730
+- Server Lua files: 295
+- Shared Lua files: 373
+- Java/Lua bridge clues: 5,145
 
 ## Guard occurrences
 
-- `isClient()`: 599
-- `isServer()`: 279
+- `isClient()`: 615
+- `isServer()`: 283
 - `isCoopHost()`: 2
 
 ## Authority map

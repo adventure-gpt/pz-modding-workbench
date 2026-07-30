@@ -1,6 +1,6 @@
 # Vanilla Lua Event Catalog
 
-Generated: 2026-07-14T10:59:30.171878+00:00
+Generated: 2026-07-29T15:55:11.661764+00:00
 
 | Event | Lua registrations | Lua triggers |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | OnAlertMessage | 1 | 0 |
 | OnAnimalTracks | 1 | 0 |
 | OnCGlobalObjectSystemInit | 1 | 0 |
-| OnChallengeQuery | 3 | 1 |
+| OnChallengeQuery | 4 | 1 |
 | OnChangeWeather | 0 | 1 |
 | OnChatWindowInit | 1 | 0 |
 | OnClickedAnimalForContext | 1 | 0 |
@@ -60,8 +60,11 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | OnFillInventoryObjectContextMenu | 2 | 1 |
 | OnFillWorldObjectContextMenu | 8 | 1 |
 | OnFishingActionMPUpdate | 2 | 0 |
+| OnForagePool | 1 | 0 |
+| OnForageRequestZone | 1 | 0 |
+| OnForageSpot | 1 | 0 |
 | OnGameBoot | 14 | 0 |
-| OnGameStart | 34 | 0 |
+| OnGameStart | 36 | 0 |
 | OnGameStateEnter | 1 | 0 |
 | OnGameTimeLoaded | 3 | 0 |
 | OnGamepadConnect | 2 | 0 |
@@ -82,7 +85,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | OnJoypadReactivate | 1 | 0 |
 | OnJoypadRenderUI | 1 | 0 |
 | OnKeyKeepPressed | 8 | 0 |
-| OnKeyPressed | 36 | 0 |
+| OnKeyPressed | 35 | 0 |
 | OnKeyStartPressed | 11 | 0 |
 | OnLoad | 1 | 0 |
 | OnLoadMapZones | 3 | 0 |
@@ -101,7 +104,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | OnNetworkUsersReceived | 1 | 0 |
 | OnNewGame | 4 | 0 |
 | OnObjectAboutToBeRemoved | 1 | 4 |
-| OnObjectAdded | 1 | 9 |
+| OnObjectAdded | 1 | 7 |
 | OnObjectLeftMouseButtonDown | 1 | 0 |
 | OnObjectLeftMouseButtonUp | 1 | 0 |
 | OnObjectRightMouseButtonDown | 1 | 0 |
@@ -173,7 +176,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | OnWeatherPeriodComplete | 1 | 0 |
 | OnWeatherPeriodStage | 1 | 0 |
 | OnWeatherPeriodStart | 1 | 0 |
-| OnZombieDead | 4 | 0 |
+| OnZombieDead | 3 | 0 |
 | OptionControllerButtonStyleChanged | 2 | 0 |
 | OptionGamepadBindingPresetChanged | 2 | 0 |
 | ReceiveFactionInvite | 1 | 0 |

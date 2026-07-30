@@ -1,6 +1,6 @@
 # Installed ZombieBuddy First-Party Class Catalog
 
-Generated from `6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6` at 2026-07-14T10:59:30.171878+00:00.
+Generated from `6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6` at 2026-07-29T15:55:11.661764+00:00.
 
 Bundled ByteBuddy, BouncyCastle, Gson, and ClassGraph classes remain in the full decompilation and search index but are separated from ZombieBuddy-owned classes here.
 

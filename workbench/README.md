@@ -31,7 +31,14 @@ Interactive game control is also optional. The
 `project-zomboid-game-testing` skill cannot invoke implicitly and requires
 explicit approval for each test. After opt-in it agrees on SP/MP surfaces,
 world configuration, zombie coverage, authority, expected results, and stop
-conditions before using the game.
+conditions before using the game. It must decline workflows that need more
+continuous visual feedback or control than the available tool can provide.
+
+The optional Project Zomboid MCP exposes hosted/dedicated server status, logs,
+players, RCON, and configuration to Codex. Its initializer accepts only
+disposable acceptance profiles by default. It complements source inspection
+and UI testing; it cannot validate player-facing gameplay. See
+`docs/core/PROJECT_ZOMBOID_MCP.md`.
 
 ## Core Commands
 

@@ -1,20 +1,20 @@
-﻿{
-  "generatedAt": "2026-07-14T10:59:30.171878+00:00",
+{
+  "generatedAt": "2026-07-29T15:55:11.661764+00:00",
   "inputs": {
-    "projectZomboid": "901a12e3e2e4f3de841c17d9a30d0e2fe97115d390e8af577fdcdcb98c5d7d76",
+    "projectZomboid": "e4661ca9cb168abc995d3cf59994fa17f66ba8a4e2c2899cbfa48f7eacea54b8",
     "zombieBuddy": "6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6"
   },
   "decompilation": {
-    "projectZomboid": "%LOCALAPPDATA%\\Programs\\PZModdingWorkbench\\cache\\decompiled\\projectzomboid-901a12e3e2e4f3de",
-    "zombieBuddy": "%LOCALAPPDATA%\\Programs\\PZModdingWorkbench\\cache\\decompiled\\zombiebuddy-6dd95cedce60f03b"
+    "projectZomboid": "%WORKBENCH_ROOT%\\cache\\decompiled\\projectzomboid-e4661ca9cb168abc",
+    "zombieBuddy": "%WORKBENCH_ROOT%\\cache\\decompiled\\zombiebuddy-6dd95cedce60f03b"
   },
   "counts": {
-    "gameJavaFiles": 13678,
-    "gameJavaMethods": 216964,
+    "gameJavaFiles": 13793,
+    "gameJavaMethods": 222411,
     "zombieBuddyJavaFiles": 3149,
     "zombieBuddyJavaMethods": 37997,
-    "luaFiles": 1372,
-    "luaFunctions": 18101,
-    "scriptDefinitions": 23809
+    "luaFiles": 1398,
+    "luaFunctions": 18141,
+    "scriptDefinitions": 23816
   }
 }

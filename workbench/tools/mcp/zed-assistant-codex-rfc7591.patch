@@ -1,0 +1,238 @@
+diff --git a/internal/api/auth_api/handler_register.go b/internal/api/auth_api/handler_register.go
+new file mode 100644
+index 0000000000000000000000000000000000000000..c3277a371472d0df1a36100cc03358481046b869
+--- /dev/null
++++ b/internal/api/auth_api/handler_register.go
+@@ -0,0 +1,128 @@
++package authapi
++
++import (
++	"encoding/json"
++	"net/http"
++	"strings"
++
++	"github.com/ory/fosite"
++	"github.com/zed-assistant/mcp/internal/auth/oauth"
++	"github.com/zed-assistant/mcp/internal/logger"
++)
++
++const maxRegistrationBody = 64 << 10
++
++// Field names are fixed by RFC 7591.
++//
++//nolint:tagliatelle
++type dynamicClientRegistrationRequest struct {
++	RedirectURIs            []string `json:"redirect_uris"`
++	TokenEndpointAuthMethod string   `json:"token_endpoint_auth_method"`
++	GrantTypes              []string `json:"grant_types"`
++	ResponseTypes           []string `json:"response_types"`
++	ClientName              string   `json:"client_name"`
++	ClientURI               string   `json:"client_uri"`
++	Scope                   string   `json:"scope"`
++}
++
++//nolint:tagliatelle
++type dynamicClientRegistrationResponse struct {
++	ClientID                string   `json:"client_id"`
++	ClientIDIssuedAt        int64    `json:"client_id_issued_at"`
++	RedirectURIs            []string `json:"redirect_uris"`
++	TokenEndpointAuthMethod string   `json:"token_endpoint_auth_method"`
++	GrantTypes              []string `json:"grant_types"`
++	ResponseTypes           []string `json:"response_types"`
++	ClientName              string   `json:"client_name,omitempty"`
++	ClientURI               string   `json:"client_uri,omitempty"`
++	Scope                   string   `json:"scope"`
++}
++
++func (a *AuthApi) registerClient(w http.ResponseWriter, r *http.Request) {
++	r.Body = http.MaxBytesReader(w, r.Body, maxRegistrationBody)
++
++	var input dynamicClientRegistrationRequest
++	decoder := json.NewDecoder(r.Body)
++	if err := decoder.Decode(&input); err != nil {
++		a.writeRegistrationError(w, http.StatusBadRequest, "invalid_client_metadata", "request body must be a valid JSON object")
++		return
++	}
++
++	if err := validateDynamicRegistration(input); err != nil {
++		a.writeRegistrationError(w, http.StatusBadRequest, "invalid_client_metadata", err.Error())
++		return
++	}
++
++	grants := input.GrantTypes
++	if len(grants) == 0 {
++		grants = []string{"authorization_code", "refresh_token"}
++	}
++	responseTypes := input.ResponseTypes
++	if len(responseTypes) == 0 {
++		responseTypes = []string{"code"}
++	}
++	authMethod := input.TokenEndpointAuthMethod
++	if authMethod == "" {
++		authMethod = "none"
++	}
++
++	client := &fosite.DefaultClient{
++		RedirectURIs:  append([]string(nil), input.RedirectURIs...),
++		GrantTypes:    append([]string(nil), grants...),
++		ResponseTypes: append([]string(nil), responseTypes...),
++		Scopes:        []string{"mcp:tools", "offline_access", "openid", "email", "profile"},
++		Audience:      []string{a.appConfig.Server.ExternalUrl + "/mcp"},
++		Public:        true,
++	}
++	clientID := a.oauthStore.RegisterDynamicClient(client)
++
++	output := dynamicClientRegistrationResponse{
++		ClientID:                clientID,
++		ClientIDIssuedAt:        a.getCurrentTime().Unix(),
++		RedirectURIs:            client.RedirectURIs,
++		TokenEndpointAuthMethod: authMethod,
++		GrantTypes:              client.GrantTypes,
++		ResponseTypes:           client.ResponseTypes,
++		ClientName:              input.ClientName,
++		ClientURI:               input.ClientURI,
++		Scope:                   strings.Join(client.Scopes, " "),
++	}
++
++	w.Header().Set("Content-Type", "application/json")
++	w.Header().Set("Cache-Control", "no-store")
++	w.WriteHeader(http.StatusCreated)
++	if err := json.NewEncoder(w).Encode(output); err != nil {
++		a.log.ErrorContext(r.Context(), "Failed to encode client registration response", logger.LogError(err))
++	}
++}
++
++func validateDynamicRegistration(input dynamicClientRegistrationRequest) error {
++	if err := oauth.ValidateRedirectURIs(input.RedirectURIs); err != nil {
++		return err
++	}
++	if input.TokenEndpointAuthMethod != "" && input.TokenEndpointAuthMethod != "none" {
++		return fosite.ErrInvalidClient.WithHint("only public clients using token_endpoint_auth_method=none are supported")
++	}
++	for _, grant := range input.GrantTypes {
++		if grant != "authorization_code" && grant != "refresh_token" {
++			return fosite.ErrInvalidClient.WithHint("unsupported grant_type: " + grant)
++		}
++	}
++	for _, responseType := range input.ResponseTypes {
++		if responseType != "code" {
++			return fosite.ErrInvalidClient.WithHint("unsupported response_type: " + responseType)
++		}
++	}
++	return nil
++}
++
++//nolint:tagliatelle
++func (a *AuthApi) writeRegistrationError(w http.ResponseWriter, status int, code string, description string) {
++	w.Header().Set("Content-Type", "application/json")
++	w.Header().Set("Cache-Control", "no-store")
++	w.WriteHeader(status)
++	_ = json.NewEncoder(w).Encode(map[string]any{
++		"error":             code,
++		"error_description": description,
++	})
++}
+diff --git a/internal/api/auth_api/router.go b/internal/api/auth_api/router.go
+index 339850ca134f3ec026d71598bca6f13d0366e714..8112b04fab57e5c7ea96c34ffe0a93ebf71a43a7 100644
+--- a/internal/api/auth_api/router.go
++++ b/internal/api/auth_api/router.go
+@@ -65,6 +65,7 @@ func (a *AuthApi) GetRouter() *chi.Mux {
+ 	router.Get("/local", a.localAuthentication)
+ 	router.Get("/callback", a.authenticationCallback)
+ 	router.Post("/token", a.getToken)
++	router.Post("/register", a.registerClient)
+ 	return router
+ }
+ 
+diff --git a/internal/api/well_known_api/handler_mcp_protected_resource.go b/internal/api/well_known_api/handler_mcp_protected_resource.go
+index 36e3df12b0f00d68ab29545a5a981ee3926513af..3f9657dbed5d5c70bf882d22086cdc1a2640ab4a 100644
+--- a/internal/api/well_known_api/handler_mcp_protected_resource.go
++++ b/internal/api/well_known_api/handler_mcp_protected_resource.go
+@@ -7,6 +7,7 @@ func (a *WellKnownApi) getAuthServerdMetadata(w http.ResponseWriter, r *http.Req
+ 		"issuer":                 a.appConfig.Server.ExternalUrl,
+ 		"authorization_endpoint": a.appConfig.Server.ExternalUrl + "/auth/authorize",
+ 		"token_endpoint":         a.appConfig.Server.ExternalUrl + "/auth/token",
++		"registration_endpoint":  a.appConfig.Server.ExternalUrl + "/auth/register",
+ 
+ 		"response_types_supported":              []string{"code"},
+ 		"grant_types_supported":                 []string{"authorization_code", "refresh_token"},
+diff --git a/internal/auth/oauth/cimd_resolver.go b/internal/auth/oauth/cimd_resolver.go
+index 2639e4ef655814ec0910b83345f80a54be7a5d10..2c738fad1fd965b9f53d20043c4798edc671fa1d 100644
+--- a/internal/auth/oauth/cimd_resolver.go
++++ b/internal/auth/oauth/cimd_resolver.go
+@@ -114,7 +114,7 @@ func (r *CIMDResolver) Resolve(ctx context.Context, id string, allowedScopes []s
+ 	if m := doc.TokenEndpointAuthMethod; m != "" && m != "none" {
+ 		return nil, fmt.Errorf("CIMD document for %s has unsupported token_endpoint_auth_method: %s", id, m)
+ 	}
+-	if err := validateRedirectURIs(doc.RedirectURIs); err != nil {
++	if err := ValidateRedirectURIs(doc.RedirectURIs); err != nil {
+ 		return nil, fosite.ErrInvalidClient.WithHint(err.Error())
+ 	}
+ 
+@@ -148,7 +148,7 @@ func (r *CIMDResolver) Resolve(ctx context.Context, id string, allowedScopes []s
+ 	return client, nil
+ }
+ 
+-func validateRedirectURIs(uris []string) error {
++func ValidateRedirectURIs(uris []string) error {
+ 	if len(uris) == 0 {
+ 		return errors.New("redirect_uris is required")
+ 	}
+diff --git a/internal/auth/oauth/oauth_store.go b/internal/auth/oauth/oauth_store.go
+index 285b94ea5840cc18f7925a7ee0eba62c84678ec1..8a114b681c895ba43de93a8bf63b49a43a78d0d7 100644
+--- a/internal/auth/oauth/oauth_store.go
++++ b/internal/auth/oauth/oauth_store.go
+@@ -4,7 +4,9 @@ import (
+ 	"context"
+ 	"errors"
+ 	"strings"
++	"sync"
+ 
++	"github.com/google/uuid"
+ 	"github.com/ory/fosite"
+ 	"github.com/ory/fosite/storage"
+ 	"github.com/zed-assistant/mcp/internal/configuration"
+@@ -19,6 +21,8 @@ type MemoryStore struct {
+ 
+ 	cimdResolver ClientIdMetadataDocumentResolver
+ 	appConfig    *configuration.AppConfig
++	dynamicMu    sync.RWMutex
++	dynamic      map[string]fosite.Client
+ }
+ 
+ func NewMemoryStore(cimdResolver ClientIdMetadataDocumentResolver, appConfig *configuration.AppConfig) *MemoryStore {
+@@ -26,16 +30,33 @@ func NewMemoryStore(cimdResolver ClientIdMetadataDocumentResolver, appConfig *co
+ 		MemoryStore:  storage.NewMemoryStore(),
+ 		cimdResolver: cimdResolver,
+ 		appConfig:    appConfig,
++		dynamic:      make(map[string]fosite.Client),
+ 	}
+ }
+ 
++func (s *MemoryStore) RegisterDynamicClient(client *fosite.DefaultClient) string {
++	client.ID = uuid.NewString()
++
++	s.dynamicMu.Lock()
++	s.dynamic[client.ID] = client
++	s.dynamicMu.Unlock()
++
++	return client.ID
++}
++
+ //nolint:ireturn // signature fixed by fosite's Storage interface, which this type implements
+ func (s *MemoryStore) GetClient(ctx context.Context, id string) (fosite.Client, error) {
+ 	if c := clientOverrideFrom(ctx); c != nil && c.GetID() == id {
+ 		return c, nil
+ 	}
++	s.dynamicMu.RLock()
++	dynamicClient := s.dynamic[id]
++	s.dynamicMu.RUnlock()
++	if dynamicClient != nil {
++		return dynamicClient, nil
++	}
+ 	if !strings.HasPrefix(id, "https://") {
+-		return nil, errors.New("invalid client ID: must start with 'https://' - only CIMD clients are supported")
++		return nil, errors.New("invalid client ID: client is neither registered nor a valid CIMD URL")
+ 	}
+ 	return s.cimdResolver.Resolve(ctx, id, []string{"mcp:tools", "offline_access", "openid", "email", "profile"}, s.appConfig.Server.ExternalUrl+"/mcp")
+ }

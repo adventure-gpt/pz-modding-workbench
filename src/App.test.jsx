@@ -29,7 +29,7 @@ describe('public ZIP download page', () => {
     for (const link of screen.getAllByRole('link', { name: /download zip/i })) {
       expect(link).toHaveAttribute(
         'href',
-        'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.2.0/PZ-Modding-Workbench-1.2.0.zip',
+        'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.3.0/PZ-Modding-Workbench-1.3.0.zip',
       )
     }
   })

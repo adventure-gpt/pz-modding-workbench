@@ -1,6 +1,6 @@
 # ZombieBuddy Source/Binary Comparison
 
-Generated: 2026-07-14T10:59:30.171878+00:00
+Generated: 2026-07-29T15:55:11.661764+00:00
 
 - Installed binary: `2.3.2` / `6dd95cedce60f03bf8b8cefd0d19eb156230e0d54bffa07de9da5212a06c7be6`
 - Pinned upstream commit: `8cdd34d44729d1b4c416ed9dfacc81b745b6eecf`

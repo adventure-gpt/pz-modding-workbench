@@ -1,6 +1,6 @@
 # Installed ZombieBuddy Documentation Inventory
 
-Generated from the installed 2.3.2 package at 2026-07-14T10:59:30.171878+00:00.
+Generated from the installed 2.3.2 package at 2026-07-29T15:55:11.661764+00:00.
 
 | Document | SHA-256 | Headings |
 | --- | --- | --- |

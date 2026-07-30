@@ -1,24 +1,24 @@
 # Java Package Catalog
 
-Generated: 2026-07-14T10:59:30.171878+00:00
+Generated: 2026-07-29T15:55:11.661764+00:00
 
 | Source | Package | Java files |
 | --- | --- | --- |
-| Project Zomboid | org.lwjgl.opengl | 463 |
+| Project Zomboid | org.lwjgl.opengl | 465 |
 | Project Zomboid | com.google.common.collect | 213 |
 | Project Zomboid | io.prometheus.metrics.shaded.com_google_protobuf_4_31_1 | 204 |
 | Project Zomboid | org.bouncycastle.crypto.tls | 162 |
-| Project Zomboid | zombie.scripting.objects | 133 |
+| Project Zomboid | zombie.scripting.objects | 134 |
 | Project Zomboid | com.sun.jna.platform.win32 | 109 |
-| Project Zomboid | zombie.network.packets | 101 |
+| Project Zomboid | zombie.network.packets | 102 |
+| Project Zomboid | zombie.iso | 101 |
 | Project Zomboid | org.bouncycastle.math.ec.custom.sec | 100 |
 | Project Zomboid | org.bouncycastle.asn1 | 98 |
-| Project Zomboid | zombie.iso | 98 |
 | Project Zomboid | generation.builders | 96 |
 | Project Zomboid | gnu.trove.impl.sync | 93 |
 | Project Zomboid | gnu.trove.impl.unmodifiable | 91 |
 | Project Zomboid | kotlin | 91 |
-| Project Zomboid | zombie.characters | 87 |
+| Project Zomboid | zombie.characters | 90 |
 | Project Zomboid | fmod | 81 |
 | Project Zomboid | zombie.audio.parameters | 81 |
 | Project Zomboid | org.bouncycastle.asn1.x509 | 79 |
@@ -42,8 +42,8 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | io.vavr.collection | 61 |
 | Project Zomboid | org.lwjgl.system.linux | 61 |
 | Project Zomboid | org.apache.commons.io.input | 60 |
-| Project Zomboid | zombie | 60 |
 | Project Zomboid | zombie.pathfind | 60 |
+| Project Zomboid | zombie | 59 |
 | Project Zomboid | com.neovisionaries.ws.client | 57 |
 | Project Zomboid | io.vavr | 55 |
 | Project Zomboid | org.apache.commons.lang3.function | 55 |
@@ -67,10 +67,13 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.apache.commons.compress.harmony.unpack200.bytecode | 43 |
 | Project Zomboid | org.bouncycastle.crypto | 43 |
 | Project Zomboid | zombie.core.skinnedmodel.model | 43 |
+| Project Zomboid | META-INF.versions.25.org.lwjgl.system.ffm | 42 |
 | Project Zomboid | zombie.randomizedWorld.randomizedZoneStory | 42 |
+| Project Zomboid | zombie.vehicles | 42 |
 | Project Zomboid | com.fasterxml.jackson.databind.deser.std | 41 |
 | Project Zomboid | com.sun.xml.bind.v2.runtime.unmarshaller | 41 |
 | Project Zomboid | jassimp | 41 |
+| Project Zomboid | org.lwjgl.system.linux.liburing | 41 |
 | Project Zomboid | com.sun.xml.bind.v2.runtime | 40 |
 | Project Zomboid | org.apache.commons.io.output | 40 |
 | Project Zomboid | zombie.core | 40 |
@@ -78,9 +81,9 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.apache.commons.compress.harmony.pack200 | 39 |
 | Project Zomboid | org.bouncycastle.pqc.crypto.xmss | 39 |
 | Project Zomboid | org.javacord.api.interaction | 39 |
+| Project Zomboid | zombie.network.packets.character | 39 |
 | Project Zomboid | org.bouncycastle.asn1.cmp | 38 |
 | Project Zomboid | zombie.core.textures | 38 |
-| Project Zomboid | zombie.network.packets.character | 38 |
 | Project Zomboid | com.google.zxing.client.result | 37 |
 | Project Zomboid | com.sun.xml.bind.v2.runtime.reflect.opt | 37 |
 | Project Zomboid | imgui.flag | 37 |
@@ -97,18 +100,18 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | javax.xml.bind | 35 |
 | Project Zomboid | kotlin.text | 35 |
 | Project Zomboid | zombie.randomizedWorld.randomizedBuilding | 35 |
+| Project Zomboid | zombie.util | 35 |
 | Project Zomboid | com.google.common.io | 34 |
 | Project Zomboid | org.bouncycastle.crypto.digests | 34 |
 | Project Zomboid | zombie.worldMap | 34 |
 | Project Zomboid | com.fasterxml.jackson.databind.util | 33 |
 | Project Zomboid | zombie.randomizedWorld.randomizedDeadSurvivor | 33 |
-| Project Zomboid | zombie.util | 33 |
 | Project Zomboid | com.fasterxml.jackson.core | 32 |
 | Project Zomboid | com.fasterxml.jackson.databind | 32 |
 | Project Zomboid | org.apache.commons.io | 32 |
 | Project Zomboid | org.apache.commons.io.filefilter | 32 |
 | Project Zomboid | org.javacord.api.entity.channel | 32 |
-| Project Zomboid | zombie.vehicles | 32 |
+| Project Zomboid | org.lwjgl.system | 32 |
 | Project Zomboid | com.fasterxml.jackson.databind.deser.impl | 31 |
 | Project Zomboid | com.google.common.hash | 31 |
 | Project Zomboid | kotlin.reflect | 31 |
@@ -116,8 +119,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.apache.commons.io.function | 31 |
 | Project Zomboid | org.bouncycastle.x509 | 31 |
 | Project Zomboid | org.javacord.api.listener.server | 31 |
-| Project Zomboid | org.lwjgl.system | 31 |
-| Project Zomboid | zombie.network.anticheats | 31 |
 | Project Zomboid | org.apache.logging.log4j.spi | 30 |
 | Project Zomboid | org.bouncycastle.asn1.pkcs | 30 |
 | Project Zomboid | org.javacord.api.event.server | 30 |
@@ -129,7 +130,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.lwjgl.system.windows | 29 |
 | Project Zomboid | kotlin.sequences | 28 |
 | Project Zomboid | org.apache.commons.lang3.concurrent | 28 |
-| Project Zomboid | org.lwjgl.system.linux.liburing | 28 |
+| Project Zomboid | zombie.network.fields | 27 |
 | Project Zomboid | com.fasterxml.jackson.databind.deser | 26 |
 | Project Zomboid | com.fasterxml.jackson.databind.node | 26 |
 | Project Zomboid | com.google.zxing.oned | 26 |
@@ -138,18 +139,19 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.bouncycastle.crypto.modes | 26 |
 | Project Zomboid | org.javacord.core.entity.channel | 26 |
 | Project Zomboid | org.json | 26 |
+| Project Zomboid | zombie.network.anticheats | 26 |
 | Project Zomboid | zombie.randomizedWorld.randomizedVehicleStory | 26 |
 | Project Zomboid | com.google.zxing | 25 |
 | Project Zomboid | io.prometheus.metrics.model.snapshots | 25 |
 | Project Zomboid | kotlin.ranges | 25 |
 | Project Zomboid | org.bouncycastle.asn1.esf | 25 |
+| Project Zomboid | zombie.audio | 25 |
 | Project Zomboid | zombie.core.skinnedmodel.advancedanimation.events | 25 |
 | Project Zomboid | kotlin.jvm.functions | 24 |
 | Project Zomboid | org.apache.commons.compress.archivers.sevenz | 24 |
 | Project Zomboid | org.apache.commons.lang3.builder | 24 |
 | Project Zomboid | org.bouncycastle.jcajce.provider.digest | 24 |
 | Project Zomboid | oshi.hardware.platform.mac | 24 |
-| Project Zomboid | zombie.audio | 24 |
 | Project Zomboid | zombie.core.opengl | 24 |
 | Project Zomboid | org.bouncycastle.asn1.crmf | 23 |
 | Project Zomboid | zombie.debug.debugWindows | 23 |
@@ -161,7 +163,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.slf4j.helpers | 22 |
 | Project Zomboid | org.uncommons.maths.random | 22 |
 | Project Zomboid | zombie.entity.components.crafting | 22 |
-| Project Zomboid | zombie.network.fields | 22 |
+| Project Zomboid | zombie.iso.fboRenderChunk | 22 |
 | Project Zomboid | com.google.common.cache | 21 |
 | Project Zomboid | com.sun.xml.bind.v2.runtime.property | 21 |
 | Project Zomboid | fmod.fmod | 21 |
@@ -169,12 +171,11 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | org.bouncycastle.util | 21 |
 | Project Zomboid | oshi.driver.windows.wmi | 21 |
 | Project Zomboid | zombie.characters.animals | 21 |
-| Project Zomboid | zombie.iso.fboRenderChunk | 21 |
-| Project Zomboid | zombie.network.packets.service | 21 |
 | Project Zomboid | com.fasterxml.jackson.databind.jsontype.impl | 20 |
 | Project Zomboid | com.fasterxml.jackson.databind.ser | 20 |
 | Project Zomboid | com.google.common.primitives | 20 |
 | Project Zomboid | zombie.network.packets.hit | 20 |
+| Project Zomboid | zombie.network.packets.service | 20 |
 | Project Zomboid | com.fasterxml.jackson.databind.cfg | 19 |
 | Project Zomboid | com.google.zxing.oned.rss.expanded.decoders | 19 |
 | Project Zomboid | com.sun.jna.platform.win32.COM.util | 19 |
@@ -335,6 +336,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.core.Styles | 11 |
 | Project Zomboid | zombie.entity.components.crafting.recipe | 11 |
 | Project Zomboid | zombie.globalObjects | 11 |
+| Project Zomboid | zombie.iso.worldgen | 11 |
 | Project Zomboid | zombie.network.packets.actions | 11 |
 | Project Zomboid | zombie.pathfind.highLevel | 11 |
 | Project Zomboid | zombie.scripting.entity.components.crafting | 11 |
@@ -376,7 +378,8 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.core.raknet | 10 |
 | Project Zomboid | zombie.entity.components.attributes | 10 |
 | Project Zomboid | zombie.iso.weather.fx | 10 |
-| Project Zomboid | zombie.iso.worldgen | 10 |
+| Project Zomboid | zombie.iso.worldgen.biomes | 10 |
+| Project Zomboid | zombie.network.packets.faction | 10 |
 | Project Zomboid | zombie.network.packets.safehouse | 10 |
 | Project Zomboid | zombie.randomizedWorld.randomizedBuilding.TableStories | 10 |
 | Project Zomboid | zombie.text.templating | 10 |
@@ -390,6 +393,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | javax.xml.bind.helpers | 9 |
 | Project Zomboid | kotlin.comparisons | 9 |
 | Project Zomboid | kotlin.random | 9 |
+| Project Zomboid | META-INF.versions.25.org.lwjgl.system.ffm.mapping | 9 |
 | Project Zomboid | okhttp3.internal.ws | 9 |
 | Project Zomboid | org.apache.commons.codec.language.bm | 9 |
 | Project Zomboid | org.apache.commons.lang3.reflect | 9 |
@@ -410,7 +414,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.core.math.interpolators | 9 |
 | Project Zomboid | zombie.core.skinnedmodel.animation.debug | 9 |
 | Project Zomboid | zombie.erosion.categories | 9 |
-| Project Zomboid | zombie.iso.worldgen.biomes | 9 |
 | Project Zomboid | zombie.vehicleSound | 9 |
 | Project Zomboid | com.sun.jna.platform | 8 |
 | Project Zomboid | com.sun.jna.platform.linux | 8 |
@@ -450,6 +453,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | se.krka.kahlua.profiler | 8 |
 | Project Zomboid | zombie.commands | 8 |
 | Project Zomboid | zombie.config | 8 |
+| Project Zomboid | zombie.core.properties | 8 |
 | Project Zomboid | zombie.core.random | 8 |
 | Project Zomboid | zombie.core.rendering | 8 |
 | Project Zomboid | zombie.core.skinnedmodel.visual | 8 |
@@ -504,12 +508,13 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | oshi.driver.linux.proc | 7 |
 | Project Zomboid | oshi.util.platform.mac | 7 |
 | Project Zomboid | zombie.basements | 7 |
-| Project Zomboid | zombie.core.properties | 7 |
+| Project Zomboid | zombie.characters.component | 7 |
 | Project Zomboid | zombie.core.skinnedmodel.model.jassimp | 7 |
 | Project Zomboid | zombie.erosion | 7 |
 | Project Zomboid | zombie.iso.areas.isoregion | 7 |
 | Project Zomboid | zombie.iso.worldgen.utils.triangulation | 7 |
 | Project Zomboid | zombie.iso.worldgen.zombie | 7 |
+| Project Zomboid | zombie.network.statistics.data | 7 |
 | Project Zomboid | zombie.radio | 7 |
 | Project Zomboid | zombie.sandbox | 7 |
 | Project Zomboid | zombie.savefile | 7 |
@@ -573,7 +578,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.iso.worldgen.utils | 6 |
 | Project Zomboid | zombie.iso.zones | 6 |
 | Project Zomboid | zombie.network.packets.sound | 6 |
-| Project Zomboid | zombie.network.statistics.data | 6 |
 | Project Zomboid | zombie.radio.scripting | 6 |
 | Project Zomboid | zombie.radio.StorySounds | 6 |
 | Project Zomboid | zombie.scripting.itemConfig | 6 |
@@ -592,6 +596,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | io.prometheus.metrics.model.registry | 5 |
 | Project Zomboid | javax.annotation.security | 5 |
 | Project Zomboid | kotlin.math | 5 |
+| Project Zomboid | META-INF.versions.25.org.lwjgl.system | 5 |
 | Project Zomboid | okhttp3.internal.cache | 5 |
 | Project Zomboid | okhttp3.internal.tls | 5 |
 | Project Zomboid | org.apache.commons.compress.archivers.arj | 5 |
@@ -659,7 +664,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | io.prometheus.metrics.exporter.common | 4 |
 | Project Zomboid | javax.xml.bind.util | 4 |
 | Project Zomboid | kotlin.coroutines.intrinsics | 4 |
-| Project Zomboid | META-INF.versions.11.org.lwjgl.system | 4 |
 | Project Zomboid | okhttp3.internal.concurrent | 4 |
 | Project Zomboid | okhttp3.internal | 4 |
 | Project Zomboid | org.apache.commons.compress.archivers.ar | 4 |
@@ -708,14 +712,15 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | se.krka.kahlua.integration | 4 |
 | Project Zomboid | zombie.ai.states.player | 4 |
 | Project Zomboid | zombie.characters.action.conditions | 4 |
-| Project Zomboid | zombie.characters.component | 4 |
 | Project Zomboid | zombie.characterTextures | 4 |
 | Project Zomboid | zombie.core.VBO | 4 |
 | Project Zomboid | zombie.entity.events | 4 |
 | Project Zomboid | zombie.erosion.obj | 4 |
 | Project Zomboid | zombie.iso.areas.isoregion.data | 4 |
 | Project Zomboid | zombie.iso.objects.interfaces | 4 |
+| Project Zomboid | zombie.iso.worldgen.enums | 4 |
 | Project Zomboid | zombie.network.id | 4 |
+| Project Zomboid | zombie.network.statistics.counters | 4 |
 | Project Zomboid | zombie.popman.animal | 4 |
 | Project Zomboid | zombie.profanity.locales | 4 |
 | Project Zomboid | zombie.util.io | 4 |
@@ -738,6 +743,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | imgui.extension.nodeditor.flag | 3 |
 | Project Zomboid | kotlin.collections.unsigned | 3 |
 | Project Zomboid | kotlin.concurrent | 3 |
+| Project Zomboid | META-INF.versions.11.org.lwjgl.system | 3 |
 | Project Zomboid | META-INF.versions.9.org.apache.logging.log4j.util | 3 |
 | Project Zomboid | okhttp3.logging | 3 |
 | Project Zomboid | org.apache.commons.compress.compressors.brotli | 3 |
@@ -805,6 +811,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.iso.worldgen.veins | 3 |
 | Project Zomboid | zombie.iso.worldgen.zones | 3 |
 | Project Zomboid | zombie.modding | 3 |
+| Project Zomboid | zombie.network.packets.foraging | 3 |
 | Project Zomboid | zombie.network.server | 3 |
 | Project Zomboid | zombie.network.statistics | 3 |
 | Project Zomboid | zombie.scripting.entity | 3 |
@@ -841,7 +848,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | javax.xml.bind.attachment | 2 |
 | Project Zomboid | kotlin.experimental | 2 |
 | Project Zomboid | kotlin.system | 2 |
-| Project Zomboid | META-INF.versions.17.org.lwjgl.system | 2 |
 | Project Zomboid | okhttp3.internal.authenticator | 2 |
 | Project Zomboid | okhttp3.internal.cache2 | 2 |
 | Project Zomboid | okhttp3.internal.http1 | 2 |
@@ -932,7 +938,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.iso.SpriteDetails | 2 |
 | Project Zomboid | zombie.iso.worldgen.blending | 2 |
 | Project Zomboid | zombie.network.chat | 2 |
-| Project Zomboid | zombie.network.statistics.counters | 2 |
 | Project Zomboid | zombie.profanity | 2 |
 | Project Zomboid | zombie.radio.media | 2 |
 | Project Zomboid | zombie.randomizedWorld.randomizedRanch | 2 |
@@ -984,7 +989,7 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | kotlin.text.jdk8 | 1 |
 | Project Zomboid | kotlin.time.jdk8 | 1 |
 | Project Zomboid | META-INF.versions.11.org.lwjgl | 1 |
-| Project Zomboid | META-INF.versions.21.org.lwjgl.system | 1 |
+| Project Zomboid | META-INF.versions.17.org.lwjgl.system | 1 |
 | Project Zomboid | META-INF.versions.9.javax.xml.bind | 1 |
 | Project Zomboid | META-INF.versions.9.org.apache.logging.log4j.util.internal | 1 |
 | Project Zomboid | META-INF.versions.9.org.javacord.core.entity.message | 1 |
@@ -1070,7 +1075,6 @@ Generated: 2026-07-14T10:59:30.171878+00:00
 | Project Zomboid | zombie.meta | 1 |
 | Project Zomboid | zombie.network.characters | 1 |
 | Project Zomboid | zombie.network.constants | 1 |
-| Project Zomboid | zombie.network.packets.faction | 1 |
 | Project Zomboid | zombie.network.packets.world | 1 |
 | Project Zomboid | zombie.network.statistics.tools | 1 |
 | Project Zomboid | zombie.radio.script | 1 |

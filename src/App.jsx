@@ -26,10 +26,10 @@ import './index.css'
 const agentPrompt = 'Set up and tailor this PZ Modding Workbench for my machine. Read AGENT-SETUP.md first, inspect my actual Project Zomboid, Steam, mod-source, server, ZombieBuddy, and Codex environment, and preserve all existing projects and instructions. Install the bundled Project Zomboid skills, configure the local workbench, add useful machine-specific mod and server profiles, build its private search index, run its validation, and report exactly what you changed and anything you could not verify. Do not modify live game or server files. Do not control the game unless I explicitly approve an interactive test.'
 
 const release = {
-  version: '1.2.0',
-  assetUrl: 'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.2.0/PZ-Modding-Workbench-1.2.0.zip',
-  sha256: '91cf13845305b1c7320812c39367b0d6a9f2c3c84a5cfbf08d4f2c8f77cd5a72',
-  bytes: 18909086,
+  version: '1.3.0',
+  assetUrl: 'https://github.com/adventure-gpt/pz-modding-workbench/releases/download/v1.3.0/PZ-Modding-Workbench-1.3.0.zip',
+  sha256: 'fb199443255d0440cd185d3f7eac2a1c71c01d70b683920df66495b4d9ca9f64',
+  bytes: 38299957,
 }
 
 const capabilities = [
@@ -63,7 +63,7 @@ const documentation = [
   ['Operating protocols', 'Research, evidence grading, test selection, servers, releases, and retrospectives.'],
   ['Exact-build catalogs', 'Lua symbols and events, script definitions, Java packages, bridges, contracts, and runtime surfaces.'],
   ['Domain playbooks', 'Crafting, building, inventories, UI, vehicles, physics, persistence, content, assets, and localization.'],
-  ['Optional integrations', 'ZombieBuddy binary analysis plus explicitly approved, interactive in-game testing.'],
+  ['Optional integrations', 'ZombieBuddy analysis, disposable-server MCP control, and explicitly approved interactive game testing.'],
 ]
 
 function formatBytes(bytes) {
@@ -139,7 +139,7 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy-block">
-            <div className="status-line"><span className="status-dot" /> Release {release.version} · Build 42 baseline</div>
+            <div className="status-line"><span className="status-dot" /> Release {release.version} · Build 42.20 baseline</div>
             <h1>PZ Modding Workbench</h1>
             <p className="hero-kicker">Build against the game you actually run.</p>
             <p className="hero-copy">
@@ -229,7 +229,7 @@ function App() {
               <Gamepad2 aria-hidden="true" />
               <h2>The game stays yours.</h2>
               <p>
-                Version 1.2 bundles a companion skill that can drive a real Project Zomboid test—but only after you explicitly approve game control for that test.
+                Version 1.3 bundles a companion skill that can drive a real Project Zomboid test—but only after you explicitly approve game control for that test.
               </p>
               <div className="consent-stamp"><ShieldCheck /><span><strong>Never implicit</strong>Declining keeps the manual test path fully available.</span></div>
             </div>

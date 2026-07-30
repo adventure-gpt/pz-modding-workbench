@@ -27,7 +27,9 @@ try {
         (Join-Path $workbench 'skill\project-zomboid-modding\SKILL.md'),
         (Join-Path $workbench 'skill\project-zomboid-game-testing\SKILL.md'),
         (Join-Path $workbench 'docs\generated\api\lua-symbols.csv'),
-        (Join-Path $workbench 'tools\cfr\cfr-0.152.jar')
+        (Join-Path $workbench 'tools\cfr\cfr-0.152.jar'),
+        (Join-Path $workbench 'tools\bin\zed-assistant-mcp-windows-amd64.exe'),
+        (Join-Path $workbench 'tools\mcp\zed-assistant-codex-rfc7591.patch')
     )) {
         if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { throw "Packaged file missing: $path" }
     }

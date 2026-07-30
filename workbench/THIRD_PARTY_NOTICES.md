@@ -8,6 +8,8 @@ ships tools used only for local research:
   https://docs.python.org/3/license.html
 - ripgrep, MIT License or The Unlicense:
   https://github.com/BurntSushi/ripgrep
+- Zed Assistant Project Zomboid MCP, MIT License:
+  https://github.com/zed-assistant/mcp
 
 Project Zomboid and its game files are not redistributed. The workbench reads
 the user's own installed game and creates a local, untracked decompilation cache

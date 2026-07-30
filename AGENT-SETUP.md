@@ -27,7 +27,8 @@ Inspect before configuring:
 4. Existing `AGENTS.md` files and any installed `project-zomboid-modding` or
    `project-zomboid-game-testing` skills.
 5. ZombieBuddy, Java/JDK tools, Git, GitHub CLI, PowerShell, Python, ripgrep,
-   asset tools, and locally installed comparable mods.
+   asset tools, locally installed comparable mods, and existing Project
+   Zomboid MCP registrations.
 6. Mod and server projects that deserve reusable profiles. Do not create a
    profile from a guess when identity or source ownership is ambiguous.
 
@@ -66,7 +67,14 @@ After the base configuration:
 5. Run at least one representative `search` query, confirm the installed core
    Codex skill contains the resolved workbench path rather than placeholders,
    and confirm the game-testing skill has `allow_implicit_invocation: false`.
-6. Restart Codex if necessary for skill discovery.
+6. Validate the bundled Project Zomboid MCP binary and scripts. Offer to
+   initialize it only against a disposable profile under
+   `%USERPROFILE%\Zomboid\PZWorkbenchAcceptance`; do not expose a live server or
+   bypass the refusal guard without explicit user approval.
+7. Confirm the installed testing guidance separates deterministic/boot/log
+   automation from human-owned continuous movement, timing, physics,
+   multiplayer coordination, and subjective checks.
+8. Restart Codex if necessary for skill or MCP discovery.
 
 ## Report
 
@@ -77,6 +85,8 @@ Tell the user:
 - which mod/server profiles were created or updated;
 - which validation and indexing commands passed;
 - any ambiguity, missing optional tool, stale dependency, or untested runtime;
+- whether the optional Project Zomboid MCP was configured, validated, or left
+  disabled, and which disposable profile it can access;
 - how to remove the managed integration with
   `workbench\install\Remove-PZWorkbenchIntegration.ps1` without deleting the
   extracted documentation or the user's projects.
